@@ -105,7 +105,8 @@ const PREVIEW_DATA = [
   {name:'Automated report delivery',crumb:'RPA / RUN HISTORY',metrics:[['Runs today','01'],['Success rate','99%'],['Recipients','28']],columns:['PROCESS','LAST RUN','RESULT'],rows:[['Download dashboard','08:15','Success'],['Prepare workbook','08:17','Success'],['Email distribution','08:19','Sent']]},
   {name:'Engineering request desk',crumb:'ENGINEERING / DRAWINGS',metrics:[['New requests','14'],['In design','09'],['Completed','36']],columns:['DRAWING ID','REQUEST TYPE','STAGE'],rows:[['DWG-4102','Assembly','Review'],['DWG-4098','Electrical','Design'],['DWG-4092','Layout','Complete']]},
   {name:'Vehicle tracker',crumb:'FLEET / VEHICLE UPDATES',metrics:[['Vehicles','86'],['Updates today','23'],['Alerts','02']],columns:['VEHICLE','LATEST CHANGE','FLOW'],rows:[['TS 09 AB 1234','Status changed','Triggered'],['TS 10 CD 4567','Driver updated','Completed'],['TS 08 EF 8910','Location changed','Queued']]},
-  {name:'Education cloud admin',crumb:'CAMPUS / OVERVIEW',metrics:[['Students','2,480'],['Employees','186'],['Campuses','03']],columns:['CAMPUS','STUDENTS','STATUS'],rows:[['NPR Main','1,120','Active'],['NPR North','780','Active'],['NPR South','580','Active']]}
+  {name:'Education cloud admin',crumb:'CAMPUS / OVERVIEW',metrics:[['Students','2,480'],['Employees','186'],['Campuses','03']],columns:['CAMPUS','STUDENTS','STATUS'],rows:[['NPR Main','1,120','Active'],['NPR North','780','Active'],['NPR South','580','Active']]},
+  {name:'HR employee centre',crumb:'PEOPLE / EMPLOYEE MANAGEMENT',metrics:[['Employees','186'],['Onboarding','08'],['Leave requests','12']],columns:['EMPLOYEE','DEPARTMENT','STATUS'],rows:[['EMP-1024','Finance','Active'],['EMP-1025','Operations','Onboarding'],['EMP-1026','IT','Leave review']]}
 ]
 function ProjectPreview({ project, index }) {
   const data = PREVIEW_DATA[index] || PREVIEW_DATA[0]
@@ -241,7 +242,7 @@ function App() {
           <div className="container">
             <SectionHeading eyebrow="04 / SELECTED WORK" title={<>Projects built around <span className="gradient-text">real needs.</span></>} text="Examples of business applications, automation workflows and product development. Project descriptions are intentionally high-level to protect confidential information." />
             <div className="company-project-groups">
-              {['Haleon', 'Kyndryl', 'Medtronic', 'Wipro', 'Megsan', 'Personal Project'].map(company => {
+              {['Haleon', 'Kyndryl', 'Medtronic', 'Wipro', 'Freelance', 'Megsan', 'Personal Project'].map(company => {
                 const companyProjects = projects.filter(project => project.company === company)
                 if (!companyProjects.length) return null
                 return (
