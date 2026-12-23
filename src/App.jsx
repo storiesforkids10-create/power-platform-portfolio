@@ -189,7 +189,7 @@ function App() {
             <SectionHeading eyebrow="02 / TECHNICAL EXPERTISE" title={<>Skills that turn ideas into <span className="gradient-text">solutions.</span></>} text="A practical mix of low-code development, workflow automation, data platforms and web technologies." />
             <div className="skills-grid">
               {skillGroups.map((group, index) => {
-                const Icon = [Layers3, Database, Code2, Workflow][index]
+                const Icon = [Layers3, Code2, Database, ShieldCheck, Settings, GitBranch][index % 6]
                 return (
                   <motion.article className="skill-card glass-card" key={group.number} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.15 }} variants={fadeUp} whileHover={{ y: -7 }}>
                     <div className="skill-card-top"><span>{group.number}</span><Icon size={24} /></div>
