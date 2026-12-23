@@ -1,4 +1,176 @@
-Add your latest reviewed resume PDF to this folder and name it:
-resume.pdf
+ Nandakishore Badugu
+📍 Hyderabad, India | 📞 +91-9398841289 | ✉️ nandapowerappsdeveloper@outlook.com | www.nexvayu.com
+________________________________________
+🔹 Professional Summary
+8.5+ years of professional experience across IT development, enterprise application delivery, and corporate training. Strong expertise in designing and implementing business applications using Microsoft Power Platform (Power Apps, Power Automate, SharePoint) with end-to-end solution delivery.
+Includes 5 years of core IT development experience focused on business application development and automation solutions, 2+ years in an executive role contributing to strategic decision-making and cross-functional team leadership, and 1 year of experience as a Corporate IT Trainer. Proven ability to deliver scalable, user-centric Power Platform solutions that improve business efficiency and process automation.
+________________________________________
+🔹 Key Skills
+Key Skills
+•	Power Platform: Power Apps (Canvas Apps), Power Automate, Power Automate Desktop (PAD),
+Dataverse, SharePoint 
+•	Frontend Development: Frontend Development: JavaScript, React JS, HTML/CSS for responsive websites and web applications.
+•	Mobile & Web Applications: End-to-end development of web applications and mobile applications with user-centric design.
+•	Backend & Database: Firebase, Basic SQL, data integration and application support 
+•	Solution Development: End-to-end application design, workflow automation, and business process digitization 
+•	Data & Governance: Data modeling, transformation, governance, security roles, and access control, interactive dashboards, performance optimization, financial reporting 
+•	ALM & Deployment: Power Platform ALM, CI/CD pipelines, version control, and release management 
+•	Enterprise Systems: Microsoft Dynamics 365, SharePoint, Dataverse 
+•	Software Practices: Agile & Scrum methodologies, debugging, error handling, logging, and monitoring 
+•	Architecture & Leadership: Solution architecture, technical leadership, and stakeholder engagement 
+•	Business Collaboration: Cross-functional collaboration with Finance, Data Engineering, and business teams 
+•	Advanced Capabilities: Knowledge on AI-driven automation using AI Builder and Copilot concepts for intelligent insights
+________________________________________
+🔹 Professional Experience
+Senior Power Platform Developer 
+Haleon– Bangalore, India
+Sept-2025-Present
+Digital Enterprise Finance Application-(FINOVA)
+•	 Led end-to-end development of an enterprise finance application using Power Platform, supporting Purchase Order (PO) approvals, invoice processing, budget tracking, PO reports, invoice reports, and executive dashboards. 
+•	Designed and implemented automated approval workflows using Power Automate, streamlining PO request processing, reducing manual intervention, and improving operational efficiency. 
+•	Developed structured invoice management, PO reporting, and budget monitoring modules with strong data accuracy, governance, and compliance with finance standards. 
+•	Built interactive Power BI dashboards and reports providing real-time insights into PO status, invoice tracking, and financial KPIs, enabling data-driven decision-making for stakeholders. 
+•	Implemented automated notification and alert systems using Power Automate to ensure timely updates, seamless communication, and efficient workflow across users and approvers.
+Workplace Risk Assessment Tool
+•	Developed a Power Apps-based Workplace Risk Assessment Tool to digitize and streamline workplace risk identification, assessment, and tracking. 
+•	Designed user-friendly forms in Power Apps for capturing risk details, hazards, severity, likelihood, risk ratings, and mitigation actions. 
+•	Used SharePoint to store and manage risk assessment records, action items, and supporting information. 
+•	Implemented Power Automate workflows for approval processes, notifications, reminders, and escalation of pending risk mitigation actions. 
+•	Provided dashboards and status tracking to monitor identified risks, mitigation progress, and assessment completion. 
+•	Improved visibility and standardization of workplace risk assessment processes by replacing manual tracking.
+Engineering Drawing Request Tool
+•	Developed an Engineering Drawing Request Tool using Power Apps to streamline the process of submitting, reviewing, and tracking engineering drawing requests. 
+•	Created Power Apps forms for capturing drawing request details, project information, drawing requirements, priority, and request status. 
+•	Utilized SharePoint for centralized storage and management of engineering drawing requests and related information. 
+•	Implemented Power Automate workflows for request submission, approval/review notifications, status updates, and automated email alerts. 
+•	Enabled users to track drawing requests throughout the lifecycle, from submission and review to completion. 
+•	Improved request visibility, tracking, and communication between engineering teams and stakeholders.
+Car Tracker Automation
+•	Developed a Car Tracker Automation solution using Power Automate and SharePoint to automate vehicle tracking and related business processes. 
+•	Configured SharePoint-triggered Power Automate flows to detect changes when specific columns or records are modified. 
+•	Automated notifications, status updates, and follow-up actions based on changes to vehicle-related information. 
+•	Implemented conditional logic to trigger different workflows based on vehicle status, assignment, service/maintenance updates, and other SharePoint field changes. 
+•	Reduced manual tracking and improved visibility of vehicle information through automated alerts and SharePoint-based tracking.
+US Mega Channel Sales Dashboard Automation (PAD)
+•	Developed a Robotic Process Automation (RPA) solution using Power Automate Desktop to automate the daily downloading of US Mega Channel Sales Dashboard reports.
+•	Automated dashboard navigation, report downloading, and file handling to streamline daily sales reporting activities.
+•	Automated the distribution of downloaded reports to designated stakeholders through email.
+•	Reduced manual effort and improved the efficiency, consistency, and timeliness of daily sales report delivery.
 
-The Download Resume button links to /resume.pdf.
+Senior Power Platform Developer 
+Kyndryl – Bangalore, India
+Jun-2025-Sept-2025
+Spend Management Application
+•	Designed and developed a comprehensive Spend Management application covering the full lifecycle from PO request initiation to procurement approval across multiple countries. 
+•	Implemented country-wise workflow routing, enabling regional heads to review, approve, and manage procurement requests efficiently. 
+•	Built robust role-based access control (RBAC) to ensure secure, permission-driven access for users, approvers, and administrators. 
+•	Streamlined procurement processes by automating PO approvals, reducing turnaround time and improving operational transparency. 
+•	Collaborated with stakeholders to align the system with global procurement policies, ensuring consistency, compliance, and scalability across regions.
+Senior Power Platform Developer (Canvas, Power Automate, SharePoint)
+Medtronic. – Hyderabad, India
+Mar-2024-Apr-2025
+Portfolio Management Tool:
+•	Developed a role-based Portfolio Management application with dynamic data visibility, where filters are automatically applied based on the logged-in user’s access level. 
+•	Designed and implemented KPI tracking modules covering monthly, quarterly, half-yearly, and annual performance metrics. 
+•	Built milestone and risk management features to track project progress, identify potential issues, and enable proactive decision-making. 
+•	Created interactive and user-specific dashboards to provide real-time insights into portfolio performance and key indicators. 
+•	Ensured secure and scalable architecture by implementing role-based access control and personalized data views across different user roles. 
+Robotics Procurement Inventory Management Tool:
+•	Developed an internal Procurement and Inventory Management tool tailored for branch-level operations, streamlining request-to-fulfilment processes. 
+•	Implemented end-to-end workflow similar to spend management, covering requisitions, approvals, procurement, and inventory tracking. 
+•	Designed role-based access control to manage permissions for requestors, approvers, and inventory managers within the branch. 
+•	Enabled real-time inventory visibility and tracking to optimize stock levels and reduce delays in procurement. 
+•	Automated approval workflows and notifications to improve efficiency, accountability, and internal process transparency.
+Lab Access Request Tool:
+•	Designed and developed a Lab Access Request system using Microsoft Forms for request intake and Power Automate for workflow automation. 
+•	Built a multi-level approval process (Manager → Lab Manager) ensuring compliance and controlled access. 
+•	Created a centralized dashboard in Power Apps to track request status, approvals, and access history. 
+•	Automated notifications to users and stakeholders, reducing manual follow-ups. 
+•	Stored and managed request data using SharePoint / Dataverse for reporting and audit purposes.	
+Software Engineer (Canvas, Power Automate, SharePoint)
+Wipro – Hyderabad, India
+Nov-2022-Oct-2023
+National Gas Transmission Tool
+•	Built custom Canvas apps for National Grid Project, significantly reducing manual workflows.
+•	Automated document approvals and notifications using Power Automate and adaptive cards in Microsoft Teams.
+•	Created Power BI dashboards for KPI tracking and real-time reporting across departments.
+•	Ensured security and compliance by implementing role-based access and data loss prevention (DLP) policies.
+•	Served as a sole contributor for the application while following Agile methodologies and fulfilling the role of Scrum Master.
+Fatigue Management Tool:
+Designed and implemented a Power Apps solution integrated with Power Automate to track employee work hours, rest periods, and fatigue levels, ensuring compliance with safety regulations and reducing fatigue-related incidents by 40%.
+
+Executive (Canvas, Power Automate, SharePoint)
+Megsan – Hyderabad, India
+Jul-2021-Oct-2022
+IT Dose-Finance App
+•	Designed and developed a finance management application to track branch-wise collections, outstanding dues, and multiple payment modes, enabling centralized financial visibility. 
+•	Built automated daily and periodic financial reporting dashboards for leadership, improving reporting accuracy, timeliness, and decision-making efficiency. 
+•	Implemented centralized monitoring of multi-branch financial transactions, significantly reducing manual tracking and reconciliation efforts. 
+•	Enhanced transparency and control over payment tracking, overdue management, and financial performance across branches through structured reporting and automation.
+Royal Oak – Hyderabad, India 
+Sep-2020-Jun-2021
+Key Responsibilities:
+•	Coordinated cross-functional teams to ensure smooth delivery of Products.
+•	Collected and inputted customer data into proprietary software systems, maintaining accurate and up-to-date records.
+•	Generated and disseminated daily reports to teams across India, facilitating informed decision-making and performance tracking.
+NSpira – Hyderabad, India
+July-2019-Nov-2019
+Key Responsibilities:
+•	Managed the digitization and maintenance of student academic records, including scanning and organizing mark sheets for secure storage and easy retrieval
+•	Scheduled and coordinated meetings with lecturers to discuss curriculum planning, academic calendars, and student performance evaluations.
+•	Monitored and recorded daily student attendance using institutional software, ensuring accurate tracking and reporting across departments.
+•	Compiled and submitted daily reports on attendance and academic activities to team leaders, facilitating statewide data consolidation and analysis.
+VARSITY- Hyderabad, India
+ Jun-2017-Mar-2019
+Key Responsibilities:
+•	Managed academic backend operations including teacher-class mapping, workload allocation, and data entry using college ERP systems.
+•	Operated OMR scanners for objective exam correction and generated weekly performance reports for administrative review.
+•	Conducted review meetings, coordinated with faculty, and ensured seamless IT integration in college administration processes.	
+New Generation Computer Labs-Hyderabad, India 
+May-2016-Jun-2017
+Key Responsibilities:
+•	Delivered hands-on training on MS Office, HTML/CSS, computer fundamentals, and basic programming.
+•	Trained over 300+ students on IT tools and job readiness skills.
+•	Developed and maintained lesson plans, tests, and practical assignments.
+•	Mentored students for career development and guided them on certification paths.
+________________________________________
+🔹 Education
+Master’s From Osmania University 2016
+2014 – 2016
+________________________________________
+🔹 Certifications
+•	Microsoft Certified: Power Platform App Maker Associate -(PL-100)
+•	Python Certified: ZP43RY6ZL9J8(https://coursera.org/verify/ZP43RY6ZL9J8)
+•	Demo Website:www.nexvayu.com
+________________________________________
+🔹 Projects & Highlights                                                                                                                                                             
+•	Portfolio Project Management Tool: Developed a Power Apps (Canvas) solution integrated with Power Automate and SharePoint to manage projects, monthly KPI metrics updates, and generate reports/documents, improving project tracking and documentation efficiency by 40%.
+•	Lab Access Automation: Automated procurement approvals across multiple departments using Power Automate, reducing approval times by 90%.
+Robotics Procurement Inventory Management Tool: Developed a Power Apps-based solution integrated with Power Automate and SharePoint to automate procurement workflows, track inventory, and manage supplier data, resulting in a 60% reduction in processing time and 20% annual cost savings.
+•	Fatigue Management Tool: Designed and implemented a Power Apps solution integrated with Power Automate to track employee work hours, rest periods, and fatigue levels, ensuring compliance with safety regulations and reducing fatigue-related incidents by 40%.
+•	National Gas Transmission Tool: Developed a Canvas Power App integrated with Power Automate and SharePoint to monitor real-time gas transmission data, automate alerts for potential issues, and maintain a centralized data repository, improving system efficiency and reducing response times to leaks by 50%.
+•	IT Does: Developed a Power Apps solution integrated with Power Automate and SharePoint to track billing statuses and daily sales vs collection for the accounts team, automating data updates and improving financial reporting accuracy by 50%.
+•	Spend Management Applications:
+ Designed and developed a Budget Control and Forecasting application using Microsoft Power Apps to track planned vs actual expenses across departments and projects.
+Implemented budget validation logic to prevent overspending and provide real-time alerts when budget thresholds are exceeded.
+•	Enterprise Digital Finance Application: • 
+ Developed an end-to-end Procurement and PO Request application using Power Apps to manage purchase requests from initiation to approval.
+ Enabled users to raise PO requests with item details, quantity, cost, vendor, and justification.
+Implemented multi-level approval workflows using Power Automate, aligned with organizational procurement policies.
+ Integrated budget checks during PO creation to ensure requests are within approved limits.
+Created dashboards and galleries to track PO status, approvals, and procurement history.
+ Reduced procurement cycle time and improved transparency across departments.
+
+Roles and responsibilities:
+•	Led design and development of enterprise-grade solutions using Power Apps, Power Automate, and SharePoint.
+•	Translated complex business requirements into scalable, maintainable application architectures.
+•	Automated workflows across procurement, project management, inventory, and compliance domains.
+•	Integrated custom apps with Office 365, Azure, and third-party APIs to enhance functionality.
+•	Mentored junior developers and enforced coding standards and best practices.
+•	Improved operational efficiency by identifying automation opportunities and eliminating manual tasks.
+•	Managed end-to-end project lifecycle from planning to deployment and support.
+•	Ensured data integrity, security compliance, and version control across all solutions.
+•	Created dashboards and reports for KPI tracking and executive visibility.
+•	Collaborated cross-functionally with IT, operations, and stakeholders while consistently working independently to meet deadlines and deliver high-quality results.
+
+Successfully led the development and deployment of 10+ enterprise-level Power Platform projects for clients across manufacturing and healthcare sectors.
