@@ -2,7 +2,7 @@
 // Keep private contact details out of public code until you are ready to share them.
 export const profile = {
   name: 'Nandakishore',
-  role: 'Senior Power Platform Developer',
+  role: 'Power Platform Developer',
   location: 'Hyderabad, Telangana, India',
   phone: '9398841289',
   email: 'nandapowerappsdeveloper@outlook.com ',
