@@ -221,7 +221,38 @@ function App() {
                 <motion.div className="timeline-item" key={item.company} initial="hidden" animate="visible" variants={fadeUp}>
                   <div className="timeline-marker">{String(index + 1).padStart(2, '0')}</div>
                   <div className="timeline-period">{item.period}</div>
-                  <div><h3>{item.title}</h3><p className="experience-company">{item.company}</p><p>{item.description}</p></div>
+                  <div>
+                    <h3>{item.title}</h3>
+                    <p className="experience-company">{item.company}</p>
+                    <p>{item.description}</p>
+                    {projects.some(project => project.company === 'Haleon') && item.company.startsWith('Haleon') && (
+                      <div className="company-projects">
+                        <div className="company-projects-heading">
+                          <span>SELECTED PROJECTS DELIVERED AT HALEON</span>
+                          <span>{projects.filter(project => project.company === 'Haleon').length} PROJECTS</span>
+                        </div>
+                        {projects.filter(project => project.company === 'Haleon').map(project => (
+                          <article className="company-project" key={project.id}>
+                            <div className="company-project-title">
+                              <h4>{project.title}</h4>
+                              <span>{project.type}</span>
+                            </div>
+                            <p>{project.description}</p>
+                            {project.responsibilities?.length > 0 && (
+                              <ul>
+                                {project.responsibilities.map((responsibility, responsibilityIndex) => (
+                                  <li key={responsibilityIndex}>{responsibility}</li>
+                                ))}
+                              </ul>
+                            )}
+                            <div className="company-project-stack">
+                              {project.stack.map(tag => <span key={tag}><TechnologyLogo name={tag} />{tag}</span>)}
+                            </div>
+                          </article>
+                        ))}
+                      </div>
+                    )}
+                  </div>
                 </motion.div>
               ))}
             </div>
