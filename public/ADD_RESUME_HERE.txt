@@ -1,0 +1,1 @@
+Add your reviewed resume PDF here and name it exactly resume.pdf. The website's Download Resume link points to /resume.pdf.
