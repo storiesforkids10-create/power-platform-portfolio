@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { ArrowDown, ArrowUpRight, Download, Mail, Github, Linkedin, ExternalLink, Workflow, Database, Code2, Layers3, Sparkles } from 'lucide-react'
+import { ArrowDown, ArrowUpRight, Download, Mail, Github, Linkedin, ExternalLink, Workflow, Database, Code2, Layers3, Sparkles, ChevronDown, ChevronUp, ShieldCheck, ChartNoAxesCombined, GitBranch, Users, Settings, FileJson, Braces, Smartphone, Bot, Network, ClipboardCheck, Bug, Gauge, Server, GraduationCap, Lightbulb } from 'lucide-react'
 import Navbar from './components/Navbar'
 import Scene from './components/Scene'
 import SectionHeading from './components/SectionHeading'
@@ -11,6 +11,9 @@ const TECH_LOGOS = [
   { match: ['power apps'], slug: 'powerapps', color: '742774' },
   { match: ['power automate'], slug: 'powerautomate', color: '0066FF' },
   { match: ['sharepoint'], slug: 'microsoftsharepoint', color: '038387' },
+  { match: ['dataverse'], slug: 'dataverse', color: '088142' },
+  { match: ['dynamics 365'], slug: 'microsoftdynamics365', color: '002050' },
+  { match: ['power platform'], slug: 'powerapps', color: '742774' },
   { match: ['power bi'], slug: 'powerbi', color: 'E3A000' },
   { match: ['microsoft forms'], slug: 'microsoftforms', color: '008272' },
   { match: ['teams'], slug: 'microsoftteams', color: '6264A7' },
@@ -29,37 +32,59 @@ const TECH_LOGOS = [
 ]
 
 const POWER_PLATFORM_TOOLS = [
-  { name: 'Power Apps', slug: 'powerapps', color: '742774', mark: 'A' },
-  { name: 'Power Automate', slug: 'powerautomate', color: '0066FF', mark: 'F' },
-  { name: 'Power BI', slug: 'powerbi', color: 'E3A000', mark: 'B' }
+  { name: 'Power Apps', slug: 'powerapps', color: '742774', mark: 'PA' },
+  { name: 'SharePoint', slug: 'microsoftsharepoint', color: '038387', mark: 'SP' },
+  { name: 'Power Automate', slug: 'powerautomate', color: '0066FF', mark: 'PA' },
+  { name: 'Dataverse', slug: 'dataverse', color: '088142', mark: 'DV' }
 ]
 
 function PowerPlatformToolIcon({ app, index }) {
   return (
-    <div className="m365-app-float" style={{ '--app-index': index }} title={app.name}>
-      <span className="m365-app-tile">
+    <div className="power-platform-tool-float" style={{ '--app-index': index }} title={app.name}>
+      <span className="power-platform-tool-tile">
         <img src={`https://cdn.simpleicons.org/${app.slug}/${app.color}`} alt="" loading="lazy"
           onError={event => { event.currentTarget.style.display = 'none'; event.currentTarget.nextElementSibling.style.display = 'grid' }} />
-        <b className="m365-app-fallback">{app.mark}</b>
+        <b className="power-platform-tool-fallback">{app.mark}</b>
       </span>
       <small>{app.name}</small>
     </div>
   )
 }
 
+const SKILL_ICON_RULES = [
+  [/security|rbac|access control|dlp/i, ShieldCheck],
+  [/data model|database|sql|dataverse/i, Database],
+  [/report|power bi|dashboard|financial/i, ChartNoAxesCombined],
+  [/ci\\/cd|version control|git|alm/i, GitBranch],
+  [/stakeholder|collaboration|team/i, Users],
+  [/governance|architecture/i, Settings],
+  [/json|rest api|api/i, FileJson],
+  [/javascript|react|html|css|responsive ui/i, Braces],
+  [/mobile|web application/i, Smartphone],
+  [/ai builder|copilot|rpa|automation|workflow/i, Bot],
+  [/integration|transformation/i, Network],
+  [/agile|scrum|delivery|deployment/i, ClipboardCheck],
+  [/debug|logging|monitoring/i, Bug],
+  [/performance|optimization/i, Gauge],
+  [/firebase|backend/i, Server],
+  [/training|learning|certification/i, GraduationCap],
+  [/data|process|improvement/i, Lightbulb],
+  [/power apps|power automate|sharepoint|dynamics|microsoft forms|teams|power platform/i, Layers3]
+]
+
 function TechnologyLogo({ name }) {
   const normalized = name.toLowerCase()
   const brand = TECH_LOGOS.find(item => item.match.some(key => normalized.includes(key)))
-  const initials = name.split(/\s+/).map(part => part[0]).join('').slice(0, 2)
+  const SkillIcon = SKILL_ICON_RULES.find(([pattern]) => pattern.test(name))?.[1] || Code2
   return (
-    <span className={`tech-logo ${brand ? 'has-brand-logo' : 'has-skill-symbol'}`} title={name} aria-hidden="true">
+    <span className={`tech-logo ${brand ? 'has-brand-logo' : 'has-skill-symbol'}`} title={`${name} icon`} aria-hidden="true">
       {brand ? (
         <>
           <img src={`https://cdn.simpleicons.org/${brand.slug}/${brand.color}`} alt="" loading="lazy"
             onError={event => { event.currentTarget.style.display = 'none'; event.currentTarget.nextElementSibling.style.display = 'grid' }} />
-          <span className="tech-logo-fallback">{initials}</span>
+          <span className="tech-logo-fallback"><SkillIcon size={14} strokeWidth={2.2} /></span>
         </>
-      ) : <span className="tech-generic-mark"><Code2 size={13} /></span>}
+      ) : <span className="tech-generic-mark"><SkillIcon size={15} strokeWidth={2.2} /></span>}
     </span>
   )
 }
@@ -102,7 +127,6 @@ const fadeUp = {
 
 function App() {
   const [journeyExpanded, setJourneyExpanded] = useState(false)
-  const [journeyPage, setJourneyPage] = useState(0)
 
   return (
     <>
@@ -118,7 +142,7 @@ function App() {
               <p className="hero-description">{profile.headline} I specialize in Microsoft Power Platform, business process automation and connected business applications.</p>
               <div className="hero-actions">
                 <a className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={17} /></a>
-                <a className="button button-secondary" href={profile.resumePath} download><Download size={17} /> Download resume</a>
+                <a className="button button-secondary" href={profile.resumePath} download="Nandakishore-Badugu-Resume.docx"><Download size={17} /> Download resume</a>
               </div>
               <div className="hero-socials">
                 <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={18} /></a>
@@ -179,39 +203,28 @@ function App() {
           <div className="container">
             <SectionHeading eyebrow="03 / EXPERIENCE" title={<>The journey so <span className="gradient-text">far.</span></>} text="A concise overview of professional experience and current technical focus." />
             <div className="journey-controls">
-              <p className="journey-count">{timeline.length} CAREER MILESTONES · FROM 2016 TO PRESENT</p>
+              <p className="journey-count">PROFESSIONAL EXPERIENCE · {timeline.length} ROLES</p>
               <button
                 className="experience-expand"
                 type="button"
+                aria-label={journeyExpanded ? 'Show the latest three roles' : 'Show all professional experience'}
+                title={journeyExpanded ? 'Show latest three roles' : 'Show all experience'}
                 aria-expanded={journeyExpanded}
                 aria-controls="career-timeline"
-                onClick={() => { setJourneyExpanded(!journeyExpanded); setJourneyPage(0) }}
+                onClick={() => setJourneyExpanded(value => !value)}
               >
-                {journeyExpanded ? 'Hide my journey' : 'Expand my journey'}
-                <span aria-hidden="true">{journeyExpanded ? '−' : '+'}</span>
+                {journeyExpanded ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
               </button>
             </div>
-            {journeyExpanded && (
-              <>
-                <div className="timeline" id="career-timeline">
-                  {timeline.slice(journeyPage * 3, journeyPage * 3 + 3).map((item, i) => {
-                    const itemNumber = journeyPage * 3 + i + 1
-                    return (
-                      <motion.div className="timeline-item" key={item.company} initial="hidden" animate="visible" variants={fadeUp}>
-                        <div className="timeline-marker">{String(itemNumber).padStart(2, '0')}</div>
-                        <div className="timeline-period">{item.period}</div>
-                        <div><h3>{item.title}</h3><p className="experience-company">{item.company}</p><p>{item.description}</p></div>
-                      </motion.div>
-                    )
-                  })}
-                </div>
-                <div className="experience-pagination" aria-label="Career journey pages">
-                  <button type="button" onClick={() => setJourneyPage(Math.max(0, journeyPage - 1))} disabled={journeyPage === 0}>← Previous</button>
-                  <span>Page {journeyPage + 1} of {Math.ceil(timeline.length / 3)}</span>
-                  <button type="button" onClick={() => setJourneyPage(Math.min(Math.ceil(timeline.length / 3) - 1, journeyPage + 1))} disabled={journeyPage >= Math.ceil(timeline.length / 3) - 1}>Next →</button>
-                </div>
-              </>
-            )}
+            <div className="timeline" id="career-timeline">
+              {timeline.slice(0, journeyExpanded ? timeline.length : 3).map((item, index) => (
+                <motion.div className="timeline-item" key={item.company} initial="hidden" animate="visible" variants={fadeUp}>
+                  <div className="timeline-marker">{String(index + 1).padStart(2, '0')}</div>
+                  <div className="timeline-period">{item.period}</div>
+                  <div><h3>{item.title}</h3><p className="experience-company">{item.company}</p><p>{item.description}</p></div>
+                </motion.div>
+              ))}
+            </div>
           </div>
         </section>
 
