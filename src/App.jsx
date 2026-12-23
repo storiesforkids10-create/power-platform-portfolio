@@ -134,7 +134,7 @@ function App() {
                 <img src="/My%20Profile%20Pic.png" alt={`${profile.name} — profile photo`} />
               </div>
               <div className="power-platform-icon-cloud" aria-label="Microsoft Power Platform tools">
-                {POWER_PLATFORM_TOOLS.map((app, index) => <M365AppIcon key={app.name} app={app} index={index} />)}
+                {POWER_PLATFORM_TOOLS.map((app, index) => <PowerPlatformToolIcon key={app.name} app={app} index={index} />)}
               </div>
               <div className="visual-caption"><Sparkles size={14} /> BUILD · AUTOMATE · IMPROVE</div>
             </motion.div>
