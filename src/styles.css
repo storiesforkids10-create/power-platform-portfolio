@@ -782,3 +782,40 @@ body::before{
 #skills .tech-logo-fallback{display:none}
 #skills .tech-logo-fallback svg,#skills .tech-generic-mark svg{stroke:var(--tech-color);filter:drop-shadow(0 0 4px color-mix(in srgb,var(--tech-color) 42%,transparent))}
 @media(prefers-reduced-motion:reduce){#skills .tech-logo{transition:none}}
+
+
+/* Align each Technical Expertise icon precisely with its skill label */
+#skills .skill-tags > .skill-tag{
+  display:inline-flex!important;
+  flex-direction:row!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  gap:8px!important;
+  min-height:36px;
+  line-height:1.25!important;
+  padding:6px 11px!important;
+  vertical-align:middle;
+  white-space:nowrap;
+}
+#skills .skill-tags > .skill-tag .tech-logo{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:25px!important;
+  height:25px!important;
+  min-width:25px;
+  flex:0 0 25px!important;
+  margin:0!important;
+  padding:0!important;
+  line-height:1!important;
+  vertical-align:middle;
+}
+#skills .skill-tags > .skill-tag .tech-logo img,
+#skills .skill-tags > .skill-tag .tech-logo-fallback,
+#skills .skill-tags > .skill-tag .tech-generic-mark{
+  margin:0!important;
+  padding:0!important;
+  line-height:1!important;
+}
+#skills .skill-tags > .skill-tag .tech-logo-fallback,
+#skills .skill-tags > .skill-tag .tech-generic-mark{width:17px!important;height:17px!important}
