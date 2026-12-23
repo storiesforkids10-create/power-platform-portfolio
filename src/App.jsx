@@ -93,38 +93,103 @@ function TechnologyLogo({ name }) {
   )
 }
 
-const PREVIEW_DATA = [
-  {name:'Finance workspace',crumb:'FINANCE / OVERVIEW',metrics:[['Pending POs','24'],['Invoices','186'],['Budget used','68%']],columns:['REFERENCE','SUPPLIER','STATUS'],rows:[['PO-2048','Northwind Ltd','In review'],['INV-1192','Contoso Group','Approved'],['PO-2047','Fabrikam','Pending']]},
-  {name:'Spend approvals',crumb:'PROCUREMENT / APPROVALS',metrics:[['Awaiting review','12'],['Regions','06'],['This month','$84K']],columns:['REQUEST','COUNTRY','APPROVAL'],rows:[['SP-3021','United States','Regional'],['SP-3018','Germany','Manager'],['SP-3012','India','Approved']]},
-  {name:'Portfolio dashboard',crumb:'PORTFOLIO / PERFORMANCE',metrics:[['Active projects','18'],['On track','14'],['At risk','04']],columns:['INITIATIVE','OWNER','HEALTH'],rows:[['Digital Core','A. Kumar','On track'],['Cloud Enablement','S. Rao','At risk'],['Data Platform','M. Lee','On track']]},
-  {name:'Inventory control',crumb:'SUPPLY / INVENTORY',metrics:[['Items tracked','1,248'],['Low stock','09'],['Open requests','32']],columns:['ITEM','LOCATION','STOCK'],rows:[['Sensor kit','Hyderabad','In stock'],['Control unit','Bengaluru','Low'],['Robot arm','Pune','In stock']]},
-  {name:'Lab access centre',crumb:'ACCESS / REQUESTS',metrics:[['Open requests','08'],['Approved today','16'],['Review SLA','4h']],columns:['REQUESTOR','LAB','STATUS'],rows:[['R. Sharma','Materials','Manager review'],['P. Das','Testing','Approved'],['K. Rao','Research','Submitted']]},
-  {name:'Workplace risk register',crumb:'SAFETY / RISK REGISTER',metrics:[['Open risks','17'],['High priority','03'],['Actions closed','82%']],columns:['HAZARD','RISK LEVEL','ACTION'],rows:[['Manual handling','Medium','Assigned'],['Wet floor','High','In progress'],['Equipment','Low','Closed']]},
-  {name:'Operations command centre',crumb:'OPERATIONS / LIVE VIEW',metrics:[['Daily reports','42'],['Pending actions','07'],['Teams notified','19']],columns:['WORKSTREAM','OWNER','UPDATE'],rows:[['Pipeline checks','Operations','Complete'],['Site inspection','Field team','Active'],['Document review','Manager','Pending']]},
-  {name:'Workforce wellbeing',crumb:'PEOPLE / FATIGUE MONITOR',metrics:[['Employees','240'],['Need review','06'],['Compliant','97%']],columns:['EMPLOYEE','REST WINDOW','STATUS'],rows:[['Employee 014','12h','Compliant'],['Employee 028','8h','Review'],['Employee 041','11h','Compliant']]},
-  {name:'Automated report delivery',crumb:'RPA / RUN HISTORY',metrics:[['Runs today','01'],['Success rate','99%'],['Recipients','28']],columns:['PROCESS','LAST RUN','RESULT'],rows:[['Download dashboard','08:15','Success'],['Prepare workbook','08:17','Success'],['Email distribution','08:19','Sent']]},
-  {name:'Engineering request desk',crumb:'ENGINEERING / DRAWINGS',metrics:[['New requests','14'],['In design','09'],['Completed','36']],columns:['DRAWING ID','REQUEST TYPE','STAGE'],rows:[['DWG-4102','Assembly','Review'],['DWG-4098','Electrical','Design'],['DWG-4092','Layout','Complete']]},
-  {name:'Vehicle tracker',crumb:'FLEET / VEHICLE UPDATES',metrics:[['Vehicles','86'],['Updates today','23'],['Alerts','02']],columns:['VEHICLE','LATEST CHANGE','FLOW'],rows:[['TS 09 AB 1234','Status changed','Triggered'],['TS 10 CD 4567','Driver updated','Completed'],['TS 08 EF 8910','Location changed','Queued']]},
-  {name:'Education cloud admin',crumb:'CAMPUS / OVERVIEW',metrics:[['Students','2,480'],['Employees','186'],['Campuses','03']],columns:['CAMPUS','STUDENTS','STATUS'],rows:[['NPR Main','1,120','Active'],['NPR North','780','Active'],['NPR South','580','Active']]},
-  {name:'HR employee centre',crumb:'PEOPLE / EMPLOYEE MANAGEMENT',metrics:[['Employees','186'],['Onboarding','08'],['Leave requests','12']],columns:['EMPLOYEE','DEPARTMENT','STATUS'],rows:[['EMP-1024','Finance','Active'],['EMP-1025','Operations','Onboarding'],['EMP-1026','IT','Leave review']]}
-]
-function ProjectPreview({ project, index }) {
-  const data = PREVIEW_DATA[index] || PREVIEW_DATA[0]
-  return <div className={`project-preview preview-${index+1}`} aria-label={`Illustrative sample interface for ${project.title}`}>
-    <div className="preview-windowbar"><span className="preview-dots"><i/><i/><i/></span><span>{data.name}</span><span className="preview-user">NK</span></div>
-    <div className="preview-body">
-      <aside className="preview-sidebar"><b>{project.shortLabel.slice(0,2)}</b><span className="active"/><span/><span/><span/></aside>
-      <div className="preview-main">
-        <div className="preview-crumb">{data.crumb}</div>
-        <div className="preview-heading"><strong>{data.name}</strong><span>＋ New</span></div>
-        <div className="preview-metrics">{data.metrics.map(([label,value])=><div key={label}><small>{label}</small><b>{value}</b></div>)}</div>
-        <div className="preview-table"><div className="preview-table-head">{data.columns.map(col=><b key={col}>{col}</b>)}</div>{data.rows.map(row=><div className="preview-table-row" key={row[0]}>{row.map((cell,j)=><span className={j===row.length-1?'preview-status':''} key={cell}>{cell}</span>)}</div>)}</div>
-      </div>
-    </div>
-    <div className="preview-caption"><span>ILLUSTRATIVE UI CONCEPT</span><span>Sample data · Not a live application</span></div>
+function PreviewMetric({ label, value, tone = '' }) {
+  return <div className="unique-metric"><small>{label}</small><strong className={tone}>{value}</strong></div>
+}
+function PreviewRows({ headers, rows }) {
+  return <div className="unique-data-table"><div className="unique-table-head">{headers.map(h => <b key={h}>{h}</b>)}</div>{rows.map((row,i) => <div className="unique-table-row" key={i}>{row.map((cell,j) => <span className={j === row.length - 1 ? 'unique-state' : ''} key={j}>{cell}</span>)}</div>)}</div>
+}
+function PreviewBars({ items }) {
+  return <div className="unique-bars">{items.map(([label,value,width]) => <div className="unique-bar-row" key={label}><span>{label}</span><div><i style={{width:width || value}} /></div><b>{value}</b></div>)}</div>
+}
+function ProjectPreview({ project }) {
+  const id = project.id
+  const titles = {'01':'FINOVA · Finance workspace','02':'Global Spend · Procurement hub','03':'Portfolio · Performance centre','04':'Robotics · Inventory control','05':'Lab Access · Request centre','06':'Workplace Safety · Risk register','07':'Gas Transmission · Operations','08':'Workforce · Fatigue monitor','09':'Sales reporting · Automation run','10':'Engineering · Drawing requests','11':'Fleet · Vehicle tracker','12':'NexVayu · Education Cloud','13':'IT Dose · Branch finance','14':'People · HR employee centre'}
+  return <div className={'project-preview unique-preview unique-' + id} aria-label={'Illustrative ' + titles[id] + ' interface for ' + project.title}>
+    <div className="preview-windowbar"><span className="preview-dots"><i/><i/><i/></span><span>{titles[id]}</span><span className="preview-user">NK</span></div>
+    <div className="unique-app-body"><aside className="unique-nav"><b>{project.shortLabel.slice(0,2)}</b><i/><i/><i/><i/><i/></aside><div className="unique-screen">
+      {id === '01' && <>
+        <div className="unique-screen-heading"><div><small>FINANCE / OVERVIEW</small><h4>Good morning, Finance Team</h4></div><button>＋ New PO</button></div>
+        <div className="unique-metrics"><PreviewMetric label="Open purchase orders" value="24"/><PreviewMetric label="Invoices this month" value="186"/><PreviewMetric label="Budget utilisation" value="68%" tone="good"/></div>
+        <div className="unique-split"><div className="unique-panel"><b>Budget by function</b><PreviewBars items={[['Operations','78%','78%'],['Technology','64%','64%'],['Facilities','42%','42%']]}/></div><div className="unique-panel"><b>Pending approvals</b><PreviewRows headers={['REF','OWNER','STATUS']} rows={ [['PO-2048','A. Kumar','Review'],['INV-1192','S. Rao','Approved']]}/></div></div>
+      </>}
+      {id === '02' && <>
+        <div className="unique-screen-heading"><div><small>PROCUREMENT / GLOBAL REQUESTS</small><h4>Spend approval pipeline</h4></div><button>＋ Create request</button></div>
+        <div className="unique-metrics"><PreviewMetric label="Awaiting approval" value="12"/><PreviewMetric label="Countries" value="06"/><PreviewMetric label="Monthly spend" value="$84K"/></div>
+        <div className="unique-flow"><span className="done">Request</span><i/><span className="done">Manager</span><i/><span className="active">Regional</span><i/><span>Finance</span></div>
+        <PreviewRows headers={['REQUEST','COUNTRY','VALUE','STAGE']} rows={ [['SP-3021','United States','$12.4K','Regional'],['SP-3018','Germany','$8.2K','Manager']]}/>
+      </>}
+      {id === '03' && <>
+        <div className="unique-screen-heading"><div><small>PORTFOLIO / KPI OVERVIEW</small><h4>Project performance</h4></div><span className="unique-filter">FY 2026 ▾</span></div>
+        <div className="unique-metrics"><PreviewMetric label="Active initiatives" value="18"/><PreviewMetric label="On track" value="14" tone="good"/><PreviewMetric label="At risk" value="04" tone="warn"/></div>
+        <div className="unique-panel unique-wide"><b>Milestone completion</b><PreviewBars items={[['Digital core','82%','82%'],['Cloud enablement','61%','61%'],['Data platform','44%','44%']]}/></div>
+        <div className="unique-project-pills"><span>● Digital Core</span><span>● Cloud Enablement</span><span>● Data Platform</span></div>
+      </>}
+      {id === '04' && <>
+        <div className="unique-screen-heading"><div><small>SUPPLY CHAIN / WAREHOUSE</small><h4>Robotics inventory</h4></div><button>＋ Requisition</button></div>
+        <div className="unique-metrics"><PreviewMetric label="Items tracked" value="1,248"/><PreviewMetric label="Low stock" value="09" tone="warn"/><PreviewMetric label="Open requests" value="32"/></div>
+        <div className="unique-stock-grid"><div><b>Sensor kits</b><strong>428</strong><span>Hyderabad · Healthy</span></div><div><b>Control units</b><strong>16</strong><span className="warn">Bengaluru · Reorder</span></div><div><b>Robot arms</b><strong>84</strong><span>Pune · Healthy</span></div></div>
+        <PreviewRows headers={['ITEM','SUPPLIER','REQUEST']} rows={ [['Servo motor','MotionWorks','Pending'],['Vision sensor','TechParts','Approved']]}/>
+      </>}
+      {id === '05' && <>
+        <div className="unique-screen-heading"><div><small>COMPLIANCE / LAB ACCESS</small><h4>Access request review</h4></div><span className="unique-filter">Request #LA-1048</span></div>
+        <div className="unique-form-preview"><div><small>REQUESTOR</small><b>Priya Das · Research</b></div><div><small>LABORATORY</small><b>Materials Testing Lab</b></div><div><small>ACCESS PERIOD</small><b>12–18 Jan 2027</b></div><div><small>SAFETY TRAINING</small><b className="good">✓ Completed</b></div></div>
+        <div className="unique-approval-track"><span className="done">Submitted</span><span className="done">Manager approved</span><span className="active">Lab manager review</span></div>
+      </>}
+      {id === '06' && <>
+        <div className="unique-screen-heading"><div><small>HEALTH & SAFETY / RISK REGISTER</small><h4>Workplace risk overview</h4></div><button>＋ Log a risk</button></div>
+        <div className="unique-metrics"><PreviewMetric label="Open risks" value="17"/><PreviewMetric label="High priority" value="03" tone="warn"/><PreviewMetric label="Actions closed" value="82%" tone="good"/></div>
+        <div className="unique-risk-layout"><div className="unique-risk-matrix"><b>RISK MATRIX</b><div>{Array.from({length:25},(_,i)=><i key={i} className={i>17?'high':i>10?'medium':'low'}/>)}</div><small>Likelihood × Severity</small></div><div className="unique-risk-list"><b>Priority actions</b><span><i className="risk-high"/> Manual handling</span><span><i className="risk-med"/> Wet floor controls</span><span><i className="risk-low"/> Equipment checks</span></div></div>
+      </>}
+      {id === '07' && <>
+        <div className="unique-screen-heading"><div><small>TRANSMISSION / CONTROL ROOM</small><h4>Network operations</h4></div><span className="unique-live">● LIVE STATUS</span></div>
+        <div className="unique-metrics"><PreviewMetric label="Stations online" value="18/19" tone="good"/><PreviewMetric label="Open work orders" value="07"/><PreviewMetric label="Alerts" value="02" tone="warn"/></div>
+        <div className="unique-pipeline"><div><i/> <b>North terminal</b><small>Pressure normal</small></div><span/><div><i/> <b>Central station</b><small>Flow stable</small></div><span/><div><i className="alert"/> <b>South station</b><small>Inspection due</small></div></div>
+        <PreviewRows headers={['WORK ORDER','TEAM','STATUS']} rows={ [['WT-2081','Field Ops','Assigned'],['WT-2078','Maintenance','Closed']]}/>
+      </>}
+      {id === '08' && <>
+        <div className="unique-screen-heading"><div><small>WORKFORCE SAFETY / FATIGUE</small><h4>Shift & rest compliance</h4></div><span className="unique-filter">Today ▾</span></div>
+        <div className="unique-metrics"><PreviewMetric label="Employees monitored" value="240"/><PreviewMetric label="Review required" value="06" tone="warn"/><PreviewMetric label="Rest compliant" value="97%" tone="good"/></div>
+        <div className="unique-shift-board"><div className="shift-labels"><span>Employee 014</span><span>Employee 028</span><span>Employee 041</span></div><div className="shift-tracks"><i/><i className="shift-warning"/><i/></div></div>
+        <div className="unique-legend"><span>■ Work period</span><span>■ Rest period</span><span>■ Review needed</span></div>
+      </>}
+      {id === '09' && <>
+        <div className="unique-screen-heading"><div><small>POWER AUTOMATE DESKTOP / RUN HISTORY</small><h4>Daily sales report automation</h4></div><span className="unique-live">● COMPLETED</span></div>
+        <div className="unique-run-summary"><strong>08:19</strong><div><b>Daily run completed</b><small>US Mega Channel Sales Dashboard · Sample execution</small></div></div>
+        <div className="unique-run-steps"><span className="done">01&nbsp; Open dashboard <b>✓</b></span><span className="done">02&nbsp; Download report <b>✓</b></span><span className="done">03&nbsp; Prepare file <b>✓</b></span><span className="done">04&nbsp; Email stakeholders <b>✓</b></span></div>
+      </>}
+      {id === '10' && <>
+        <div className="unique-screen-heading"><div><small>ENGINEERING / DRAWING REQUESTS</small><h4>Request workbench</h4></div><button>＋ New request</button></div>
+        <div className="unique-drawing-layout"><div className="unique-drawing-sheet"><span>DWG</span><div className="drawing-line one"/><div className="drawing-line two"/><div className="drawing-line three"/><small>ASSEMBLY · REV 04</small></div><div className="unique-drawing-details"><small>ACTIVE REQUEST</small><b>DWG-4102</b><span>Mechanical assembly</span><span className="unique-state">Design review</span><small>REQUESTOR</small><b>Engineering Team</b></div></div>
+        <PreviewRows headers={['REQUEST','TYPE','STAGE']} rows={ [['DWG-4102','Assembly','Review'],['DWG-4098','Electrical','Design']]}/>
+      </>}
+      {id === '11' && <>
+        <div className="unique-screen-heading"><div><small>FLEET / VEHICLE MANAGEMENT</small><h4>Vehicle activity</h4></div><span className="unique-filter">All vehicles ▾</span></div>
+        <div className="unique-metrics"><PreviewMetric label="Vehicles tracked" value="86"/><PreviewMetric label="Updates today" value="23"/><PreviewMetric label="Action alerts" value="02" tone="warn"/></div>
+        <div className="unique-vehicle-grid"><div><b>TS 09 AB 1234</b><strong>Assigned</strong><small>Driver updated · 09:42</small></div><div><b>TS 10 CD 4567</b><strong>In service</strong><small>Maintenance · 08:16</small></div></div>
+        <div className="unique-event-line"><i/> SharePoint item modified <span>Flow triggered · Notification sent</span></div>
+      </>}
+      {id === '12' && <>
+        <div className="unique-screen-heading"><div><small>NEXVAYU EDUCATION CLOUD / ADMIN</small><h4>Campus overview</h4></div><button>＋ Add campus</button></div>
+        <div className="unique-metrics"><PreviewMetric label="Students" value="2,480"/><PreviewMetric label="Employees" value="186"/><PreviewMetric label="Campuses" value="03"/></div>
+        <div className="unique-campus-grid"><div><b>NPR Main</b><strong>1,120</strong><small>Students · Active</small></div><div><b>NPR North</b><strong>780</strong><small>Students · Active</small></div><div><b>NPR South</b><strong>580</strong><small>Students · Active</small></div></div>
+        <div className="unique-module-row"><span>Admissions</span><span>Employees</span><span>Finance</span><span>Timetable</span></div>
+      </>}
+      {id === '13' && <>
+        <div className="unique-screen-heading"><div><small>IT DOSE / FINANCE MANAGEMENT</small><h4>Branch collection summary</h4></div><span className="unique-filter">This month ▾</span></div>
+        <div className="unique-metrics"><PreviewMetric label="Total collections" value="₹18.4L"/><PreviewMetric label="Outstanding" value="₹2.1L" tone="warn"/><PreviewMetric label="Transactions" value="1,284"/></div>
+        <div className="unique-branch-grid"><div><b>Hyderabad</b><strong>₹7.8L</strong><small>Collection 82%</small><i style={{width:'82%'}}/></div><div><b>Secunderabad</b><strong>₹5.2L</strong><small>Collection 74%</small><i style={{width:'74%'}}/></div><div><b>Warangal</b><strong>₹3.6L</strong><small>Collection 68%</small><i style={{width:'68%'}}/></div></div>
+        <PreviewRows headers={['PAYMENT','MODE','STATUS']} rows={ [['TXN-9081','UPI','Received'],['TXN-9078','Bank','Pending']]}/>
+      </>}
+      {id === '14' && <>
+        <div className="unique-screen-heading"><div><small>HUMAN RESOURCES / PEOPLE OPERATIONS</small><h4>Employee centre</h4></div><button>＋ Add employee</button></div>
+        <div className="unique-metrics"><PreviewMetric label="Employees" value="186"/><PreviewMetric label="Onboarding" value="08"/><PreviewMetric label="Leave requests" value="12"/></div>
+        <div className="unique-hr-layout"><div className="unique-employee-list"><span><b>AR</b><strong>Ananya Rao</strong><small>Finance · Active</small></span><span><b>SK</b><strong>Sai Kumar</strong><small>Operations · Onboarding</small></span><span><b>PD</b><strong>Priya Das</strong><small>IT · Leave review</small></span></div><div className="unique-hr-side"><b>Onboarding progress</b><PreviewBars items={[['Documents','100%','100%'],['IT setup','75%','75%'],['Orientation','50%','50%']]}/><div className="unique-leave-chip">12 leave requests awaiting review</div></div></div>
+      </>}
+    </div></div></div>
+    <div className="preview-caption"><span>PROJECT-SPECIFIC UI CONCEPT</span><span>Illustrative sample data · Not a live system</span></div>
   </div>
 }
-
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.65, ease: 'easeOut' } }
@@ -257,7 +322,7 @@ function App() {
                         return (
                           <motion.article className="project-card" key={project.id} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }} variants={fadeUp} whileHover={{ y: -6 }}>
                             <div className="project-top"><span>PROJECT / {project.id}</span><ExternalLink size={17} /></div>
-                            <ProjectPreview project={project} index={projectIndex} />
+                            <ProjectPreview project={project} />
                             <span className="project-type">{project.type}</span>
                             <h3>{project.title}</h3>
                             <p>{project.description}</p>
