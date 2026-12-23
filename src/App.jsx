@@ -6,41 +6,41 @@ import SectionHeading from './components/SectionHeading'
 import { profile, skillGroups, projects, timeline, education, certifications } from './data/profile'
 
 
-const TECH_LOGOS = {
-  'Power Apps': 'powerapps',
-  'Power Automate': 'powerautomate',
-  'Power Automate Desktop': 'powerautomate',
-  'SharePoint': 'microsoftsharepoint',
-  'Power BI': 'powerbi',
-  'Dataverse': 'microsoft',
-  'Microsoft Forms': 'microsoftforms',
-  'Teams': 'microsoftteams',
-  'React': 'react',
-  'NestJS': 'nestjs',
-  'PostgreSQL': 'postgresql',
-  'Prisma': 'prisma',
-  'JavaScript': 'javascript',
-  'HTML5': 'html5',
-  'CSS3': 'css3',
-  'Firebase': 'firebase',
-  'SQL': 'postgresql'
-}
-const TECH_COLORS = {
-  'Power Apps':'742774','Power Automate':'0066FF','SharePoint':'038387','Power BI':'E3A000',
-  'React':'149ECA','NestJS':'E0234E','PostgreSQL':'4169E1','Prisma':'2D3748',
-  'JavaScript':'D6A800','HTML5':'E34F26','CSS3':'1572B6','Firebase':'FF9100',
-  'Microsoft Forms':'008272','Teams':'6264A7','Dataverse':'5B5FC7'
-}
+const TECH_LOGOS = [
+  { match: ['power apps'], slug: 'powerapps', color: '742774' },
+  { match: ['power automate'], slug: 'powerautomate', color: '0066FF' },
+  { match: ['sharepoint'], slug: 'microsoftsharepoint', color: '038387' },
+  { match: ['power bi'], slug: 'powerbi', color: 'E3A000' },
+  { match: ['microsoft forms'], slug: 'microsoftforms', color: '008272' },
+  { match: ['teams'], slug: 'microsoftteams', color: '6264A7' },
+  { match: ['react'], slug: 'react', color: '149ECA' },
+  { match: ['nestjs'], slug: 'nestjs', color: 'E0234E' },
+  { match: ['postgresql', 'postgres'], slug: 'postgresql', color: '4169E1' },
+  { match: ['mysql'], slug: 'mysql', color: '4479A1' },
+  { match: ['firebase'], slug: 'firebase', color: 'FF9100' },
+  { match: ['prisma'], slug: 'prisma', color: '2D3748' },
+  { match: ['javascript'], slug: 'javascript', color: 'D6A800' },
+  { match: ['html5', 'html'], slug: 'html5', color: 'E34F26' },
+  { match: ['css3', 'css'], slug: 'css3', color: '1572B6' },
+  { match: ['python'], slug: 'python', color: '3776AB' },
+  { match: ['git'], slug: 'git', color: 'F05032' },
+  { match: ['github'], slug: 'github', color: '181717' }
+]
 function TechnologyLogo({ name }) {
   const normalized = name.toLowerCase()
-  const matchedKey = Object.keys(TECH_LOGOS).find(key => normalized.includes(key.toLowerCase()))
-  const slug = matchedKey ? TECH_LOGOS[matchedKey] : null
-  const color = (matchedKey && TECH_COLORS[matchedKey]) || '64748B'
-  const initials = name.split(/\\s+/).map(part => part[0]).join('').slice(0,2)
-  return <span className="tech-logo" title={name}>
-    {slug ? <img src={`https://cdn.simpleicons.org/${slug}/${color}`} alt="" loading="lazy" onError={event => { event.currentTarget.style.display='none'; event.currentTarget.nextSibling.style.display='grid' }} /> : null}
-    <span className="tech-logo-fallback">{initials}</span>
-  </span>
+  const brand = TECH_LOGOS.find(item => item.match.some(key => normalized.includes(key)))
+  const initials = name.split(/\s+/).map(part => part[0]).join('').slice(0, 2)
+  return (
+    <span className={\`tech-logo \${brand ? 'has-brand-logo' : 'has-skill-symbol'}\`} title={name} aria-hidden="true">
+      {brand ? (
+        <>
+          <img src={\`https://cdn.simpleicons.org/\${brand.slug}/\${brand.color}\`} alt="" loading="lazy"
+            onError={event => { event.currentTarget.style.display = 'none'; event.currentTarget.nextElementSibling.style.display = 'grid' }} />
+          <span className="tech-logo-fallback">{initials}</span>
+        </>
+      ) : <span className="tech-generic-mark"><Code2 size={13} /></span>}
+    </span>
+  )
 }
 
 const PREVIEW_DATA = [
@@ -108,7 +108,6 @@ function App() {
               <Scene />
               <div className="hero-profile-photo">
                 <img src="/My%20Profile%20Pic.png" alt={`${profile.name} — profile photo`} />
-                <span className="hero-photo-caption"><span className="hero-photo-status" /> POWER PLATFORM DEVELOPER</span>
               </div>
               <div className="orbit-label orbit-one"><span className="orbit-dot blue" /> POWER APPS</div>
               <div className="orbit-label orbit-two"><span className="orbit-dot purple" /> AUTOMATION</div>
