@@ -15,7 +15,6 @@ export const profile = {
     'Technology professional with 9+ years of overall professional experience, including 5+ years focused on Microsoft Power Platform development and 5+ years in IT development and automation. Experienced in designing and delivering business applications, workflow automation and enterprise solutions using Power Apps, Power Automate, SharePoint, Dataverse and Power BI, complemented by frontend, data and RPA technologies. Also brings experience in business operations, cross-functional coordination and corporate IT training.',
   experience: '9+',
   powerPlatformExperience: '5+',
-  itExperience: '5+'
 }
 
 export const skillGroups = [
@@ -23,7 +22,7 @@ export const skillGroups = [
     number: '01',
     title: 'Power Platform Engineering',
     subtitle: 'Low-code apps, workflow automation and intelligent business solutions',
-    skills: ['Power Apps Canvas Apps', 'Power Automate Cloud Flows', 'Power Automate Desktop (PAD)', 'Microsoft Dataverse', 'SharePoint Online', 'Power Platform ALM', 'AI Builder concepts', 'Copilot concepts']
+    skills: ['Power Apps Canvas Apps', 'Power Automate Cloud Flows', 'Power Automate Desktop (PAD)', 'Microsoft Dataverse', 'SharePoint Online', 'Power Platform ALM', 'AI Builder concepts', 'Microsoft Copilot 🤖']
   },
   {
     number: '02',
