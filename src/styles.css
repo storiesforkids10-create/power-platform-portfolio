@@ -1012,3 +1012,135 @@ body::before{
 .unique-leave-chip{margin-top:7px;padding:5px;border-radius:4px;background:#fff4df;color:#9b6a1c;font-size:5px}
 .unique-01 .unique-nav b{background:#0878d1}.unique-02 .unique-nav b{background:#6655b8}.unique-03 .unique-nav b{background:#07847e}.unique-04 .unique-nav b{background:#bd7900}.unique-05 .unique-nav b{background:#087e69}.unique-06 .unique-nav b{background:#c15b35}.unique-07 .unique-nav b{background:#3b6eb8}.unique-08 .unique-nav b{background:#16846c}.unique-09 .unique-nav b{background:#515eab}.unique-10 .unique-nav b{background:#3677a8}.unique-11 .unique-nav b{background:#64748b}.unique-12 .unique-nav b{background:#5b5fc7}.unique-13 .unique-nav b{background:#07847e}.unique-14 .unique-nav b{background:#a34d83}
 @media(max-width:640px){.unique-app-body{height:165px}.unique-screen{padding:7px}.unique-metric{padding:4px}.unique-metric strong{font-size:9px}.unique-screen-heading h4{font-size:8px}}
+
+
+/* Portfolio project demos: consistent product UI with clearer, project-specific visual identities */
+.project-preview.unique-preview{
+  height:282px;
+  border:1px solid rgba(126,160,196,.32);
+  border-radius:12px;
+  background:#f5f8fc;
+  box-shadow:0 12px 30px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.8);
+  transition:transform .28s ease,box-shadow .28s ease;
+}
+.project-card:hover .project-preview.unique-preview{
+  transform:translateY(-2px);
+  box-shadow:0 16px 34px rgba(0,0,0,.2);
+}
+.unique-app-body{height:232px;grid-template-columns:38px minmax(0,1fr)}
+.unique-nav{gap:15px;padding:13px 0}
+.unique-nav b{width:23px;height:23px;border-radius:7px;font-size:9px}
+.unique-nav i{width:14px;height:5px;border-radius:5px}
+.unique-screen{padding:12px 15px}
+.unique-screen-heading{margin-bottom:10px;gap:12px}
+.unique-screen-heading small{font-size:7px;letter-spacing:1px}
+.unique-screen-heading h4{font-size:12px;margin-top:4px}
+.unique-screen-heading button{padding:6px 9px;border-radius:5px;font-size:8px}
+.unique-filter{padding:5px 8px;font-size:8px}
+.unique-live{font-size:8px}
+.unique-metrics{gap:7px;margin-bottom:10px}
+.unique-metric{padding:8px 9px;border-radius:7px}
+.unique-metric small{font-size:7px}
+.unique-metric strong{font-size:14px;margin-top:4px}
+.unique-split{gap:8px}
+.unique-panel{padding:8px;border-radius:7px}
+.unique-panel>b,.unique-risk-list>b,.unique-hr-side>b{font-size:8px;margin-bottom:7px}
+.unique-bars{gap:7px;margin-top:8px}
+.unique-bar-row{grid-template-columns:82px minmax(0,1fr) 30px;gap:6px;font-size:7px}
+.unique-bar-row>div{height:7px}
+.unique-bar-row>b{font-size:7px}
+.unique-data-table{margin-top:8px;border-radius:7px}
+.unique-table-head,.unique-table-row{gap:6px;padding:6px 7px}
+.unique-table-head{font-size:7px}
+.unique-table-row{font-size:8px}
+.unique-flow{gap:6px;margin:10px 0;padding:9px;border-radius:7px}
+.unique-flow span,.unique-approval-track span{padding:5px 7px;font-size:7px}
+.unique-project-pills{gap:7px;margin-top:10px}
+.unique-project-pills span{padding:5px 7px;font-size:7px}
+.unique-stock-grid,.unique-campus-grid,.unique-branch-grid,.unique-vehicle-grid{gap:7px;margin:8px 0}
+.unique-stock-grid>div,.unique-campus-grid>div,.unique-branch-grid>div,.unique-vehicle-grid>div{padding:8px;border-radius:7px}
+.unique-stock-grid b,.unique-campus-grid b,.unique-branch-grid b,.unique-vehicle-grid b{font-size:7px}
+.unique-stock-grid strong,.unique-campus-grid strong,.unique-branch-grid strong,.unique-vehicle-grid strong{font-size:13px;margin:4px 0}
+.unique-stock-grid span,.unique-campus-grid small,.unique-branch-grid small,.unique-vehicle-grid small{font-size:7px}
+.unique-form-preview{gap:7px}
+.unique-form-preview>div{padding:8px;border-radius:7px}
+.unique-form-preview small,.unique-drawing-details small{font-size:7px}
+.unique-form-preview b{font-size:9px;margin-top:4px}
+.unique-approval-track{gap:7px;margin-top:12px}
+.unique-risk-layout{gap:12px;margin-top:7px}
+.unique-risk-matrix{padding:8px;border-radius:7px}
+.unique-risk-matrix>b{font-size:7px;margin-bottom:6px}
+.unique-risk-matrix>div{gap:3px}
+.unique-risk-matrix>div i{height:15px;border-radius:3px}
+.unique-risk-matrix small{font-size:7px;margin-top:6px}
+.unique-risk-list{gap:10px;padding:8px}
+.unique-risk-list span{gap:7px;font-size:8px}
+.unique-risk-list i{width:8px;height:8px}
+.unique-pipeline{gap:6px;margin:10px 0}
+.unique-pipeline>div{padding:8px 6px;border-radius:7px}
+.unique-pipeline>div>i{width:7px;height:7px}
+.unique-pipeline b{font-size:7px}
+.unique-pipeline small{font-size:7px;margin-top:4px}
+.unique-pipeline>span{width:12px}
+.unique-shift-board{grid-template-columns:88px 1fr;gap:10px;margin:14px 3px 7px}
+.shift-labels,.shift-tracks{grid-template-rows:repeat(3,17px);gap:6px}
+.shift-labels span{font-size:7px;line-height:17px}
+.shift-tracks i{height:10px;margin-top:3px}
+.unique-legend{gap:12px;font-size:7px}
+.unique-run-summary{gap:12px;margin:12px 0;padding:10px;border-radius:8px}
+.unique-run-summary>strong{font-size:21px}
+.unique-run-summary b{font-size:9px}
+.unique-run-summary small{font-size:7px;margin-top:4px}
+.unique-run-steps{gap:7px}
+.unique-run-steps span{padding:9px;border-radius:7px;font-size:8px}
+.unique-drawing-layout{gap:10px}
+.unique-drawing-sheet{height:112px}
+.unique-drawing-sheet>span{top:7px;left:8px;font-size:8px}
+.unique-drawing-sheet>small{bottom:7px;left:8px;font-size:7px}
+.unique-drawing-details{gap:6px;padding:6px}
+.unique-drawing-details b{font-size:9px}
+.unique-drawing-details span{font-size:8px}
+.unique-vehicle-grid strong{font-size:9px}
+.unique-event-line{gap:7px;margin-top:10px;font-size:8px}
+.unique-event-line i{width:8px;height:8px}
+.unique-event-line span{font-size:7px}
+.unique-module-row{gap:6px;margin-top:9px}
+.unique-module-row span{padding:7px 3px;font-size:7px}
+.unique-branch-grid>div{padding-bottom:12px}
+.unique-branch-grid strong{font-size:12px}
+.unique-branch-grid>div>i{left:8px;right:8px;bottom:6px;height:4px}
+.unique-employee-list{gap:6px}
+.unique-employee-list>span{grid-template-columns:25px 1fr;column-gap:7px;padding:6px;border-radius:7px}
+.unique-employee-list>span>b{width:23px;height:23px;font-size:8px}
+.unique-employee-list strong{font-size:8px}
+.unique-employee-list small{font-size:7px}
+.unique-hr-layout{gap:9px}
+.unique-hr-side{padding:7px;border-radius:7px}
+.unique-hr-side .unique-bars{gap:6px}
+.unique-hr-side .unique-bar-row{grid-template-columns:55px 1fr 25px}
+.unique-leave-chip{margin-top:9px;padding:7px;font-size:7px}
+.unique-01{--project-accent:#0878d1}.unique-02{--project-accent:#6655b8}
+.unique-03{--project-accent:#07847e}.unique-04{--project-accent:#bd7900}
+.unique-05{--project-accent:#087e69}.unique-06{--project-accent:#c15b35}
+.unique-07{--project-accent:#3b6eb8}.unique-08{--project-accent:#16846c}
+.unique-09{--project-accent:#515eab}.unique-10{--project-accent:#3677a8}
+.unique-11{--project-accent:#64748b}.unique-12{--project-accent:#5b5fc7}
+.unique-13{--project-accent:#07847e}.unique-14{--project-accent:#a34d83}
+.unique-preview .preview-windowbar{border-top:3px solid var(--project-accent);height:29px}
+.unique-preview .unique-nav b{background:var(--project-accent)}
+.unique-preview .unique-screen-heading button{background:var(--project-accent)}
+.unique-preview .unique-bar-row>div i{background:linear-gradient(90deg,var(--project-accent),#54b9d2)}
+.unique-preview .unique-run-summary{border-color:color-mix(in srgb,var(--project-accent) 22%,white)}
+.unique-preview .unique-run-summary>strong{color:var(--project-accent)}
+.unique-preview .unique-flow span.active,.unique-preview .unique-approval-track span.active{color:var(--project-accent);background:color-mix(in srgb,var(--project-accent) 12%,white)}
+@media(max-width:640px){
+  .project-preview.unique-preview{height:268px}
+  .unique-app-body{height:218px;grid-template-columns:32px minmax(0,1fr)}
+  .unique-screen{padding:9px}
+  .unique-screen-heading h4{font-size:10px}
+  .unique-metric{padding:6px}
+  .unique-metric strong{font-size:12px}
+  .unique-table-row{font-size:7px}
+  .unique-stock-grid b,.unique-campus-grid b,.unique-branch-grid b,.unique-vehicle-grid b{font-size:6px}
+}
+@media(prefers-reduced-motion:reduce){.project-preview.unique-preview{transition:none}.project-card:hover .project-preview.unique-preview{transform:none}}
