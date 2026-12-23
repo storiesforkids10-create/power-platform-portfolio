@@ -135,3 +135,24 @@ body{color:#242424;background:#f5f7fb;background-image:radial-gradient(ellipse a
 @keyframes m365-float{0%,100%{transform:translateY(0) rotateY(-9deg) rotateX(5deg)}50%{transform:translateY(-13px) rotateY(9deg) rotateX(-4deg)}}
 @media(max-width:700px){.experience-toolbar{align-items:flex-start;flex-direction:column;margin-left:0}.experience-pagination{margin-left:0;gap:10px}.m365-float-icon{width:48px;height:48px;border-radius:13px}.m365-float-icon b{width:28px;height:28px;font-size:15px}.m365-float-icon small{top:51px;font-size:7px}}
 @media(prefers-reduced-motion:reduce){.m365-float-icon{animation:none!important}}
+
+
+/* Official technology marks and per-project illustrative application previews */
+.tech-logo{width:21px;height:21px;flex:0 0 21px;display:inline-grid;place-items:center;position:relative}
+.tech-logo img{width:19px;height:19px;object-fit:contain;display:block}
+.tech-logo-fallback{display:none;place-items:center;width:19px;height:19px;border-radius:5px;background:#64748b;color:#fff;font-size:8px;font-weight:800}
+.skill-tag,.project-tech-tag{display:inline-flex!important;align-items:center;gap:7px;white-space:nowrap}
+.project-preview{height:224px;margin:17px 0 18px;border:1px solid rgba(100,116,139,.22);border-radius:10px;overflow:hidden;background:#f7f9fc;color:#263445;box-shadow:0 8px 24px rgba(15,23,42,.07);font-family:Inter,'DM Sans',sans-serif}
+.preview-windowbar{height:27px;display:flex;align-items:center;gap:10px;padding:0 10px;background:#edf1f6;border-bottom:1px solid #dce3ec;color:#64748b;font-size:8px}
+.preview-dots{display:flex;gap:3px}.preview-dots i{width:5px;height:5px;border-radius:50%;background:#aeb9c8}.preview-user{margin-left:auto;background:#dce9f8;color:#245b91;border-radius:50%;width:17px;height:17px;display:grid;place-items:center;font-size:7px;font-weight:800}
+.preview-body{height:174px;display:grid;grid-template-columns:34px 1fr}
+.preview-sidebar{background:#edf3fa;border-right:1px solid #e0e7ef;display:flex;align-items:center;flex-direction:column;gap:13px;padding:10px 0}
+.preview-sidebar b{display:grid;place-items:center;width:19px;height:19px;border-radius:5px;background:#0878d1;color:#fff;font-size:8px}
+.preview-sidebar span{width:12px;height:4px;border-radius:3px;background:#c4d0df}.preview-sidebar span.active{background:#0078d4;width:17px}
+.preview-main{padding:10px 12px;min-width:0}.preview-crumb{font-size:6px;letter-spacing:1px;color:#728197;font-weight:800}
+.preview-heading{display:flex;justify-content:space-between;align-items:center;margin:5px 0 8px;font-size:10px;color:#24364b}.preview-heading span{background:#0878d1;color:white;border-radius:4px;padding:4px 7px;font-size:7px}
+.preview-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.preview-metrics div{background:#fff;border:1px solid #e4eaf1;border-radius:5px;padding:6px 7px;min-width:0}.preview-metrics small{display:block;color:#77869a;font-size:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.preview-metrics b{display:block;color:#1c3654;font-size:12px;margin-top:3px}
+.preview-table{margin-top:8px;background:#fff;border:1px solid #e5ebf2;border-radius:5px;overflow:hidden}.preview-table-head,.preview-table-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding:5px 7px}.preview-table-head{background:#f0f4f8;color:#718096;font-size:6px;letter-spacing:.4px}.preview-table-row{border-top:1px solid #edf1f5;color:#536174;font-size:7px}.preview-table-row span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.preview-table-row .preview-status{color:#087e69;font-weight:700}
+.preview-caption{height:22px;display:flex;justify-content:space-between;align-items:center;padding:0 9px;background:#fff;border-top:1px solid #e5ebf2;color:#718096;font-size:6px;letter-spacing:.5px}
+.preview-2 .preview-sidebar b{background:#6655b8}.preview-3 .preview-sidebar b{background:#07847e}.preview-4 .preview-sidebar b{background:#bd7900}.preview-5 .preview-sidebar b{background:#087e69}.preview-6 .preview-sidebar b{background:#c15b35}.preview-7 .preview-sidebar b{background:#3b6eb8}.preview-8 .preview-sidebar b{background:#16846c}.preview-9 .preview-sidebar b{background:#515eab}.preview-10 .preview-sidebar b{background:#3677a8}.preview-11 .preview-sidebar b{background:#64748b}.preview-12 .preview-sidebar b{background:#5b5fc7}
+@media(max-width:640px){.project-preview{height:215px}.preview-body{height:165px}.preview-main{padding:8px}.preview-metrics div{padding:5px}.preview-metrics b{font-size:11px}}
