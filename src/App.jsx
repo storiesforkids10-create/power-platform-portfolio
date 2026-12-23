@@ -5,6 +5,73 @@ import Scene from './components/Scene'
 import SectionHeading from './components/SectionHeading'
 import { profile, skillGroups, projects, timeline, education, certifications } from './data/profile'
 
+
+const TECH_LOGOS = {
+  'Power Apps': 'powerapps',
+  'Power Automate': 'powerautomate',
+  'Power Automate Desktop': 'powerautomate',
+  'SharePoint': 'microsoftsharepoint',
+  'Power BI': 'powerbi',
+  'Dataverse': 'microsoft',
+  'Microsoft Forms': 'microsoftforms',
+  'Teams': 'microsoftteams',
+  'React': 'react',
+  'NestJS': 'nestjs',
+  'PostgreSQL': 'postgresql',
+  'Prisma': 'prisma',
+  'JavaScript': 'javascript',
+  'HTML5': 'html5',
+  'CSS3': 'css3',
+  'Firebase': 'firebase',
+  'SQL': 'postgresql'
+}
+const TECH_COLORS = {
+  'Power Apps':'742774','Power Automate':'0066FF','SharePoint':'038387','Power BI':'E3A000',
+  'React':'149ECA','NestJS':'E0234E','PostgreSQL':'4169E1','Prisma':'2D3748',
+  'JavaScript':'D6A800','HTML5':'E34F26','CSS3':'1572B6','Firebase':'FF9100',
+  'Microsoft Forms':'008272','Teams':'6264A7','Dataverse':'5B5FC7'
+}
+function TechnologyLogo({ name }) {
+  const slug = TECH_LOGOS[name]
+  const color = TECH_COLORS[name] || '64748B'
+  const initials = name.split(/\\s+/).map(part => part[0]).join('').slice(0,2)
+  return <span className="tech-logo" title={name}>
+    {slug ? <img src={`https://cdn.simpleicons.org/${slug}/${color}`} alt="" loading="lazy" onError={event => { event.currentTarget.style.display='none'; event.currentTarget.nextSibling.style.display='grid' }} /> : null}
+    <span className="tech-logo-fallback">{initials}</span>
+  </span>
+}
+
+const PREVIEW_DATA = [
+  {name:'Finance workspace',crumb:'FINANCE / OVERVIEW',metrics:[['Pending POs','24'],['Invoices','186'],['Budget used','68%']],columns:['REFERENCE','SUPPLIER','STATUS'],rows:[['PO-2048','Northwind Ltd','In review'],['INV-1192','Contoso Group','Approved'],['PO-2047','Fabrikam','Pending']]},
+  {name:'Spend approvals',crumb:'PROCUREMENT / APPROVALS',metrics:[['Awaiting review','12'],['Regions','06'],['This month','$84K']],columns:['REQUEST','COUNTRY','APPROVAL'],rows:[['SP-3021','United States','Regional'],['SP-3018','Germany','Manager'],['SP-3012','India','Approved']]},
+  {name:'Portfolio dashboard',crumb:'PORTFOLIO / PERFORMANCE',metrics:[['Active projects','18'],['On track','14'],['At risk','04']],columns:['INITIATIVE','OWNER','HEALTH'],rows:[['Digital Core','A. Kumar','On track'],['Cloud Enablement','S. Rao','At risk'],['Data Platform','M. Lee','On track']]},
+  {name:'Inventory control',crumb:'SUPPLY / INVENTORY',metrics:[['Items tracked','1,248'],['Low stock','09'],['Open requests','32']],columns:['ITEM','LOCATION','STOCK'],rows:[['Sensor kit','Hyderabad','In stock'],['Control unit','Bengaluru','Low'],['Robot arm','Pune','In stock']]},
+  {name:'Lab access centre',crumb:'ACCESS / REQUESTS',metrics:[['Open requests','08'],['Approved today','16'],['Review SLA','4h']],columns:['REQUESTOR','LAB','STATUS'],rows:[['R. Sharma','Materials','Manager review'],['P. Das','Testing','Approved'],['K. Rao','Research','Submitted']]},
+  {name:'Workplace risk register',crumb:'SAFETY / RISK REGISTER',metrics:[['Open risks','17'],['High priority','03'],['Actions closed','82%']],columns:['HAZARD','RISK LEVEL','ACTION'],rows:[['Manual handling','Medium','Assigned'],['Wet floor','High','In progress'],['Equipment','Low','Closed']]},
+  {name:'Operations command centre',crumb:'OPERATIONS / LIVE VIEW',metrics:[['Daily reports','42'],['Pending actions','07'],['Teams notified','19']],columns:['WORKSTREAM','OWNER','UPDATE'],rows:[['Pipeline checks','Operations','Complete'],['Site inspection','Field team','Active'],['Document review','Manager','Pending']]},
+  {name:'Workforce wellbeing',crumb:'PEOPLE / FATIGUE MONITOR',metrics:[['Employees','240'],['Need review','06'],['Compliant','97%']],columns:['EMPLOYEE','REST WINDOW','STATUS'],rows:[['Employee 014','12h','Compliant'],['Employee 028','8h','Review'],['Employee 041','11h','Compliant']]},
+  {name:'Automated report delivery',crumb:'RPA / RUN HISTORY',metrics:[['Runs today','01'],['Success rate','99%'],['Recipients','28']],columns:['PROCESS','LAST RUN','RESULT'],rows:[['Download dashboard','08:15','Success'],['Prepare workbook','08:17','Success'],['Email distribution','08:19','Sent']]},
+  {name:'Engineering request desk',crumb:'ENGINEERING / DRAWINGS',metrics:[['New requests','14'],['In design','09'],['Completed','36']],columns:['DRAWING ID','REQUEST TYPE','STAGE'],rows:[['DWG-4102','Assembly','Review'],['DWG-4098','Electrical','Design'],['DWG-4092','Layout','Complete']]},
+  {name:'Vehicle tracker',crumb:'FLEET / VEHICLE UPDATES',metrics:[['Vehicles','86'],['Updates today','23'],['Alerts','02']],columns:['VEHICLE','LATEST CHANGE','FLOW'],rows:[['TS 09 AB 1234','Status changed','Triggered'],['TS 10 CD 4567','Driver updated','Completed'],['TS 08 EF 8910','Location changed','Queued']]},
+  {name:'Education cloud admin',crumb:'CAMPUS / OVERVIEW',metrics:[['Students','2,480'],['Employees','186'],['Campuses','03']],columns:['CAMPUS','STUDENTS','STATUS'],rows:[['NPR Main','1,120','Active'],['NPR North','780','Active'],['NPR South','580','Active']]}
+]
+function ProjectPreview({ project, index }) {
+  const data = PREVIEW_DATA[index] || PREVIEW_DATA[0]
+  return <div className={`project-preview preview-${index+1}`} aria-label={`Illustrative sample interface for ${project.title}`}>
+    <div className="preview-windowbar"><span className="preview-dots"><i/><i/><i/></span><span>{data.name}</span><span className="preview-user">NK</span></div>
+    <div className="preview-body">
+      <aside className="preview-sidebar"><b>{project.shortLabel.slice(0,2)}</b><span className="active"/><span/><span/><span/></aside>
+      <div className="preview-main">
+        <div className="preview-crumb">{data.crumb}</div>
+        <div className="preview-heading"><strong>{data.name}</strong><span>＋ New</span></div>
+        <div className="preview-metrics">{data.metrics.map(([label,value])=><div key={label}><small>{label}</small><b>{value}</b></div>)}</div>
+        <div className="preview-table"><div className="preview-table-head">{data.columns.map(col=><b key={col}>{col}</b>)}</div>{data.rows.map(row=><div className="preview-table-row" key={row[0]}>{row.map((cell,j)=><span className={j===row.length-1?'preview-status':''} key={cell}>{cell}</span>)}</div>)}</div>
+      </div>
+    </div>
+    <div className="preview-caption"><span>ILLUSTRATIVE UI CONCEPT</span><span>Sample data · Not a live application</span></div>
+  </div>
+}
+
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.65, ease: 'easeOut' } }
@@ -71,7 +138,7 @@ function App() {
                     <div className="skill-card-top"><span>{group.number}</span><Icon size={24} /></div>
                     <h3>{group.title}</h3>
                     <p>{group.subtitle}</p>
-                    <div className="skill-tags">{group.skills.map(skill => <span key={skill}>{skill}</span>)}</div>
+                    <div className="skill-tags">{group.skills.map(skill => <span className="skill-tag" key={skill}><TechnologyLogo name={skill} />{skill}</span>)}</div>
                   </motion.article>
                 )
               })}
@@ -101,12 +168,12 @@ function App() {
               {projects.map((project, i) => (
                 <motion.article className="project-card" key={project.id} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }} variants={fadeUp} whileHover={{ y: -6 }}>
                   <div className="project-top"><span>PROJECT / {project.id}</span><ExternalLink size={17} /></div>
-                  <div className={`project-art art-${i + 1}`}><div className="art-orb" /><span>{project.shortLabel}</span></div>
+                  <ProjectPreview project={project} index={i} />
                   <span className="project-type">{project.type}</span>
                   <h3>{project.title}</h3>
                   <p>{project.description}</p>
                   <div className="project-outcome"><strong>Focus</strong><span>{project.outcome}</span></div>
-                  <div className="project-tags">{project.stack.map(tag => <span key={tag}>{tag}</span>)}</div>
+                  <div className="project-tags">{project.stack.map(tag => <span className="project-tech-tag" key={tag}><TechnologyLogo name={tag} />{tag}</span>)}</div>
                 </motion.article>
               ))}
             </div>
