@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { ArrowDown, ArrowUpRight, Download, Mail, Github, Linkedin, ExternalLink, Workflow, Database, Code2, Layers3, Sparkles } from 'lucide-react'
 import Navbar from './components/Navbar'
@@ -107,6 +108,9 @@ const fadeUp = {
 }
 
 function App() {
+  const [journeyExpanded, setJourneyExpanded] = useState(false)
+  const [journeyPage, setJourneyPage] = useState(0)
+
   return (
     <>
       <Navbar />
@@ -181,15 +185,40 @@ function App() {
         <section className="section" id="experience">
           <div className="container">
             <SectionHeading eyebrow="03 / EXPERIENCE" title={<>The journey so <span className="gradient-text">far.</span></>} text="A concise overview of professional experience and current technical focus." />
-            <div className="timeline">
-              {timeline.map((item, i) => (
-                <motion.div className="timeline-item" key={item.company} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
-                  <div className="timeline-marker">{String(i + 1).padStart(2, '0')}</div>
-                  <div className="timeline-period">{item.period}</div>
-                  <div><h3>{item.title}</h3><p className="experience-company">{item.company}</p><p>{item.description}</p></div>
-                </motion.div>
-              ))}
+            <div className="journey-controls">
+              <p className="journey-count">{timeline.length} CAREER MILESTONES · FROM 2016 TO PRESENT</p>
+              <button
+                className="experience-expand"
+                type="button"
+                aria-expanded={journeyExpanded}
+                aria-controls="career-timeline"
+                onClick={() => { setJourneyExpanded(!journeyExpanded); setJourneyPage(0) }}
+              >
+                {journeyExpanded ? 'Hide my journey' : 'Expand my journey'}
+                <span aria-hidden="true">{journeyExpanded ? '−' : '+'}</span>
+              </button>
             </div>
+            {journeyExpanded && (
+              <>
+                <div className="timeline" id="career-timeline">
+                  {timeline.slice(journeyPage * 3, journeyPage * 3 + 3).map((item, i) => {
+                    const itemNumber = journeyPage * 3 + i + 1
+                    return (
+                      <motion.div className="timeline-item" key={item.company} initial="hidden" animate="visible" variants={fadeUp}>
+                        <div className="timeline-marker">{String(itemNumber).padStart(2, '0')}</div>
+                        <div className="timeline-period">{item.period}</div>
+                        <div><h3>{item.title}</h3><p className="experience-company">{item.company}</p><p>{item.description}</p></div>
+                      </motion.div>
+                    )
+                  })}
+                </div>
+                <div className="experience-pagination" aria-label="Career journey pages">
+                  <button type="button" onClick={() => setJourneyPage(Math.max(0, journeyPage - 1))} disabled={journeyPage === 0}>← Previous</button>
+                  <span>Page {journeyPage + 1} of {Math.ceil(timeline.length / 3)}</span>
+                  <button type="button" onClick={() => setJourneyPage(Math.min(Math.ceil(timeline.length / 3) - 1, journeyPage + 1))} disabled={journeyPage >= Math.ceil(timeline.length / 3) - 1}>Next →</button>
+                </div>
+              </>
+            )}
           </div>
         </section>
 
