@@ -1144,3 +1144,56 @@ body::before{
   .unique-stock-grid b,.unique-campus-grid b,.unique-branch-grid b,.unique-vehicle-grid b{font-size:6px}
 }
 @media(prefers-reduced-motion:reduce){.project-preview.unique-preview{transition:none}.project-card:hover .project-preview.unique-preview{transform:none}}
+
+
+/* Colourful, consistently aligned technology icons inside skill and project labels */
+.tech-logo{
+  width:26px!important;
+  height:26px!important;
+  min-width:26px!important;
+  flex:0 0 26px!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  box-sizing:border-box;
+  border-radius:7px;
+  overflow:hidden;
+  background:color-mix(in srgb,var(--tech-color,#60a5fa) 15%,rgba(8,17,34,.96))!important;
+  border:1px solid color-mix(in srgb,var(--tech-color,#60a5fa) 48%,transparent)!important;
+  box-shadow:0 0 10px color-mix(in srgb,var(--tech-color,#60a5fa) 16%,transparent);
+  vertical-align:middle;
+}
+.tech-logo img{
+  display:block!important;
+  width:17px!important;
+  height:17px!important;
+  max-width:17px!important;
+  max-height:17px!important;
+  object-fit:contain!important;
+  object-position:center!important;
+}
+.tech-logo-custom,.tech-logo-fallback,.tech-generic-mark{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:19px;
+  height:19px;
+  flex:0 0 19px;
+  line-height:1;
+}
+.tech-logo-custom svg,.tech-generic-mark svg,.tech-logo-fallback svg{
+  display:block;
+  width:17px;
+  height:17px;
+  stroke:currentColor;
+}
+.skill-tag,.project-tech-tag{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  line-height:1.2;
+}
+@media(max-width:640px){
+  .tech-logo{width:24px!important;height:24px!important;min-width:24px!important;flex-basis:24px!important}
+  .tech-logo img{width:16px!important;height:16px!important}
+}
