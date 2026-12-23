@@ -7,6 +7,7 @@ const links = [
   ['Skills', '#skills'],
   ['Experience', '#experience'],
   ['Projects', '#projects'],
+  ['Education', '#education'],
   ['Contact', '#contact']
 ]
 
