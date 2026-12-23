@@ -192,7 +192,7 @@ body{color:#242424;background:#f5f7fb;background-image:radial-gradient(ellipse a
 @media(max-width:380px){.hero-profile-photo{width:166px;height:166px}.orbit-label{font-size:8px;padding:7px 8px}}
 
 
-/* Blue-only visual system, clean skill logos and animated Microsoft 365 app cloud */
+/* Blue-only visual system, clean skill logos and animated Power Platform tool icons */
 :root{
   --bg:#f2f7fd;--panel:#fff;--muted:#53677f;--line:rgba(15,75,130,.13);
   --blue:#0878d1;--purple:#0878d1;--cyan:#38a7ed;
@@ -212,8 +212,8 @@ body{
 .hero-visual::before{border-color:rgba(0,120,212,.17);box-shadow:0 0 70px rgba(0,120,212,.09),inset 0 0 70px rgba(0,120,212,.04)}
 .hero-visual::after{border-color:rgba(0,120,212,.18)}
 .visual-glow{background:linear-gradient(135deg,#0878d1,#54b7f2);opacity:.16}
-.m365-app-cloud{position:absolute;inset:0;z-index:5;pointer-events:none}
-.m365-app-float{
+.power-platform-icon-cloud{position:absolute;inset:0;z-index:5;pointer-events:none}
+.power-platform-tool-float{
   --radius:clamp(145px,19vw,205px);
   position:absolute;left:50%;top:50%;
   display:flex;flex-direction:column;align-items:center;gap:5px;
@@ -222,25 +222,18 @@ body{
   animation-delay:calc(var(--app-index) * -.47s);
   filter:drop-shadow(0 9px 10px rgba(19,69,112,.13));
 }
-.m365-app-float:nth-child(1){--angle:0deg}
-.m365-app-float:nth-child(2){--angle:36deg}
-.m365-app-float:nth-child(3){--angle:72deg}
-.m365-app-float:nth-child(4){--angle:108deg}
-.m365-app-float:nth-child(5){--angle:144deg}
-.m365-app-float:nth-child(6){--angle:180deg}
-.m365-app-float:nth-child(7){--angle:216deg}
-.m365-app-float:nth-child(8){--angle:252deg}
-.m365-app-float:nth-child(9){--angle:288deg}
-.m365-app-float:nth-child(10){--angle:324deg}
-.m365-app-tile{
+.power-platform-tool-float:nth-child(1){--angle:0deg}
+.power-platform-tool-float:nth-child(2){--angle:120deg}
+.power-platform-tool-float:nth-child(3){--angle:240deg}
+.power-platform-tool-tile{
   width:49px;height:49px;display:grid;place-items:center;border-radius:14px;
   background:linear-gradient(145deg,#fff,#eaf3fb);border:1px solid rgba(255,255,255,.95);
   box-shadow:7px 9px 18px rgba(23,75,120,.16),inset 1px 1px 2px #fff,inset -2px -3px 6px rgba(0,83,150,.07);
   transform:perspective(160px) rotateX(9deg) rotateY(-10deg);
 }
-.m365-app-tile img{width:27px;height:27px;object-fit:contain;display:block}
-.m365-app-fallback{display:none;width:27px;height:27px;place-items:center;border-radius:7px;background:#0878d1;color:#fff;font-size:15px}
-.m365-app-float small{
+.power-platform-tool-tile img{width:27px;height:27px;object-fit:contain;display:block}
+.power-platform-tool-fallback{display:none;width:27px;height:27px;place-items:center;border-radius:7px;background:#0878d1;color:#fff;font-size:15px}
+.power-platform-tool-float small{
   padding:3px 7px;border-radius:20px;background:rgba(255,255,255,.92);
   color:#31516f;font-size:8px;font-weight:800;letter-spacing:.2px;white-space:nowrap;
   box-shadow:0 3px 9px rgba(23,75,120,.08)
@@ -271,9 +264,9 @@ body{
   .hero-visual{min-height:340px;height:340px}
   .hero-profile-photo{width:180px;height:180px}
   .m365-app-cloud{transform:scale(.72)}
-  .m365-app-tile{width:43px;height:43px;border-radius:12px}
-  .m365-app-tile img{width:23px;height:23px}
-  .m365-app-float small{font-size:7px}
+  .power-platform-tool-tile{width:43px;height:43px;border-radius:12px}
+  .power-platform-tool-tile img{width:23px;height:23px}
+  .power-platform-tool-float small{font-size:7px}
   .skill-tags,.project-tags{gap:7px}
   .skill-tag,.project-tech-tag{min-height:35px;padding:6px 8px;font-size:11px;gap:7px}
 }
@@ -282,7 +275,7 @@ body{
   .hero-profile-photo{width:160px;height:160px}
 }
 @media(prefers-reduced-motion:reduce){
-  .m365-app-float,.skill-tag:hover .tech-logo,.project-tech-tag:hover .tech-logo{animation:none!important}
+  .power-platform-tool-float,.skill-tag:hover .tech-logo,.project-tech-tag:hover .tech-logo{animation:none!important}
 }
 
 /* Gentle continuous motion for programming, framework and database marks */
