@@ -15,21 +15,23 @@ const TECH_LOGOS = [
   { match: ['rbac', 'security roles'], file: 'rbac', color: '22C55E' },
   { match: ['sharepoint'], file: 'sharepoint', color: '038387' },
 
-  { match: ['dataverse'], slug: 'dataverse', color: '088142' },
-  { match: ['dynamics 365'], slug: 'microsoftdynamics365', color: '002050' },
-  { match: ['power platform'], slug: 'powerapps', color: '742774' },
-  { match: ['power bi'], slug: 'powerbi', color: 'E3A000' },
+  { match: ['power platform alm', 'alm'], file: 'power-platform-alm', color: '65A5FF' },
+  { match: ['dataverse security', 'dataverse'], file: 'dataverse', color: '088142' },
+  { match: ['dynamics 365', 'microsoft dynamics'], file: 'dynamics-365', color: '50A8FF' },
+  { match: ['business process digitization', 'process digitization'], file: 'business-process-digitization', color: '65C9FF' },
+  { match: ['power platform'], file: 'power-apps', color: '742774' },
+  { match: ['power bi'], file: 'power-bi', color: 'E3A000' },
   { match: ['microsoft forms'], slug: 'microsoftforms', color: '008272' },
   { match: ['teams'], slug: 'microsoftteams', color: '6264A7' },
   { match: ['react'], file: 'react', color: '149ECA' },
   { match: ['nestjs'], file: 'nestjs', color: 'E0234E' },
   { match: ['postgresql', 'postgres'], file: 'postgresql', color: '4169E1' },
   { match: ['mysql'], slug: 'mysql', color: '4479A1' },
-  { match: ['firebase'], slug: 'firebase', color: 'FF9100' },
+  { match: ['firebase'], file: 'firebase', color: 'FF9100' },
   { match: ['prisma'], slug: 'prisma', color: '2D3748' },
-  { match: ['javascript'], slug: 'javascript', color: 'D6A800' },
-  { match: ['html5', 'html'], slug: 'html5', color: 'E34F26' },
-  { match: ['css3', 'css'], slug: 'css3', color: '1572B6' },
+  { match: ['javascript'], file: 'javascript', color: 'D6A800' },
+  { match: ['html5', 'html'], file: 'html5', color: 'E34F26' },
+  { match: ['css3', 'css'], file: 'css3', color: '1572B6' },
   { match: ['python'], slug: 'python', color: '3776AB' },
   { match: ['git'], slug: 'git', color: 'F05032' },
   { match: ['github'], slug: 'github', color: '181717' }
@@ -41,9 +43,9 @@ const POWER_PLATFORM_TOOLS = [
   { name: 'Power Automate', file: 'power-automate', color: '0066FF', mark: 'PA' },
   { name: 'Dataverse', slug: 'dataverse', color: '088142', mark: 'DV' },
   { name: 'React', file: 'react', color: '149ECA', mark: 'R' },
-  { name: 'JavaScript', slug: 'javascript', color: 'D6A800', mark: 'JS' },
-  { name: 'HTML5', slug: 'html5', color: 'E34F26', mark: 'H5' },
-  { name: 'CSS', slug: 'css3', color: '1572B6', mark: 'CSS' }
+  { name: 'JavaScript', file: 'javascript', color: 'D6A800', mark: 'JS' },
+  { name: 'HTML5', file: 'html5', color: 'E34F26', mark: 'H5' },
+  { name: 'CSS', file: 'css3', color: '1572B6', mark: 'CSS' }
 ]
 
 function PowerPlatformToolIcon({ app, index }) {
