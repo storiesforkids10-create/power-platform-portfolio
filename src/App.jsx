@@ -252,6 +252,7 @@ function App() {
               <p className="lead">{profile.summary}</p>
               <div className="stats">
                 <div className="stat"><strong>{profile.experience}</strong><span>Years overall experience</span></div>
+                <div className="stat"><strong>{profile.powerPlatformExperience}</strong><span>Years Power Platform experience</span></div>
                 <div className="stat"><strong>{profile.itExperience}</strong><span>Years IT development & automation</span></div>
                 <div className="stat"><strong>04+</strong><span>Core technology areas</span></div>
               </div>
