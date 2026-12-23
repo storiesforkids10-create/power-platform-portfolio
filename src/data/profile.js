@@ -1,5 +1,5 @@
 // Update the contact placeholders below manually before publishing.
-// Keep private contact details out of public code until you are ready to share them.
+ // Keep private contact details out of public code until you are ready to share them.
 export const profile = {
   name: 'Nandakishore',
   role: 'Power Platform Developer',
@@ -12,8 +12,9 @@ export const profile = {
   resumePath: '/NANDAKISHORE%20BADUGU.docx',
   headline: 'Designing enterprise business applications and automating processes with Microsoft Power Platform.',
   summary:
-    'Technology professional with 8.5+ years of experience across IT development, enterprise application delivery, business operations and corporate training. Brings 5 years of core IT development experience focused on business application development and automation, 2+ years in executive responsibilities involving strategic decisions and cross-functional coordination, and 1 year of corporate IT training. Experienced in delivering user-centric solutions with Power Apps, Power Automate, SharePoint, Dataverse and Power BI, alongside web technologies and RPA.',
-  experience: '8.5+',
+    'Technology professional with 9+ years of overall professional experience, including 5+ years focused on Microsoft Power Platform development and 5+ years in IT development and automation. Experienced in designing and delivering business applications, workflow automation and enterprise solutions using Power Apps, Power Automate, SharePoint, Dataverse and Power BI, complemented by frontend, data and RPA technologies. Also brings experience in business operations, cross-functional coordination and corporate IT training.',
+  experience: '9+',
+  powerPlatformExperience: '5+',
   itExperience: '5+'
 }
 
@@ -115,8 +116,6 @@ export const projects = [
     type: 'Safety & risk management',
     description: 'Application for recording hazards, severity, likelihood, risk ratings and mitigation actions, with SharePoint record management and automated approvals, reminders and escalations.',
     stack: ['Power Apps', 'Power Automate', 'SharePoint'],
-    company: 'Haleon',
-    responsibilities: ["Developed a Power Apps-based Workplace Risk Assessment Tool to digitize and streamline workplace risk identification, assessment, and tracking.","Designed user-friendly Power Apps forms to capture risk details, hazards, severity, likelihood, risk ratings, and mitigation actions.","Used SharePoint to store and manage risk assessment records, action items, and supporting information.","Implemented Power Automate workflows for approvals, notifications, reminders, and escalations of pending mitigation actions.","Provided dashboards and status tracking to monitor identified risks, mitigation progress, and assessment completion.","Improved visibility and standardization by replacing manual risk tracking."],
     outcome: 'Digitized risk capture, mitigation follow-up and assessment tracking.'
   },
   {
@@ -147,8 +146,6 @@ export const projects = [
     type: 'Desktop automation / RPA',
     description: 'Power Automate Desktop process automating dashboard navigation, daily report downloads, file handling and email distribution to designated stakeholders.',
     stack: ['Power Automate Desktop', 'RPA', 'Email Automation'],
-    company: 'Haleon',
-    responsibilities: ["Developed an RPA solution using Power Automate Desktop to automate daily downloading of US Mega Channel Sales Dashboard reports.","Automated dashboard navigation, report downloading, and file handling to streamline daily sales reporting.","Automated distribution of downloaded reports to designated stakeholders through email.","Reduced manual effort and improved the efficiency, consistency, and timeliness of daily sales report delivery."],
     outcome: 'Improved consistency and timeliness of recurring sales report delivery.'
   },
   {
@@ -159,8 +156,6 @@ export const projects = [
     type: 'Request management',
     description: 'Power Apps and SharePoint solution for submitting, reviewing and tracking engineering drawing requests, with automated status updates and stakeholder notifications.',
     stack: ['Power Apps', 'Power Automate', 'SharePoint'],
-    company: 'Haleon',
-    responsibilities: ["Developed an Engineering Drawing Request Tool using Power Apps to streamline submission, review, and tracking of engineering drawing requests.","Created Power Apps forms for drawing request details, project information, drawing requirements, priority, and request status.","Used SharePoint for centralized storage and management of drawing requests and related information.","Implemented Power Automate workflows for request submission, approval and review notifications, status updates, and automated email alerts.","Enabled users to track requests from submission and review through completion.","Improved request visibility, tracking, and communication between engineering teams and stakeholders."],
     outcome: 'Structured request lifecycle tracking and communication.'
   },
   {
@@ -171,8 +166,6 @@ export const projects = [
     type: 'Workflow automation',
     description: 'SharePoint-triggered flows that detect changes to selected vehicle record fields and run conditional notifications, status updates and follow-up actions.',
     stack: ['Power Automate', 'SharePoint'],
-    company: 'Haleon',
-    responsibilities: ["Developed a Car Tracker Automation solution using Power Automate and SharePoint to automate vehicle tracking and related business processes.","Configured SharePoint-triggered Power Automate flows to detect changes when selected columns or records are modified.","Automated notifications, status updates, and follow-up actions based on changes to vehicle-related information.","Implemented conditional logic for vehicle status, assignment, service and maintenance updates, and other SharePoint field changes.","Reduced manual tracking and improved visibility of vehicle information through automated alerts and SharePoint-based tracking."],
     outcome: 'Reduced repetitive follow-up through event-driven automation.'
   },
   {
