@@ -875,3 +875,28 @@ body::before{
   .power-platform-tool-tile img,.power-platform-tool-fallback{width:30px!important;height:30px!important}
   .power-platform-tool-float small{font-size:8px!important;min-height:23px;padding:4px 7px!important}
 }
+
+
+/* Company-wise project portfolio grouping */
+.company-project-groups{display:flex;flex-direction:column;gap:46px}
+.company-project-group{min-width:0}
+.company-project-group-heading{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  margin:0 0 20px;padding:0 0 14px;border-bottom:1px solid rgba(65,157,231,.24)
+}
+.company-project-group-heading>div>span{
+  color:#66caff;font-size:9px;font-weight:800;letter-spacing:1.8px
+}
+.company-project-group-heading h3{
+  margin:5px 0 0;color:#eaf6ff;font:600 25px 'Space Grotesk',sans-serif;letter-spacing:-.5px
+}
+.company-project-count{
+  flex:0 0 auto;padding:7px 11px;border:1px solid rgba(65,157,231,.28);
+  border-radius:999px;background:rgba(0,120,212,.12);color:#9bdfff;
+  font-size:9px;font-weight:800;letter-spacing:1px
+}
+@media(max-width:640px){
+  .company-project-groups{gap:34px}
+  .company-project-group-heading h3{font-size:21px}
+  .company-project-count{font-size:8px;padding:6px 8px}
+}
