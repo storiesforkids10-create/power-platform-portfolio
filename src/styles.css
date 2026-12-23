@@ -156,3 +156,23 @@ body{color:#242424;background:#f5f7fb;background-image:radial-gradient(ellipse a
 .preview-caption{height:22px;display:flex;justify-content:space-between;align-items:center;padding:0 9px;background:#fff;border-top:1px solid #e5ebf2;color:#718096;font-size:6px;letter-spacing:.5px}
 .preview-2 .preview-sidebar b{background:#6655b8}.preview-3 .preview-sidebar b{background:#07847e}.preview-4 .preview-sidebar b{background:#bd7900}.preview-5 .preview-sidebar b{background:#087e69}.preview-6 .preview-sidebar b{background:#c15b35}.preview-7 .preview-sidebar b{background:#3b6eb8}.preview-8 .preview-sidebar b{background:#16846c}.preview-9 .preview-sidebar b{background:#515eab}.preview-10 .preview-sidebar b{background:#3677a8}.preview-11 .preview-sidebar b{background:#64748b}.preview-12 .preview-sidebar b{background:#5b5fc7}
 @media(max-width:640px){.project-preview{height:215px}.preview-body{height:165px}.preview-main{padding:8px}.preview-metrics div{padding:5px}.preview-metrics b{font-size:11px}}
+
+
+/* Professional profile portrait in the hero visual */
+.hero-profile-photo{
+  position:relative;z-index:3;width:min(290px,68%);height:340px;
+  padding:8px;border-radius:30px;overflow:hidden;
+  background:linear-gradient(145deg,rgba(0,120,212,.9),rgba(91,95,199,.75),rgba(13,148,136,.7));
+  box-shadow:0 24px 70px rgba(0,0,0,.28),0 0 45px rgba(0,120,212,.18);
+  transform:translateY(-8px);
+}
+.hero-profile-photo::before{content:"";position:absolute;inset:8px;border:1px solid rgba(255,255,255,.32);border-radius:23px;z-index:1;pointer-events:none}
+.hero-profile-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%;border-radius:23px;background:#e8eef8}
+.hero-photo-caption{position:absolute;z-index:2;left:18px;right:18px;bottom:18px;
+  display:flex;align-items:center;gap:8px;padding:11px 12px;border-radius:12px;
+  color:#fff;background:rgba(15,23,42,.78);backdrop-filter:blur(12px);
+  font-size:9px;font-weight:700;letter-spacing:1.2px;justify-content:center}
+.hero-photo-status{width:7px;height:7px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.16)}
+.hero-visual .scene{opacity:.48}
+@media(max-width:850px){.hero-profile-photo{width:245px;height:285px;transform:none}}
+@media(max-width:640px){.hero-profile-photo{width:205px;height:245px;border-radius:24px}.hero-profile-photo img{border-radius:17px}.hero-profile-photo::before{inset:7px;border-radius:17px}.hero-photo-caption{left:12px;right:12px;bottom:12px;font-size:8px;padding:9px 7px}}
