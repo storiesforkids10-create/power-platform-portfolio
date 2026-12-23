@@ -26,6 +26,33 @@ const TECH_LOGOS = [
   { match: ['git'], slug: 'git', color: 'F05032' },
   { match: ['github'], slug: 'github', color: '181717' }
 ]
+
+const M365_APPS = [
+  { name: 'Word', slug: 'microsoftword', color: '185ABD', mark: 'W' },
+  { name: 'Excel', slug: 'microsoftexcel', color: '107C41', mark: 'X' },
+  { name: 'PowerPoint', slug: 'microsoftpowerpoint', color: 'D24726', mark: 'P' },
+  { name: 'Outlook', slug: 'microsoftoutlook', color: '0078D4', mark: 'O' },
+  { name: 'Teams', slug: 'microsoftteams', color: '6264A7', mark: 'T' },
+  { name: 'OneDrive', slug: 'microsoftonedrive', color: '0078D4', mark: '1' },
+  { name: 'SharePoint', slug: 'microsoftsharepoint', color: '038387', mark: 'S' },
+  { name: 'Power Apps', slug: 'powerapps', color: '742774', mark: 'A' },
+  { name: 'Power Automate', slug: 'powerautomate', color: '0066FF', mark: 'F' },
+  { name: 'Power BI', slug: 'powerbi', color: 'E3A000', mark: 'B' }
+]
+
+function M365AppIcon({ app, index }) {
+  return (
+    <div className="m365-app-float" style={{ '--app-index': index }} title={app.name}>
+      <span className="m365-app-tile">
+        <img src={`https://cdn.simpleicons.org/${app.slug}/${app.color}`} alt="" loading="lazy"
+          onError={event => { event.currentTarget.style.display = 'none'; event.currentTarget.nextElementSibling.style.display = 'grid' }} />
+        <b className="m365-app-fallback">{app.mark}</b>
+      </span>
+      <small>{app.name}</small>
+    </div>
+  )
+}
+
 function TechnologyLogo({ name }) {
   const normalized = name.toLowerCase()
   const brand = TECH_LOGOS.find(item => item.match.some(key => normalized.includes(key)))
@@ -109,9 +136,9 @@ function App() {
               <div className="hero-profile-photo">
                 <img src="/My%20Profile%20Pic.png" alt={`${profile.name} — profile photo`} />
               </div>
-              <div className="orbit-label orbit-one"><span className="orbit-dot blue" /> POWER APPS</div>
-              <div className="orbit-label orbit-two"><span className="orbit-dot purple" /> AUTOMATION</div>
-              <div className="orbit-label orbit-three"><span className="orbit-dot cyan" /> DATAVERSE</div>
+              <div className="m365-app-cloud" aria-label="Microsoft 365 and Power Platform applications">
+                {M365_APPS.map((app, index) => <M365AppIcon key={app.name} app={app} index={index} />)}
+              </div>
               <div className="visual-caption"><Sparkles size={14} /> BUILD · AUTOMATE · IMPROVE</div>
             </motion.div>
           </div>
