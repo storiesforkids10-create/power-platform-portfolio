@@ -81,7 +81,7 @@ function TechnologyLogo({ name }) {
   const brand = TECH_LOGOS.find(item => item.match.some(key => normalized.includes(key)))
   const SkillIcon = SKILL_ICON_RULES.find(([pattern]) => pattern.test(name))?.[1] || Code2
   return (
-    <span className={`tech-logo ${brand ? 'has-brand-logo' : 'has-skill-symbol'}`} title={`${name} icon`} aria-hidden="true">
+    <span className={`tech-logo ${brand ? 'has-brand-logo' : 'has-skill-symbol'}`} style={{ '--tech-color': `#${brand?.color || '60a5fa'}` }} title={`${name} icon`} aria-hidden="true">
       {brand ? (
         <>
           <img src={`https://cdn.simpleicons.org/${brand.slug}/${brand.color}`} alt="" loading="lazy"
