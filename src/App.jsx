@@ -106,6 +106,10 @@ function App() {
             <motion.div className="hero-visual" initial={{ opacity: 0, scale: 0.86 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1 }}>
               <div className="visual-glow" />
               <Scene />
+              <div className="hero-profile-photo">
+                <img src="/My%20Profile%20Pic.png" alt={`${profile.name} — profile photo`} />
+                <span className="hero-photo-caption"><span className="hero-photo-status" /> POWER PLATFORM DEVELOPER</span>
+              </div>
               <div className="orbit-label orbit-one"><span className="orbit-dot blue" /> POWER APPS</div>
               <div className="orbit-label orbit-two"><span className="orbit-dot purple" /> AUTOMATION</div>
               <div className="orbit-label orbit-three"><span className="orbit-dot cyan" /> DATAVERSE</div>
