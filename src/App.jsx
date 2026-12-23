@@ -3,7 +3,7 @@ import { ArrowDown, ArrowUpRight, Download, Mail, Github, Linkedin, ExternalLink
 import Navbar from './components/Navbar'
 import Scene from './components/Scene'
 import SectionHeading from './components/SectionHeading'
-import { profile, skillGroups, projects, timeline } from './data/profile'
+import { profile, skillGroups, projects, timeline, education, certifications } from './data/profile'
 
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
@@ -87,7 +87,7 @@ function App() {
                 <motion.div className="timeline-item" key={item.title} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
                   <div className="timeline-marker">{String(i + 1).padStart(2, '0')}</div>
                   <div className="timeline-period">{item.period}</div>
-                  <div><h3>{item.title}</h3><p>{item.description}</p></div>
+                  <div><h3>{item.title}</h3><p className="experience-company">{item.company}</p><p>{item.description}</p></div>
                 </motion.div>
               ))}
             </div>
@@ -101,7 +101,7 @@ function App() {
               {projects.map((project, i) => (
                 <motion.article className="project-card" key={project.id} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }} variants={fadeUp} whileHover={{ y: -6 }}>
                   <div className="project-top"><span>PROJECT / {project.id}</span><ExternalLink size={17} /></div>
-                  <div className={`project-art art-${i + 1}`}><div className="art-orb" /><span>{['RISK', 'REQUEST', 'FLOW', 'RPA', 'SAAS'][i]}</span></div>
+                  <div className={`project-art art-${i + 1}`}><div className="art-orb" /><span>{project.shortLabel}</span></div>
                   <span className="project-type">{project.type}</span>
                   <h3>{project.title}</h3>
                   <p>{project.description}</p>
@@ -113,16 +113,45 @@ function App() {
           </div>
         </section>
 
+        <section className="section" id="education">
+          <div className="container">
+            <SectionHeading eyebrow="05 / EDUCATION & CERTIFICATIONS" title={<>Learning that supports <span className="gradient-text">delivery.</span></>} />
+            <div className="skills-grid">
+              <motion.article className="skill-card glass-card" initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
+                <div className="skill-card-top"><span>EDUCATION</span><Layers3 size={24} /></div>
+                {education.map(item => (
+                  <div className="credential-item" key={item.institution}>
+                    <h3>{item.qualification}</h3>
+                    <p>{item.institution} · {item.period}</p>
+                  </div>
+                ))}
+              </motion.article>
+              <motion.article className="skill-card glass-card" initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
+                <div className="skill-card-top"><span>CERTIFICATIONS</span><Sparkles size={24} /></div>
+                {certifications.map(item => (
+                  <div className="credential-item" key={item.name}>
+                    <h3>{item.name}</h3>
+                    <p>{item.code}</p>
+                    {item.url && <a className="credential-link" href={item.url} target="_blank" rel="noreferrer">Verify certificate <ExternalLink size={13} /></a>}
+                  </div>
+                ))}
+              </motion.article>
+            </div>
+          </div>
+        </section>
+
         <section className="section contact-section" id="contact">
           <div className="container contact-inner">
-            <span className="eyebrow">05 / GET IN TOUCH</span>
+            <span className="eyebrow">06 / GET IN TOUCH</span>
             <h2>Have a role or project<br />in mind<span className="gradient-text">?</span></h2>
             <p>I'm open to discussing Power Platform Developer and automation opportunities.</p>
             <a className="button button-primary" href={`mailto:${profile.email}?subject=Opportunity%20for%20Power%20Platform%20Developer`}>Contact me <ArrowUpRight size={17} /></a>
             <div className="contact-links">
               <a href={profile.linkedin} target="_blank" rel="noreferrer"><Linkedin size={17} /> LinkedIn</a>
               <a href={profile.github} target="_blank" rel="noreferrer"><Github size={17} /> GitHub</a>
+              <a href={profile.website} target="_blank" rel="noreferrer"><ExternalLink size={17} /> Website</a>
               <a href={`mailto:${profile.email}`}><Mail size={17} /> Email</a>
+              <a href={`tel:${profile.phone}`}>Phone</a>
             </div>
           </div>
         </section>
