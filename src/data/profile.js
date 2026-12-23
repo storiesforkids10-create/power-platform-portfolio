@@ -194,6 +194,16 @@ export const projects = [
     description: 'Finance management application for monitoring branch-wise collections, outstanding dues and multiple payment modes, with centralized transaction tracking and automated financial reports and dashboards.',
     stack: ['Power Apps', 'Power Automate', 'SharePoint'],
     outcome: 'Centralized multi-branch financial monitoring and improved visibility into collections, overdue balances and financial performance.'
+  },
+  {
+    id: '14',
+    company: 'Freelance',
+    shortLabel: 'HR TRACK',
+    title: 'HR Employee Tracker Application',
+    type: 'Human resources & employee management',
+    description: 'Freelance HR application for maintaining employee records and profiles, supporting employee onboarding, tracking attendance and managing leave requests.',
+    stack: ['Power Apps', 'Power Automate', 'SharePoint'],
+    outcome: 'Centralized employee information and streamlined key HR administration processes.'
   }
 ]
 
