@@ -31,10 +31,10 @@ function TechnologyLogo({ name }) {
   const brand = TECH_LOGOS.find(item => item.match.some(key => normalized.includes(key)))
   const initials = name.split(/\s+/).map(part => part[0]).join('').slice(0, 2)
   return (
-    <span className={\`tech-logo \${brand ? 'has-brand-logo' : 'has-skill-symbol'}\`} title={name} aria-hidden="true">
+    <span className={`tech-logo ${brand ? 'has-brand-logo' : 'has-skill-symbol'}`} title={name} aria-hidden="true">
       {brand ? (
         <>
-          <img src={\`https://cdn.simpleicons.org/\${brand.slug}/\${brand.color}\`} alt="" loading="lazy"
+          <img src={`https://cdn.simpleicons.org/${brand.slug}/${brand.color}`} alt="" loading="lazy"
             onError={event => { event.currentTarget.style.display = 'none'; event.currentTarget.nextElementSibling.style.display = 'grid' }} />
           <span className="tech-logo-fallback">{initials}</span>
         </>
