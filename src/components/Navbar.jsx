@@ -17,7 +17,7 @@ export default function Navbar() {
     <header className="nav-wrap">
       <nav className="nav container" aria-label="Main navigation">
         <a className="brand" href="#home" onClick={() => setOpen(false)}>
-          <span className="brand-mark">P</span><span>PORTFOLIO<span className="brand-dot">.</span></span>
+          <span className="brand-mark">N</span><span>NANDAKISHORE<span className="brand-dot">.</span></span>
         </a>
         <button className="mobile-toggle" onClick={() => setOpen(!open)} aria-label="Toggle navigation" aria-expanded={open}>
           {open ? <X size={21} /> : <Menu size={21} />}
