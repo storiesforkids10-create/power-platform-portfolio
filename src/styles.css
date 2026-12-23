@@ -16,3 +16,100 @@
 .credential-item h3{font:600 16px 'Space Grotesk',sans-serif;margin:0 0 7px}
 .credential-item p{color:var(--muted);font-size:12px;line-height:1.6;margin:0}
 .credential-link{display:inline-flex;align-items:center;gap:6px;color:#8eb6ff;font-size:11px;margin-top:10px}
+
+
+/* Refined motion, depth and luminous glass details */
+:root {
+  --blue: #68c7ff;
+  --purple: #a78bfa;
+  --cyan: #5eead4;
+}
+body {
+  background-image:
+    radial-gradient(ellipse at 12% 8%, rgba(56, 189, 248, .075), transparent 30%),
+    radial-gradient(ellipse at 88% 22%, rgba(139, 92, 246, .075), transparent 32%);
+  background-attachment: fixed;
+}
+.nav-wrap {
+  background: rgba(7, 10, 22, .76);
+  border-bottom-color: rgba(148, 163, 184, .12);
+}
+.brand-mark {
+  box-shadow: 0 0 22px rgba(96, 165, 250, .18), inset 0 0 14px rgba(139, 92, 246, .12);
+}
+.hero {
+  background:
+    radial-gradient(ellipse at 73% 46%, rgba(56, 189, 248, .13), transparent 34%),
+    radial-gradient(ellipse at 82% 28%, rgba(139, 92, 246, .13), transparent 33%),
+    radial-gradient(ellipse at 12% 12%, rgba(59, 130, 246, .08), transparent 32%);
+}
+.hero-visual::before {
+  content: '';
+  position: absolute;
+  width: min(76%, 410px);
+  aspect-ratio: 1;
+  border: 1px solid rgba(125, 211, 252, .12);
+  border-radius: 50%;
+  box-shadow: 0 0 70px rgba(56, 189, 248, .07), inset 0 0 70px rgba(139, 92, 246, .06);
+  animation: halo-breathe 7s ease-in-out infinite;
+}
+.hero-visual::after {
+  content: '';
+  position: absolute;
+  width: min(60%, 320px);
+  aspect-ratio: 1;
+  border: 1px dashed rgba(167, 139, 250, .2);
+  border-radius: 50%;
+  animation: halo-spin 32s linear infinite;
+}
+.visual-glow {
+  background: linear-gradient(135deg, #38bdf8, #8b5cf6);
+  opacity: .26;
+  animation: glow-breathe 6s ease-in-out infinite alternate;
+}
+.scene {
+  filter: drop-shadow(0 22px 48px rgba(56, 189, 248, .12));
+}
+.orbit-label {
+  border-color: rgba(125, 211, 252, .2);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, .18), inset 0 1px rgba(255,255,255,.04);
+  transition: transform .35s ease, border-color .35s ease, background .35s ease;
+}
+.orbit-label:hover {
+  transform: translateY(-4px);
+  border-color: rgba(125, 211, 252, .55);
+  background: rgba(18, 27, 48, .88);
+}
+.button-primary {
+  background: linear-gradient(115deg, #168bd2, #6655df 58%, #8b5cf6);
+  box-shadow: 0 10px 32px rgba(70, 105, 235, .25), inset 0 1px rgba(255,255,255,.18);
+}
+.button-primary:hover {
+  box-shadow: 0 14px 38px rgba(70, 105, 235, .38);
+}
+.glass-card, .project-card {
+  backdrop-filter: blur(14px);
+  box-shadow: 0 18px 55px rgba(0, 0, 0, .16), inset 0 1px rgba(255,255,255,.025);
+}
+.skill-card:hover, .project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 24px 58px rgba(0, 0, 0, .24), 0 0 28px rgba(96, 165, 250, .07);
+}
+.project-art {
+  border: 1px solid rgba(125, 211, 252, .1);
+}
+@keyframes halo-breathe {
+  0%, 100% { transform: scale(.96); opacity: .55; }
+  50% { transform: scale(1.04); opacity: 1; }
+}
+@keyframes halo-spin {
+  from { transform: rotate(0deg) scale(.98); }
+  to { transform: rotate(360deg) scale(.98); }
+}
+@keyframes glow-breathe {
+  from { opacity: .17; transform: scale(.92); }
+  to { opacity: .32; transform: scale(1.08); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-visual::before, .hero-visual::after, .visual-glow { animation: none !important; }
+}
