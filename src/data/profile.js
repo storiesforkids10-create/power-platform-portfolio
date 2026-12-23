@@ -9,7 +9,7 @@ export const profile = {
   website: 'www.nexvayu.com',
   linkedin: 'https://www.linkedin.com/in/nanda-k-546966361/',
   github: '',
-  resumePath: '/resume.pdf',
+  resumePath: '/NANDAKISHORE%20BADUGU.docx',
   headline: 'Designing enterprise business applications and automating processes with Microsoft Power Platform.',
   summary:
     'Technology professional with 8.5+ years of experience across IT development, enterprise application delivery, business operations and corporate training. Brings 5 years of core IT development experience focused on business application development and automation, 2+ years in executive responsibilities involving strategic decisions and cross-functional coordination, and 1 year of corporate IT training. Experienced in delivering user-centric solutions with Power Apps, Power Automate, SharePoint, Dataverse and Power BI, alongside web technologies and RPA.',
