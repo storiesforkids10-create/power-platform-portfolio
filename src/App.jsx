@@ -54,7 +54,7 @@ function PowerPlatformToolIcon({ app, index }) {
 const SKILL_ICON_RULES = [
   [/security|rbac|access control|dlp/i, ShieldCheck],
   [/data model|database|sql|dataverse/i, Database],
-  [/report|power bi|dashboard|financial/i, ChartNoAxesCombined],
+  [/report|power bi|dashboard|financial/i, BarChart3],
   [/ci.?cd|version control|git|alm/i, GitBranch],
   [/stakeholder|collaboration|team/i, Users],
   [/governance|architecture/i, Settings],
