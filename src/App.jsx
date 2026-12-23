@@ -8,8 +8,11 @@ import { profile, skillGroups, projects, timeline, education, certifications } f
 
 
 const TECH_LOGOS = [
+  { match: ['power automate desktop'], slug: 'powerautomate', color: '0066FF' },
   { match: ['power apps'], slug: 'powerapps', color: '742774' },
   { match: ['power automate'], slug: 'powerautomate', color: '0066FF' },
+  { match: ['rpa'], icon: Bot, color: 'F59E0B' },
+  { match: ['rbac', 'security roles'], icon: ShieldCheck, color: '22C55E' },
   { match: ['sharepoint'], slug: 'microsoftsharepoint', color: '038387' },
   { match: ['dataverse'], slug: 'dataverse', color: '088142' },
   { match: ['dynamics 365'], slug: 'microsoftdynamics365', color: '002050' },
@@ -83,11 +86,13 @@ function TechnologyLogo({ name }) {
   return (
     <span className={`tech-logo ${brand ? 'has-brand-logo' : 'has-skill-symbol'}`} style={{ '--tech-color': `#${brand?.color || '60a5fa'}` }} title={`${name} icon`} aria-hidden="true">
       {brand ? (
-        <>
-          <img src={`https://cdn.simpleicons.org/${brand.slug}/${brand.color}`} alt="" loading="lazy"
-            onError={event => { event.currentTarget.style.display = 'none'; event.currentTarget.nextElementSibling.style.display = 'grid' }} />
-          <span className="tech-logo-fallback"><SkillIcon size={14} strokeWidth={2.2} /></span>
-        </>
+        brand.icon ? <span className="tech-logo-custom" style={{ color: `#${brand.color}` }}><brand.icon size={17} strokeWidth={2.4} /></span> : (
+          <>
+            <img src={`https://cdn.simpleicons.org/${brand.slug}/${brand.color}`} alt="" loading="lazy"
+              onError={event => { event.currentTarget.style.display = 'none'; event.currentTarget.nextElementSibling.style.display = 'grid' }} />
+            <span className="tech-logo-fallback"><SkillIcon size={14} strokeWidth={2.2} /></span>
+          </>
+        )
       ) : <span className="tech-generic-mark"><SkillIcon size={15} strokeWidth={2.2} /></span>}
     </span>
   )
