@@ -353,3 +353,72 @@ body{
 .contact-section{background:linear-gradient(135deg,#e8f3fc,#f4f9fe)}
 .footer{border-top-color:rgba(8,94,165,.12)}
 .m365-float-icon b{background:#0878d1}
+
+
+/* Portfolio refinement: reliable brand marks, aligned icon tiles and 3D depth */
+.power-platform-icon-cloud{position:absolute;inset:0;z-index:5;pointer-events:none}
+.power-platform-tool-float{
+  --radius:clamp(148px,19vw,204px);
+  position:absolute;left:50%;top:50%;display:flex;flex-direction:column;align-items:center;gap:7px;
+  transform:translate(-50%,-50%) rotate(var(--angle)) translateY(calc(0px - var(--radius))) rotate(calc(0deg - var(--angle)));
+  animation:platform-orbit-float 5.8s ease-in-out infinite;
+  animation-delay:calc(var(--app-index) * -.65s);
+  filter:drop-shadow(0 12px 14px rgba(12,69,116,.18));
+}
+.power-platform-tool-float:nth-child(1){--angle:0deg}
+.power-platform-tool-float:nth-child(2){--angle:90deg}
+.power-platform-tool-float:nth-child(3){--angle:180deg}
+.power-platform-tool-float:nth-child(4){--angle:270deg}
+.power-platform-tool-tile{
+  width:58px;height:58px;display:grid;place-items:center;border-radius:17px;
+  background:linear-gradient(145deg,#fff 5%,#e5f3ff 100%);
+  border:1px solid rgba(255,255,255,.98);
+  box-shadow:9px 11px 22px rgba(20,79,126,.18),inset 1px 1px 3px #fff,inset -3px -4px 8px rgba(0,83,150,.08);
+  transform:perspective(240px) rotateX(10deg) rotateY(-9deg);
+}
+.power-platform-tool-tile img{display:block;width:34px;height:34px;object-fit:contain;object-position:center}
+.power-platform-tool-fallback{display:none;width:34px;height:34px;place-items:center;border-radius:10px;background:#0878d1;color:#fff;font-size:11px;font-weight:800}
+.power-platform-tool-float small{
+  padding:5px 9px;border:1px solid rgba(8,120,209,.12);border-radius:999px;
+  background:rgba(255,255,255,.96);color:#214c70;font-size:9px;font-weight:800;
+  letter-spacing:.15px;white-space:nowrap;box-shadow:0 5px 14px rgba(23,75,120,.1)
+}
+@keyframes platform-orbit-float{0%,100%{margin-top:0}50%{margin-top:-10px}}
+.tech-logo{width:25px;height:25px;min-width:25px;flex:0 0 25px;display:inline-grid;place-items:center}
+.tech-logo img{display:block;width:23px;height:23px;max-width:100%;max-height:100%;object-fit:contain;object-position:center}
+.tech-logo-fallback{display:none;width:23px;height:23px;place-items:center;color:#0878d1}
+.tech-generic-mark{width:23px;height:23px;display:grid;place-items:center;flex:0 0 23px;color:#0878d1}
+.skill-tag,.project-tech-tag{align-items:center;gap:8px;min-height:40px;padding:7px 12px;line-height:1.25}
+.skill-tag .tech-logo,.project-tech-tag .tech-logo{flex-shrink:0;align-self:center}
+.skill-card,.project-card{transform-style:preserve-3d;transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+.skill-card:hover,.project-card:hover{transform:translateY(-7px) perspective(900px) rotateX(1deg);box-shadow:0 24px 55px rgba(16,78,130,.16),0 7px 20px rgba(8,120,209,.08)}
+.experience-expand{
+  width:42px;height:42px;min-width:42px;padding:0;display:grid;place-items:center;
+  border-radius:50%;background:linear-gradient(145deg,#fff,#eaf5fd);
+  box-shadow:0 5px 14px rgba(8,120,209,.12);transition:transform .25s ease,box-shadow .25s ease
+}
+.experience-expand:hover{transform:translateY(-2px);box-shadow:0 9px 20px rgba(8,120,209,.2)}
+.journey-controls{margin-bottom:24px}
+.timeline{animation:journey-reveal .38s ease both}
+@media(max-width:850px){
+  .power-platform-tool-float{--radius:clamp(140px,20vw,178px)}
+  .power-platform-tool-tile{width:52px;height:52px}
+  .power-platform-tool-tile img{width:30px;height:30px}
+}
+@media(max-width:640px){
+  .power-platform-tool-float{--radius:132px}
+  .power-platform-tool-tile{width:44px;height:44px;border-radius:13px}
+  .power-platform-tool-tile img{width:25px;height:25px}
+  .power-platform-tool-float small{font-size:7px;padding:4px 6px}
+  .skill-tag,.project-tech-tag{min-height:36px;padding:6px 9px;font-size:11px;gap:7px}
+  .tech-logo,.tech-generic-mark{width:22px;height:22px;min-width:22px;flex-basis:22px}
+  .tech-logo img,.tech-logo-fallback{width:20px;height:20px}
+}
+@media(max-width:390px){
+  .power-platform-tool-float{--radius:119px}
+  .power-platform-tool-tile{width:40px;height:40px}
+  .power-platform-tool-tile img{width:23px;height:23px}
+}
+@media(prefers-reduced-motion:reduce){
+  .power-platform-tool-float,.tech-logo,.skill-card,.project-card{animation:none!important;transition:none!important}
+}
