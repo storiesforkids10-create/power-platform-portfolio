@@ -1295,3 +1295,22 @@ body::before{
 @media(max-width:390px){
   .power-platform-tool-float{--radius:132px}
 }
+
+
+/* Final responsive orbit correction: keep the badges outside the portrait on every screen */
+.power-platform-icon-cloud{transform:none!important}
+.power-platform-tool-float{--radius:clamp(178px,20vw,210px)}
+@media(max-width:850px){
+  .power-platform-icon-cloud{transform:none!important}
+  .power-platform-tool-float{--radius:158px}
+}
+@media(max-width:640px){
+  .power-platform-icon-cloud{transform:none!important}
+  .power-platform-tool-float{--radius:130px}
+  .power-platform-tool-tile{width:43px;height:43px}
+  .power-platform-tool-float small{font-size:7px;padding:3px 5px}
+}
+@media(max-width:390px){
+  .power-platform-tool-float{--radius:120px}
+  .power-platform-tool-tile{width:39px;height:39px}
+}
