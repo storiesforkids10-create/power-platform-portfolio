@@ -318,7 +318,6 @@ function App() {
                     </div>
                     <div className="projects-grid">
                       {companyProjects.map(project => {
-                        const projectIndex = projects.findIndex(item => item.id === project.id)
                         return (
                           <motion.article className="project-card" key={project.id} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }} variants={fadeUp} whileHover={{ y: -6 }}>
                             <div className="project-top"><span>PROJECT / {project.id}</span><ExternalLink size={17} /></div>
