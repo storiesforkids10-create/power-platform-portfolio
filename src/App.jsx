@@ -8,21 +8,22 @@ import { profile, skillGroups, projects, timeline, education, certifications } f
 
 
 const TECH_LOGOS = [
-  { match: ['power automate desktop'], slug: 'powerautomate', color: '0066FF' },
-  { match: ['power apps'], slug: 'powerapps', color: '742774' },
-  { match: ['power automate'], slug: 'powerautomate', color: '0066FF' },
-  { match: ['rpa'], icon: Bot, color: 'F59E0B' },
-  { match: ['rbac', 'security roles'], icon: ShieldCheck, color: '22C55E' },
-  { match: ['sharepoint'], slug: 'microsoftsharepoint', color: '038387' },
+  { match: ['power automate desktop'], file: 'power-automate', color: '0066FF' },
+  { match: ['power apps'], file: 'power-apps', color: '742774' },
+  { match: ['power automate'], file: 'power-automate', color: '0066FF' },
+  { match: ['rpa'], file: 'rpa', color: 'F59E0B' },
+  { match: ['rbac', 'security roles'], file: 'rbac', color: '22C55E' },
+  { match: ['sharepoint'], file: 'sharepoint', color: '038387' },
+
   { match: ['dataverse'], slug: 'dataverse', color: '088142' },
   { match: ['dynamics 365'], slug: 'microsoftdynamics365', color: '002050' },
   { match: ['power platform'], slug: 'powerapps', color: '742774' },
   { match: ['power bi'], slug: 'powerbi', color: 'E3A000' },
   { match: ['microsoft forms'], slug: 'microsoftforms', color: '008272' },
   { match: ['teams'], slug: 'microsoftteams', color: '6264A7' },
-  { match: ['react'], slug: 'react', color: '149ECA' },
-  { match: ['nestjs'], slug: 'nestjs', color: 'E0234E' },
-  { match: ['postgresql', 'postgres'], slug: 'postgresql', color: '4169E1' },
+  { match: ['react'], file: 'react', color: '149ECA' },
+  { match: ['nestjs'], file: 'nestjs', color: 'E0234E' },
+  { match: ['postgresql', 'postgres'], file: 'postgresql', color: '4169E1' },
   { match: ['mysql'], slug: 'mysql', color: '4479A1' },
   { match: ['firebase'], slug: 'firebase', color: 'FF9100' },
   { match: ['prisma'], slug: 'prisma', color: '2D3748' },
@@ -35,11 +36,11 @@ const TECH_LOGOS = [
 ]
 
 const POWER_PLATFORM_TOOLS = [
-  { name: 'Power Apps', slug: 'powerapps', color: '742774', mark: 'PA' },
-  { name: 'SharePoint', slug: 'microsoftsharepoint', color: '038387', mark: 'SP' },
-  { name: 'Power Automate', slug: 'powerautomate', color: '0066FF', mark: 'PA' },
+  { name: 'Power Apps', file: 'power-apps', color: '742774', mark: 'PA' },
+  { name: 'SharePoint', file: 'sharepoint', color: '038387', mark: 'SP' },
+  { name: 'Power Automate', file: 'power-automate', color: '0066FF', mark: 'PA' },
   { name: 'Dataverse', slug: 'dataverse', color: '088142', mark: 'DV' },
-  { name: 'React', slug: 'react', color: '149ECA', mark: 'R' },
+  { name: 'React', file: 'react', color: '149ECA', mark: 'R' },
   { name: 'JavaScript', slug: 'javascript', color: 'D6A800', mark: 'JS' },
   { name: 'HTML5', slug: 'html5', color: 'E34F26', mark: 'H5' },
   { name: 'CSS', slug: 'css3', color: '1572B6', mark: 'CSS' }
@@ -49,7 +50,7 @@ function PowerPlatformToolIcon({ app, index }) {
   return (
     <div className="power-platform-tool-float" style={{ '--app-index': index, '--app-color': `#${app.color}` }} title={app.name}>
       <span className="power-platform-tool-tile">
-        <img src={`https://cdn.simpleicons.org/${app.slug}/${app.color}`} alt="" loading="lazy"
+        <img src={app.file ? `/icons/technology/${app.file}.svg` : `https://cdn.simpleicons.org/${app.slug}/${app.color}`} alt="" loading="lazy"
           onError={event => { event.currentTarget.style.display = 'none'; event.currentTarget.nextElementSibling.style.display = 'grid' }} />
         <b className="power-platform-tool-fallback">{app.mark}</b>
       </span>
@@ -86,9 +87,9 @@ function TechnologyLogo({ name }) {
   return (
     <span className={`tech-logo ${brand ? 'has-brand-logo' : 'has-skill-symbol'}`} style={{ '--tech-color': `#${brand?.color || '60a5fa'}` }} title={`${name} icon`} aria-hidden="true">
       {brand ? (
-        brand.icon ? <span className="tech-logo-custom" style={{ color: `#${brand.color}` }}><brand.icon size={17} strokeWidth={2.4} /></span> : (
+        brand.file ? <img src={`/icons/technology/${brand.file}.svg`} alt="" loading="lazy" /> : brand.icon ? <span className="tech-logo-custom" style={{ color: `#${brand.color}` }}><brand.icon size={17} strokeWidth={2.4} /></span> : (
           <>
-            <img src={`https://cdn.simpleicons.org/${brand.slug}/${brand.color}`} alt="" loading="lazy"
+            <img src={`/icons/technology/${brand.file || brand.slug}.svg`} alt="" loading="lazy"
               onError={event => { event.currentTarget.style.display = 'none'; event.currentTarget.nextElementSibling.style.display = 'grid' }} />
             <span className="tech-logo-fallback"><SkillIcon size={14} strokeWidth={2.2} /></span>
           </>
