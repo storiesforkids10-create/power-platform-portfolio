@@ -186,7 +186,7 @@ function ProjectPreview({ project }) {
         <div className="unique-metrics"><PreviewMetric label="Employees" value="186"/><PreviewMetric label="Onboarding" value="08"/><PreviewMetric label="Leave requests" value="12"/></div>
         <div className="unique-hr-layout"><div className="unique-employee-list"><span><b>AR</b><strong>Ananya Rao</strong><small>Finance · Active</small></span><span><b>SK</b><strong>Sai Kumar</strong><small>Operations · Onboarding</small></span><span><b>PD</b><strong>Priya Das</strong><small>IT · Leave review</small></span></div><div className="unique-hr-side"><b>Onboarding progress</b><PreviewBars items={[['Documents','100%','100%'],['IT setup','75%','75%'],['Orientation','50%','50%']]}/><div className="unique-leave-chip">12 leave requests awaiting review</div></div></div>
       </>}
-    </div></div></div>
+    </div></div>
     <div className="preview-caption"><span>PROJECT-SPECIFIC UI CONCEPT</span><span>Illustrative sample data · Not a live system</span></div>
   </div>
 }
