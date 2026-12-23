@@ -39,7 +39,7 @@ const POWER_PLATFORM_TOOLS = [
   { name: 'React', slug: 'react', color: '149ECA', mark: 'R' },
   { name: 'JavaScript', slug: 'javascript', color: 'D6A800', mark: 'JS' },
   { name: 'HTML5', slug: 'html5', color: 'E34F26', mark: 'H5' },
-  { name: 'CSS3', slug: 'css3', color: '1572B6', mark: 'C3' }
+  { name: 'CSS', slug: 'css3', color: '1572B6', mark: 'CSS' }
 ]
 
 function PowerPlatformToolIcon({ app, index }) {
