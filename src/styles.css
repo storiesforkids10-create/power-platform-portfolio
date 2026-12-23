@@ -284,3 +284,12 @@ body{
 @media(prefers-reduced-motion:reduce){
   .m365-app-float,.skill-tag:hover .tech-logo,.project-tech-tag:hover .tech-logo{animation:none!important}
 }
+
+/* Gentle continuous motion for programming, framework and database marks */
+.tech-logo{animation:tech-float 4s ease-in-out infinite;animation-delay:calc(var(--tech-index, 0) * -.22s)}
+.skill-tag:nth-child(4n+1) .tech-logo,.project-tech-tag:nth-child(4n+1) .tech-logo{--tech-index:1}
+.skill-tag:nth-child(4n+2) .tech-logo,.project-tech-tag:nth-child(4n+2) .tech-logo{--tech-index:2}
+.skill-tag:nth-child(4n+3) .tech-logo,.project-tech-tag:nth-child(4n+3) .tech-logo{--tech-index:3}
+.skill-tag:nth-child(4n) .tech-logo,.project-tech-tag:nth-child(4n) .tech-logo{--tech-index:4}
+@keyframes tech-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@media(prefers-reduced-motion:reduce){.tech-logo{animation:none!important}}
