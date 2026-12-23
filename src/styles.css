@@ -422,3 +422,43 @@ body{
 @media(prefers-reduced-motion:reduce){
   .power-platform-tool-float,.tech-logo,.skill-card,.project-card{animation:none!important;transition:none!important}
 }
+
+
+/* Projects delivered within the Haleon experience entry */
+.company-projects{
+  margin-top:22px;padding:18px;border:1px solid rgba(8,120,209,.16);
+  border-radius:16px;background:linear-gradient(145deg,rgba(255,255,255,.94),rgba(235,246,255,.78));
+  box-shadow:0 12px 30px rgba(18,73,116,.07)
+}
+.company-projects-heading{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  margin-bottom:14px;color:#075da8;font-size:10px;font-weight:850;letter-spacing:1.05px
+}
+.company-projects-heading span:last-child{
+  padding:5px 9px;border-radius:999px;background:#e2f1fc;color:#075da8;white-space:nowrap
+}
+.company-project{
+  padding:16px 0;border-top:1px solid rgba(8,120,209,.13)
+}
+.company-project:first-of-type{border-top:0;padding-top:4px}
+.company-project-title{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.company-project-title h4{margin:0;color:#173b5b;font-size:15px;font-weight:800;line-height:1.45}
+.company-project-title>span{flex:0 0 auto;color:#0878d1;font-size:10px;font-weight:750;text-align:right}
+.company-project>p{margin:8px 0;color:#526a80;font-size:12px;line-height:1.7}
+.company-project ul{margin:10px 0 12px;padding-left:18px;color:#425d75}
+.company-project li{padding:3px 0 3px 2px;font-size:12px;line-height:1.65}
+.company-project li::marker{color:#0878d1}
+.company-project-stack{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.company-project-stack>span{
+  display:inline-flex;align-items:center;gap:6px;padding:5px 9px;border:1px solid rgba(8,120,209,.12);
+  border-radius:999px;background:#fff;color:#315674;font-size:10px;font-weight:700
+}
+.company-project-stack .tech-logo{width:17px;height:17px;min-width:17px;flex-basis:17px}
+.company-project-stack .tech-logo img,.company-project-stack .tech-logo-fallback,.company-project-stack .tech-generic-mark{width:16px;height:16px}
+@media(max-width:640px){
+ .company-projects{padding:13px;margin-top:16px}
+ .company-project-title{flex-direction:column;gap:4px}
+ .company-project-title>span{text-align:left}
+ .company-projects-heading{font-size:9px;letter-spacing:.6px}
+ .company-project li,.company-project>p{font-size:11px}
+}
