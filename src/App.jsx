@@ -32,8 +32,10 @@ const TECH_COLORS = {
   'Microsoft Forms':'008272','Teams':'6264A7','Dataverse':'5B5FC7'
 }
 function TechnologyLogo({ name }) {
-  const slug = TECH_LOGOS[name]
-  const color = TECH_COLORS[name] || '64748B'
+  const normalized = name.toLowerCase()
+  const matchedKey = Object.keys(TECH_LOGOS).find(key => normalized.includes(key.toLowerCase()))
+  const slug = matchedKey ? TECH_LOGOS[matchedKey] : null
+  const color = (matchedKey && TECH_COLORS[matchedKey]) || '64748B'
   const initials = name.split(/\\s+/).map(part => part[0]).join('').slice(0,2)
   return <span className="tech-logo" title={name}>
     {slug ? <img src={`https://cdn.simpleicons.org/${slug}/${color}`} alt="" loading="lazy" onError={event => { event.currentTarget.style.display='none'; event.currentTarget.nextSibling.style.display='grid' }} /> : null}
