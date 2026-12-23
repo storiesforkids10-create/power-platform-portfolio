@@ -305,3 +305,51 @@ body{
   .experience-pagination{flex-wrap:wrap}
 }
 @media(prefers-reduced-motion:reduce){#career-timeline{animation:none}}
+
+
+/* Final consistent blue-only website theme */
+:root{
+  color-scheme:light;
+  --bg:#f1f7fd;
+  --panel:#ffffff;
+  --muted:#52677f;
+  --line:rgba(8,94,165,.16);
+  --blue:#0878d1;
+  --purple:#0878d1;
+  --cyan:#38a7ed;
+}
+body{
+  color:#173653;
+  background-color:#f1f7fd;
+  background-image:
+    radial-gradient(ellipse at 10% 4%,rgba(8,120,209,.12),transparent 34%),
+    radial-gradient(ellipse at 90% 16%,rgba(56,167,237,.10),transparent 32%);
+}
+.nav-wrap{background:rgba(248,252,255,.94);border-bottom-color:rgba(8,94,165,.14)}
+.brand-mark{background:linear-gradient(145deg,#075da8,#1598e5);box-shadow:0 5px 16px rgba(8,120,209,.22)}
+.nav-cta{color:#075da8;border-color:rgba(8,120,209,.28);background:#eaf5fd}
+.hero{background:linear-gradient(120deg,rgba(255,255,255,.92),rgba(229,242,253,.94))}
+.hero h1,.hero h2,.section-heading h2,.contact-inner h2{color:#173653}
+.hero h2{color:#49647e}
+.hero-kicker,.eyebrow{color:#086db8}
+.gradient-text{background-image:linear-gradient(105deg,#075da8,#0878d1 55%,#45b5ef)}
+.button-primary{background:linear-gradient(110deg,#075da8,#0878d1 58%,#35a8eb);box-shadow:0 8px 22px rgba(8,120,209,.22);color:#fff}
+.button-secondary{border-color:rgba(8,94,165,.18);background:#fff;color:#244766}
+.hero-socials a:hover{color:#0878d1}
+.visual-glow{background:linear-gradient(135deg,#0878d1,#55b8f2)}
+.orbit-label{border-color:rgba(8,120,209,.2);color:#244766;background:rgba(255,255,255,.92)}
+.blue,.purple,.cyan{background:#168bd2}
+.section-muted{background:linear-gradient(180deg,#eaf3fb,#f5f9fd);border-color:rgba(8,94,165,.09)}
+.glass-card,.project-card{border-color:rgba(8,94,165,.13);box-shadow:0 12px 34px rgba(20,75,120,.07)}
+.skill-card-top,.project-type,.project-outcome strong{color:#0878d1}
+.skill-card:hover,.project-card:hover{border-color:rgba(8,120,209,.38);box-shadow:0 18px 42px rgba(20,75,120,.13)}
+.stat{border-left-color:#0878d1}
+.timeline{border-left-color:rgba(8,120,209,.34)}
+.timeline-marker{border-color:#0878d1;color:#075da8;box-shadow:0 3px 12px rgba(8,120,209,.13)}
+.timeline-period,.experience-company{color:#075da8!important}
+.experience-expand,.experience-pagination button{border-color:rgba(8,120,209,.25);color:#075da8}
+.experience-expand:hover,.experience-pagination button:not(:disabled):hover{background:#eaf5fd;border-color:#0878d1}
+.journey-controls{border-color:rgba(8,120,209,.17);background:rgba(255,255,255,.9)}
+.contact-section{background:linear-gradient(135deg,#e8f3fc,#f4f9fe)}
+.footer{border-top-color:rgba(8,94,165,.12)}
+.m365-float-icon b{background:#0878d1}
