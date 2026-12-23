@@ -84,7 +84,7 @@ function App() {
             <SectionHeading eyebrow="03 / EXPERIENCE" title={<>The journey so <span className="gradient-text">far.</span></>} text="A concise overview of professional experience and current technical focus." />
             <div className="timeline">
               {timeline.map((item, i) => (
-                <motion.div className="timeline-item" key={item.title} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
+                <motion.div className="timeline-item" key={item.company} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
                   <div className="timeline-marker">{String(i + 1).padStart(2, '0')}</div>
                   <div className="timeline-period">{item.period}</div>
                   <div><h3>{item.title}</h3><p className="experience-company">{item.company}</p><p>{item.description}</p></div>
