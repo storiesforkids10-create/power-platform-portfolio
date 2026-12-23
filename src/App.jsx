@@ -35,7 +35,11 @@ const POWER_PLATFORM_TOOLS = [
   { name: 'Power Apps', slug: 'powerapps', color: '742774', mark: 'PA' },
   { name: 'SharePoint', slug: 'microsoftsharepoint', color: '038387', mark: 'SP' },
   { name: 'Power Automate', slug: 'powerautomate', color: '0066FF', mark: 'PA' },
-  { name: 'Dataverse', slug: 'dataverse', color: '088142', mark: 'DV' }
+  { name: 'Dataverse', slug: 'dataverse', color: '088142', mark: 'DV' },
+  { name: 'React', slug: 'react', color: '149ECA', mark: 'R' },
+  { name: 'JavaScript', slug: 'javascript', color: 'D6A800', mark: 'JS' },
+  { name: 'HTML5', slug: 'html5', color: 'E34F26', mark: 'H5' },
+  { name: 'CSS3', slug: 'css3', color: '1572B6', mark: 'C3' }
 ]
 
 function PowerPlatformToolIcon({ app, index }) {
