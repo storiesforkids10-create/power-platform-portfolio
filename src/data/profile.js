@@ -20,27 +20,39 @@ export const profile = {
 export const skillGroups = [
   {
     number: '01',
-    title: 'Microsoft Power Platform',
-    subtitle: 'Enterprise low-code application development',
-    skills: ['Power Apps Canvas Apps', 'Power Automate Cloud Flows', 'Power Automate Desktop (PAD)', 'Dataverse', 'AI Builder concepts', 'Copilot concepts', 'Power Platform ALM']
+    title: 'Power Platform Engineering',
+    subtitle: 'Low-code apps, workflow automation and intelligent business solutions',
+    skills: ['Power Apps Canvas Apps', 'Power Automate Cloud Flows', 'Power Automate Desktop (PAD)', 'Microsoft Dataverse', 'SharePoint Online', 'Power Platform ALM', 'AI Builder concepts', 'Copilot concepts']
   },
   {
     number: '02',
-    title: 'Microsoft 365 & Data',
-    subtitle: 'Business data, governance and reporting',
-    skills: ['SharePoint Online', 'Microsoft Dynamics 365', 'Power BI', 'Data Modeling', 'Security Roles & RBAC', 'Governance & DLP', 'Basic SQL', 'Financial Reporting']
+    title: 'Frontend & User Experiences',
+    subtitle: 'Responsive interfaces for web and mobile applications',
+    skills: ['JavaScript', 'React JS', 'HTML5', 'CSS3', 'Responsive Web Design', 'User-centric UI Design', 'Mobile & Web Applications']
   },
   {
     number: '03',
-    title: 'Web & Application Development',
-    subtitle: 'Connected web and mobile experiences',
-    skills: ['JavaScript', 'React JS', 'HTML5', 'CSS3', 'Responsive UI', 'Firebase', 'REST APIs', 'JSON']
+    title: 'Backend, Data & Integration',
+    subtitle: 'Application data, connectivity and reporting foundations',
+    skills: ['Firebase', 'Basic SQL', 'Data Integration', 'REST APIs', 'JSON', 'Data Modeling', 'Data Transformation', 'Power BI', 'Financial Reporting']
   },
   {
     number: '04',
-    title: 'Solution Delivery & Leadership',
-    subtitle: 'From requirements to deployment and support',
-    skills: ['Solution Architecture', 'Workflow Automation', 'CI/CD Concepts', 'Version Control', 'Agile & Scrum', 'Debugging & Logging', 'Stakeholder Engagement', 'Cross-functional Collaboration']
+    title: 'Governance, Security & Performance',
+    subtitle: 'Reliable, secure and well-governed enterprise solutions',
+    skills: ['Security Roles & RBAC', 'Access Control', 'Governance & DLP', 'Dataverse Security', 'Performance Optimization', 'Interactive Dashboards', 'Application Support']
+  },
+  {
+    number: '05',
+    title: 'Architecture & Solution Delivery',
+    subtitle: 'End-to-end design, digitization and enterprise implementation',
+    skills: ['Solution Architecture', 'End-to-end Application Design', 'Workflow Automation', 'Business Process Digitization', 'Microsoft Dynamics 365', 'SharePoint Solutions', 'Technical Leadership']
+  },
+  {
+    number: '06',
+    title: 'ALM, Quality & Collaboration',
+    subtitle: 'Controlled releases, engineering practices and stakeholder alignment',
+    skills: ['CI/CD Pipelines', 'Version Control', 'Release Management', 'Agile & Scrum', 'Debugging & Error Handling', 'Logging & Monitoring', 'Stakeholder Engagement', 'Cross-functional Collaboration']
   }
 ]
 
