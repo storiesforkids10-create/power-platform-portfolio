@@ -184,6 +184,16 @@ export const projects = [
     description: 'Independent school and college management SaaS initiative focused on modular administration, employee management, finance and multi-campus operations.',
     stack: ['React', 'NestJS', 'PostgreSQL', 'Prisma'],
     outcome: 'Building an education-management product for local institutions.'
+  },
+  {
+    id: '13',
+    company: 'Megsan',
+    shortLabel: 'IT DOSE',
+    title: 'IT Dose – Finance App',
+    type: 'Multi-branch finance management',
+    description: 'Finance management application for monitoring branch-wise collections, outstanding dues and multiple payment modes, with centralized transaction tracking and automated financial reports and dashboards.',
+    stack: ['Power Apps', 'Power Automate', 'SharePoint'],
+    outcome: 'Centralized multi-branch financial monitoring and improved visibility into collections, overdue balances and financial performance.'
   }
 ]
 
