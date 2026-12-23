@@ -1276,3 +1276,22 @@ body::before{
     font-size: 10px;
   }
 }
+
+
+/* Keep all nine floating technology badges evenly spaced outside the profile portrait */
+.power-platform-tool-float:nth-child(1){--angle:0deg}
+.power-platform-tool-float:nth-child(2){--angle:40deg}
+.power-platform-tool-float:nth-child(3){--angle:80deg}
+.power-platform-tool-float:nth-child(4){--angle:120deg}
+.power-platform-tool-float:nth-child(5){--angle:160deg}
+.power-platform-tool-float:nth-child(6){--angle:200deg}
+.power-platform-tool-float:nth-child(7){--angle:240deg}
+.power-platform-tool-float:nth-child(8){--angle:280deg}
+.power-platform-tool-float:nth-child(9){--angle:320deg}
+.power-platform-tool-float{--radius:clamp(178px,21vw,226px)}
+@media(max-width:700px){
+  .power-platform-tool-float{--radius:148px}
+}
+@media(max-width:390px){
+  .power-platform-tool-float{--radius:132px}
+}
