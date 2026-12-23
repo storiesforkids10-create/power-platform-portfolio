@@ -258,12 +258,12 @@ body{
 @keyframes tech-bob{0%,100%{transform:translateY(0) rotate(0)}40%{transform:translateY(-4px) rotate(-7deg)}70%{transform:translateY(1px) rotate(5deg)}}
 @media(max-width:850px){
   .hero-visual{min-height:410px}
-  .m365-app-cloud{transform:scale(.88)}
+  .power-platform-icon-cloud{transform:scale(.88)}
 }
 @media(max-width:640px){
   .hero-visual{min-height:340px;height:340px}
   .hero-profile-photo{width:180px;height:180px}
-  .m365-app-cloud{transform:scale(.72)}
+  .power-platform-icon-cloud{transform:scale(.72)}
   .power-platform-tool-tile{width:43px;height:43px;border-radius:12px}
   .power-platform-tool-tile img{width:23px;height:23px}
   .power-platform-tool-float small{font-size:7px}
@@ -271,7 +271,7 @@ body{
   .skill-tag,.project-tech-tag{min-height:35px;padding:6px 8px;font-size:11px;gap:7px}
 }
 @media(max-width:390px){
-  .m365-app-cloud{transform:scale(.63)}
+  .power-platform-icon-cloud{transform:scale(.63)}
   .hero-profile-photo{width:160px;height:160px}
 }
 @media(prefers-reduced-motion:reduce){
