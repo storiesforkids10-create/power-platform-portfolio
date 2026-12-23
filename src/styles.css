@@ -293,3 +293,22 @@ body{
 .skill-tag:nth-child(4n) .tech-logo,.project-tech-tag:nth-child(4n) .tech-logo{--tech-index:4}
 @keyframes tech-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
 @media(prefers-reduced-motion:reduce){.tech-logo{animation:none!important}}
+
+/* Collapsible career journey controls */
+.journey-controls{
+  display:flex;align-items:center;justify-content:space-between;gap:18px;
+  margin:0 0 26px 12px;padding:17px 18px;border:1px solid rgba(0,120,212,.16);
+  border-radius:12px;background:rgba(255,255,255,.82);box-shadow:0 8px 24px rgba(31,55,80,.045)
+}
+.journey-count{margin:0;color:#60758b;font-size:10px;font-weight:800;letter-spacing:1.35px}
+.journey-controls .experience-expand{flex:0 0 auto}
+#career-timeline{animation:journey-reveal .35s ease both}
+@keyframes journey-reveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.experience-pagination{margin-top:24px}
+.experience-pagination button{min-width:104px;justify-content:center}
+@media(max-width:640px){
+  .journey-controls{align-items:flex-start;flex-direction:column;margin-left:0;padding:14px}
+  .journey-count{font-size:9px}
+  .experience-pagination{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){#career-timeline{animation:none}}
