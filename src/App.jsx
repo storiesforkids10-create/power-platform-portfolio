@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { ArrowDown, ArrowUpRight, Download, Mail, Github, Linkedin, ExternalLink, Workflow, Database, Code2, Layers3, Sparkles, ChevronDown, ChevronUp, ShieldCheck, ChartNoAxesCombined, GitBranch, Users, Settings, FileJson, Braces, Smartphone, Bot, Network, ClipboardCheck, Bug, Gauge, Server, GraduationCap, Lightbulb } from 'lucide-react'
+import { ArrowDown, ArrowUpRight, Download, Mail, Github, Linkedin, ExternalLink, Workflow, Database, Code2, Layers3, Sparkles, ChevronDown, ChevronUp, ShieldCheck, BarChart3, GitBranch, Users, Settings, FileJson, Braces, Smartphone, Bot, Network, ClipboardCheck, Bug, Gauge, Server, GraduationCap, Lightbulb } from 'lucide-react'
 import Navbar from './components/Navbar'
 import Scene from './components/Scene'
 import SectionHeading from './components/SectionHeading'
