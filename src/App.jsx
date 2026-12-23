@@ -241,7 +241,7 @@ function App() {
           <div className="container">
             <SectionHeading eyebrow="04 / SELECTED WORK" title={<>Projects built around <span className="gradient-text">real needs.</span></>} text="Examples of business applications, automation workflows and product development. Project descriptions are intentionally high-level to protect confidential information." />
             <div className="company-project-groups">
-              {['Haleon', 'Kyndryl', 'Medtronic', 'Wipro', 'Personal Project'].map(company => {
+              {['Haleon', 'Kyndryl', 'Medtronic', 'Wipro', 'Megsan', 'Personal Project'].map(company => {
                 const companyProjects = projects.filter(project => project.company === company)
                 if (!companyProjects.length) return null
                 return (
