@@ -1,0 +1,8 @@
+{
+  "name": "Power Platform Developer Portfolio",
+  "short_name": "Portfolio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080b14",
+  "theme_color": "#080b14"
+}
