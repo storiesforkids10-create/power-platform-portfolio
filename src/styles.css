@@ -217,7 +217,7 @@ body{
   --radius:clamp(145px,19vw,205px);
   position:absolute;left:50%;top:50%;
   display:flex;flex-direction:column;align-items:center;gap:5px;
-  transform:translate(-50%,-50%) rotate(var(--angle)) translateY(calc(var(--radius) * -1)) rotate(calc(var(--angle) * -1));
+  transform:translate(-50%,-50%) rotate(var(--angle)) translateY(calc(0px - var(--radius))) rotate(calc(0deg - var(--angle)));
   animation:app-icon-drift 5.5s ease-in-out infinite;
   animation-delay:calc(var(--app-index) * -.47s);
   filter:drop-shadow(0 9px 10px rgba(19,69,112,.13));
