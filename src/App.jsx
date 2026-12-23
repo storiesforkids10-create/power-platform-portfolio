@@ -44,7 +44,7 @@ const POWER_PLATFORM_TOOLS = [
 
 function PowerPlatformToolIcon({ app, index }) {
   return (
-    <div className="power-platform-tool-float" style={{ '--app-index': index }} title={app.name}>
+    <div className="power-platform-tool-float" style={{ '--app-index': index, '--app-color': `#${app.color}` }} title={app.name}>
       <span className="power-platform-tool-tile">
         <img src={`https://cdn.simpleicons.org/${app.slug}/${app.color}`} alt="" loading="lazy"
           onError={event => { event.currentTarget.style.display = 'none'; event.currentTarget.nextElementSibling.style.display = 'grid' }} />
