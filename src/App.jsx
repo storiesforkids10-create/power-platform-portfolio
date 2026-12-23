@@ -28,7 +28,7 @@ const TECH_LOGOS = [
   { match: ['postgresql', 'postgres'], file: 'postgresql', color: '4169E1' },
   { match: ['mysql'], slug: 'mysql', color: '4479A1' },
   { match: ['firebase'], file: 'firebase', color: 'FF9100' },
-  { match: ['prisma'], slug: 'prisma', color: '2D3748' },
+  { match: ['prisma'], file: 'prisma', color: '2D3748' },
   { match: ['javascript'], file: 'javascript', color: 'D6A800' },
   { match: ['html5', 'html'], file: 'html5', color: 'E34F26' },
   { match: ['css3', 'css'], file: 'css3', color: '1572B6' },
@@ -41,11 +41,12 @@ const POWER_PLATFORM_TOOLS = [
   { name: 'Power Apps', file: 'power-apps', color: '742774', mark: 'PA' },
   { name: 'SharePoint', file: 'sharepoint', color: '038387', mark: 'SP' },
   { name: 'Power Automate', file: 'power-automate', color: '0066FF', mark: 'PA' },
-  { name: 'Dataverse', slug: 'dataverse', color: '088142', mark: 'DV' },
+  { name: 'Dataverse', file: 'dataverse', color: '088142', mark: 'DV' },
   { name: 'React', file: 'react', color: '149ECA', mark: 'R' },
   { name: 'JavaScript', file: 'javascript', color: 'D6A800', mark: 'JS' },
   { name: 'HTML5', file: 'html5', color: 'E34F26', mark: 'H5' },
-  { name: 'CSS', file: 'css3', color: '1572B6', mark: 'CSS' }
+  { name: 'CSS', file: 'css3', color: '1572B6', mark: 'CSS' },
+  { name: 'Prisma', file: 'prisma', color: '2D3748', mark: 'P' }
 ]
 
 function PowerPlatformToolIcon({ app, index }) {
