@@ -190,3 +190,97 @@ body{color:#242424;background:#f5f7fb;background-image:radial-gradient(ellipse a
 @media(max-width:850px){.hero-profile-photo{width:clamp(190px,34vw,245px);height:clamp(190px,34vw,245px)}}
 @media(max-width:640px){.hero-profile-photo{width:190px;height:190px;padding:6px}.hero-profile-photo::before{inset:6px}.hero-visual{height:285px}.orbit-one{left:2%;top:9%}.orbit-two{right:1%;top:56%}.orbit-three{left:2%;bottom:8%}.tech-logo{width:20px;height:20px;flex-basis:20px}}
 @media(max-width:380px){.hero-profile-photo{width:166px;height:166px}.orbit-label{font-size:8px;padding:7px 8px}}
+
+
+/* Blue-only visual system, clean skill logos and animated Microsoft 365 app cloud */
+:root{
+  --bg:#f2f7fd;--panel:#fff;--muted:#53677f;--line:rgba(15,75,130,.13);
+  --blue:#0878d1;--purple:#0878d1;--cyan:#38a7ed;
+}
+body{
+  color:#172f49;background:#f2f7fd;
+  background-image:radial-gradient(ellipse at 12% 5%,rgba(0,120,212,.10),transparent 32%),
+    radial-gradient(ellipse at 88% 18%,rgba(56,167,237,.09),transparent 32%);
+}
+.gradient-text{background-image:linear-gradient(105deg,#0067b8,#168bd2 58%,#55b8f2)}
+.hero{background:linear-gradient(120deg,rgba(255,255,255,.88),rgba(231,243,253,.9))}
+.section-muted{background:linear-gradient(180deg,#eaf3fb,#f4f8fc)}
+.contact-section{background:linear-gradient(135deg,#e7f2fc,#f1f7fc)}
+.hero-visual{position:relative;display:flex;align-items:center;justify-content:center;isolation:isolate;min-height:490px}
+.hero-profile-photo{position:relative;z-index:4;margin:auto;width:clamp(220px,27vw,300px);height:clamp(220px,27vw,300px);transform:none}
+.hero-visual .scene{position:absolute;inset:0;z-index:0;opacity:.18}
+.hero-visual::before{border-color:rgba(0,120,212,.17);box-shadow:0 0 70px rgba(0,120,212,.09),inset 0 0 70px rgba(0,120,212,.04)}
+.hero-visual::after{border-color:rgba(0,120,212,.18)}
+.visual-glow{background:linear-gradient(135deg,#0878d1,#54b7f2);opacity:.16}
+.m365-app-cloud{position:absolute;inset:0;z-index:5;pointer-events:none}
+.m365-app-float{
+  --radius:clamp(145px,19vw,205px);
+  position:absolute;left:50%;top:50%;
+  display:flex;flex-direction:column;align-items:center;gap:5px;
+  transform:translate(-50%,-50%) rotate(var(--angle)) translateY(calc(var(--radius) * -1)) rotate(calc(var(--angle) * -1));
+  animation:app-icon-drift 5.5s ease-in-out infinite;
+  animation-delay:calc(var(--app-index) * -.47s);
+  filter:drop-shadow(0 9px 10px rgba(19,69,112,.13));
+}
+.m365-app-float:nth-child(1){--angle:0deg}
+.m365-app-float:nth-child(2){--angle:36deg}
+.m365-app-float:nth-child(3){--angle:72deg}
+.m365-app-float:nth-child(4){--angle:108deg}
+.m365-app-float:nth-child(5){--angle:144deg}
+.m365-app-float:nth-child(6){--angle:180deg}
+.m365-app-float:nth-child(7){--angle:216deg}
+.m365-app-float:nth-child(8){--angle:252deg}
+.m365-app-float:nth-child(9){--angle:288deg}
+.m365-app-float:nth-child(10){--angle:324deg}
+.m365-app-tile{
+  width:49px;height:49px;display:grid;place-items:center;border-radius:14px;
+  background:linear-gradient(145deg,#fff,#eaf3fb);border:1px solid rgba(255,255,255,.95);
+  box-shadow:7px 9px 18px rgba(23,75,120,.16),inset 1px 1px 2px #fff,inset -2px -3px 6px rgba(0,83,150,.07);
+  transform:perspective(160px) rotateX(9deg) rotateY(-10deg);
+}
+.m365-app-tile img{width:27px;height:27px;object-fit:contain;display:block}
+.m365-app-fallback{display:none;width:27px;height:27px;place-items:center;border-radius:7px;background:#0878d1;color:#fff;font-size:15px}
+.m365-app-float small{
+  padding:3px 7px;border-radius:20px;background:rgba(255,255,255,.92);
+  color:#31516f;font-size:8px;font-weight:800;letter-spacing:.2px;white-space:nowrap;
+  box-shadow:0 3px 9px rgba(23,75,120,.08)
+}
+@keyframes app-icon-drift{
+  0%,100%{margin-top:0}
+  50%{margin-top:-11px}
+}
+/* Keep each technology icon aligned with its label across narrow and wide screens */
+.skill-tags,.project-tags{display:flex;flex-wrap:wrap;align-items:stretch;gap:9px}
+.skill-tag,.project-tech-tag{
+  display:inline-flex!important;flex:0 1 auto;align-items:center;justify-content:flex-start;
+  gap:9px;min-height:38px;max-width:100%;padding:7px 11px;
+  white-space:normal;overflow-wrap:anywhere;line-height:1.25;text-align:left;
+}
+.tech-logo{width:24px;height:24px;min-width:24px;flex:0 0 24px;overflow:visible}
+.tech-logo img{width:21px;height:21px;object-fit:contain;object-position:center}
+.tech-logo-fallback{width:21px;height:21px;font-size:9px}
+.tech-generic-mark{width:21px;height:21px;flex:0 0 21px}
+.skill-tag .tech-logo,.project-tech-tag .tech-logo{align-self:center}
+.skill-tag:hover .tech-logo,.project-tech-tag:hover .tech-logo{animation:tech-bob .55s ease-in-out}
+@keyframes tech-bob{0%,100%{transform:translateY(0) rotate(0)}40%{transform:translateY(-4px) rotate(-7deg)}70%{transform:translateY(1px) rotate(5deg)}}
+@media(max-width:850px){
+  .hero-visual{min-height:410px}
+  .m365-app-cloud{transform:scale(.88)}
+}
+@media(max-width:640px){
+  .hero-visual{min-height:340px;height:340px}
+  .hero-profile-photo{width:180px;height:180px}
+  .m365-app-cloud{transform:scale(.72)}
+  .m365-app-tile{width:43px;height:43px;border-radius:12px}
+  .m365-app-tile img{width:23px;height:23px}
+  .m365-app-float small{font-size:7px}
+  .skill-tags,.project-tags{gap:7px}
+  .skill-tag,.project-tech-tag{min-height:35px;padding:6px 8px;font-size:11px;gap:7px}
+}
+@media(max-width:390px){
+  .m365-app-cloud{transform:scale(.63)}
+  .hero-profile-photo{width:160px;height:160px}
+}
+@media(prefers-reduced-motion:reduce){
+  .m365-app-float,.skill-tag:hover .tech-logo,.project-tech-tag:hover .tech-logo{animation:none!important}
+}
