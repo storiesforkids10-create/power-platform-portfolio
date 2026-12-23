@@ -240,18 +240,35 @@ function App() {
         <section className="section section-muted" id="projects">
           <div className="container">
             <SectionHeading eyebrow="04 / SELECTED WORK" title={<>Projects built around <span className="gradient-text">real needs.</span></>} text="Examples of business applications, automation workflows and product development. Project descriptions are intentionally high-level to protect confidential information." />
-            <div className="projects-grid">
-              {projects.map((project, i) => (
-                <motion.article className="project-card" key={project.id} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }} variants={fadeUp} whileHover={{ y: -6 }}>
-                  <div className="project-top"><span>PROJECT / {project.id}</span><ExternalLink size={17} /></div>
-                  <ProjectPreview project={project} index={i} />
-                  <span className="project-type">{project.type}</span>
-                  <h3>{project.title}</h3>
-                  <p>{project.description}</p>
-                  <div className="project-outcome"><strong>Focus</strong><span>{project.outcome}</span></div>
-                  <div className="project-tags">{project.stack.map(tag => <span className="project-tech-tag" key={tag}><TechnologyLogo name={tag} />{tag}</span>)}</div>
-                </motion.article>
-              ))}
+            <div className="company-project-groups">
+              {['Haleon', 'Kyndryl', 'Medtronic', 'Wipro', 'Personal Project'].map(company => {
+                const companyProjects = projects.filter(project => project.company === company)
+                if (!companyProjects.length) return null
+                return (
+                  <section className="company-project-group" key={company} aria-label={`${company} projects`}>
+                    <div className="company-project-group-heading">
+                      <div><span>PROJECTS DELIVERED AT</span><h3>{company}</h3></div>
+                      <span className="company-project-count">{String(companyProjects.length).padStart(2, "0")} PROJECT{companyProjects.length === 1 ? "" : "S"}</span>
+                    </div>
+                    <div className="projects-grid">
+                      {companyProjects.map(project => {
+                        const projectIndex = projects.findIndex(item => item.id === project.id)
+                        return (
+                          <motion.article className="project-card" key={project.id} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }} variants={fadeUp} whileHover={{ y: -6 }}>
+                            <div className="project-top"><span>PROJECT / {project.id}</span><ExternalLink size={17} /></div>
+                            <ProjectPreview project={project} index={projectIndex} />
+                            <span className="project-type">{project.type}</span>
+                            <h3>{project.title}</h3>
+                            <p>{project.description}</p>
+                            <div className="project-outcome"><strong>Focus</strong><span>{project.outcome}</span></div>
+                            <div className="project-tags">{project.stack.map(tag => <span className="project-tech-tag" key={tag}><TechnologyLogo name={tag} />{tag}</span>)}</div>
+                          </motion.article>
+                        )
+                      })}
+                    </div>
+                  </section>
+                )
+              })}
             </div>
           </div>
         </section>
