@@ -59,6 +59,7 @@ export const skillGroups = [
 export const projects = [
   {
     id: '01',
+    company: 'Haleon',
     shortLabel: 'FINANCE',
     title: 'Digital Enterprise Finance Application (FINOVA)',
     type: 'Enterprise finance & procurement',
@@ -68,6 +69,7 @@ export const projects = [
   },
   {
     id: '02',
+    company: 'Kyndryl',
     shortLabel: 'SPEND',
     title: 'Global Spend Management Application',
     type: 'Procurement workflow',
@@ -77,6 +79,7 @@ export const projects = [
   },
   {
     id: '03',
+    company: 'Medtronic',
     shortLabel: 'PORTFOLIO',
     title: 'Portfolio Management Tool',
     type: 'Project & KPI management',
@@ -86,6 +89,7 @@ export const projects = [
   },
   {
     id: '04',
+    company: 'Medtronic',
     shortLabel: 'INVENTORY',
     title: 'Robotics Procurement & Inventory Management',
     type: 'Procurement & inventory',
@@ -95,6 +99,7 @@ export const projects = [
   },
   {
     id: '05',
+    company: 'Medtronic',
     shortLabel: 'COMPLIANCE',
     title: 'Lab Access Request Automation',
     type: 'Approval & compliance',
@@ -104,6 +109,7 @@ export const projects = [
   },
   {
     id: '06',
+    company: 'Haleon',
     shortLabel: 'RISK',
     title: 'Workplace Risk Assessment Tool',
     type: 'Safety & risk management',
@@ -115,6 +121,7 @@ export const projects = [
   },
   {
     id: '07',
+    company: 'Wipro',
     shortLabel: 'GAS',
     title: 'National Gas Transmission Tool',
     type: 'Operations & monitoring',
@@ -124,6 +131,7 @@ export const projects = [
   },
   {
     id: '08',
+    company: 'Wipro',
     shortLabel: 'FATIGUE',
     title: 'Fatigue Management Tool',
     type: 'Workforce safety',
@@ -133,6 +141,7 @@ export const projects = [
   },
   {
     id: '09',
+    company: 'Haleon',
     shortLabel: 'RPA',
     title: 'US Mega Channel Sales Dashboard Automation',
     type: 'Desktop automation / RPA',
@@ -144,6 +153,7 @@ export const projects = [
   },
   {
     id: '10',
+    company: 'Haleon',
     shortLabel: 'REQUEST',
     title: 'Engineering Drawing Request Tool',
     type: 'Request management',
@@ -155,6 +165,7 @@ export const projects = [
   },
   {
     id: '11',
+    company: 'Haleon',
     shortLabel: 'TRACK',
     title: 'Car Tracker & SharePoint Automation',
     type: 'Workflow automation',
@@ -166,6 +177,7 @@ export const projects = [
   },
   {
     id: '12',
+    company: 'Personal Project',
     shortLabel: 'SAAS',
     title: 'NexVayu Education Cloud',
     type: 'Personal SaaS product initiative · In progress',
