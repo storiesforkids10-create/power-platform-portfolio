@@ -772,3 +772,13 @@ body::before{
 @media(prefers-reduced-motion:reduce){
   .power-platform-tool-float,.tech-logo{animation:none!important}
 }
+
+
+/* Colorful technology icons in Technical Expertise */
+#skills .tech-logo{width:25px;height:25px;flex:0 0 25px;border-radius:7px;background:color-mix(in srgb,var(--tech-color) 15%,rgba(8,17,34,.92));border:1px solid color-mix(in srgb,var(--tech-color) 42%,transparent);box-shadow:0 0 13px color-mix(in srgb,var(--tech-color) 18%,transparent);transition:transform .22s ease,box-shadow .22s ease}
+#skills .skill-tag:hover .tech-logo{transform:translateY(-2px) scale(1.08);box-shadow:0 0 17px color-mix(in srgb,var(--tech-color) 38%,transparent)}
+#skills .tech-logo img{width:16px;height:16px;filter:drop-shadow(0 0 3px color-mix(in srgb,var(--tech-color) 38%,transparent))}
+#skills .tech-logo-fallback,#skills .tech-generic-mark{display:grid;place-items:center;width:17px;height:17px;color:var(--tech-color);background:transparent}
+#skills .tech-logo-fallback{display:none}
+#skills .tech-logo-fallback svg,#skills .tech-generic-mark svg{stroke:var(--tech-color);filter:drop-shadow(0 0 4px color-mix(in srgb,var(--tech-color) 42%,transparent))}
+@media(prefers-reduced-motion:reduce){#skills .tech-logo{transition:none}}
