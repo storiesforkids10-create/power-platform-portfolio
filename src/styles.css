@@ -1197,3 +1197,82 @@ body::before{
   .tech-logo{width:24px!important;height:24px!important;min-width:24px!important;flex-basis:24px!important}
   .tech-logo img{width:16px!important;height:16px!important}
 }
+
+
+/* Skill technology badges: isolate the logo from the broad tag span styling */
+.skill-tags .skill-tag {
+  display: inline-flex !important;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  min-height: 34px;
+  padding: 6px 11px !important;
+  line-height: 1.2;
+  white-space: nowrap;
+  vertical-align: middle;
+  box-sizing: border-box;
+}
+.skill-tags .skill-tag > .tech-logo {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex: 0 0 20px;
+  width: 20px !important;
+  min-width: 20px;
+  height: 20px !important;
+  min-height: 20px;
+  margin: 0;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0;
+  background: transparent !important;
+  line-height: 1;
+  box-sizing: border-box;
+}
+.skill-tags .skill-tag > .tech-logo img {
+  display: block;
+  width: 19px !important;
+  height: 19px !important;
+  max-width: 19px;
+  max-height: 19px;
+  object-fit: contain;
+  margin: 0;
+  padding: 0;
+}
+.skill-tags .skill-tag .tech-logo-fallback,
+.skill-tags .skill-tag .tech-logo-custom,
+.skill-tags .skill-tag .tech-generic-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  line-height: 1;
+}
+.skill-tags .skill-tag .tech-logo-fallback {
+  display: none;
+  background: var(--tech-color, #64748b);
+  color: #fff;
+}
+.skill-tags .skill-tag .tech-logo-custom {
+  color: var(--tech-color);
+}
+.skill-tags .skill-tag .tech-generic-mark {
+  color: var(--tech-color);
+}
+@media (max-width: 520px) {
+  .skill-tags { gap: 7px; }
+  .skill-tags .skill-tag {
+    min-height: 33px;
+    gap: 7px;
+    padding: 6px 9px !important;
+    font-size: 10px;
+  }
+}
