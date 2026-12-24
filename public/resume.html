@@ -6,22 +6,22 @@
 <style>
 :root{--navy:#10243b;--blue:#1769aa;--teal:#13a89e;--purple:#7656c9;--orange:#e68a36;--ink:#243447;--muted:#64748b;--line:#dce5ed;--pale:#f4f7fb}
 *{box-sizing:border-box}@page{size:A4;margin:0}html{background:#e9eef4}
-body{margin:0;color:var(--ink);font:9.3px/1.4 "Aptos","Segoe UI",Arial,sans-serif}
+body{margin:0;color:var(--ink);font:8.7px/1.38 "Aptos","Segoe UI",Arial,sans-serif}
 .toolbar{width:210mm;margin:14px auto;display:flex;justify-content:flex-end}.toolbar button{background:var(--navy);color:#fff;border:0;border-radius:7px;padding:10px 16px;font-weight:700;cursor:pointer}
 .page{width:210mm;height:297mm;margin:0 auto 16px;background:#fff;box-shadow:0 7px 28px #182c3d1c;position:relative;overflow:hidden}
 .hero{background:linear-gradient(118deg,#10243b 0%,#174d73 62%,#176d78 100%);color:#fff;padding:9mm 14mm 8mm;display:flex;align-items:center;gap:18px;position:relative}
 .hero:after{content:"";height:4px;position:absolute;bottom:0;left:0;right:0;background:linear-gradient(90deg,#20b5a8,#65b7e8,#9b7ce5,#f0a24c)}
 .kicker{color:#85e0d6;text-transform:uppercase;letter-spacing:2px;font-size:7.5px;font-weight:800;margin-bottom:5px}
-h1{font-size:25px;line-height:1.1;letter-spacing:.5px;margin:0 0 5px;color:#fff}.headline{font-size:10.2px;color:#e0edf5;font-weight:700;letter-spacing:.3px}
-.contact{display:flex;flex-wrap:wrap;gap:7px 13px;margin-top:10px}.contact a{display:inline-flex;align-items:center;gap:5px;color:#e8f5fb;text-decoration:none;font-size:8.7px;font-weight:600}.contact a:hover{text-decoration:underline;color:#8ee8dc}.contact svg{width:12px;height:12px;fill:currentColor}
+h1{font-size:23px;line-height:1.1;letter-spacing:.5px;margin:0 0 5px;color:#fff}.headline{font-size:9.5px;color:#e0edf5;font-weight:700;letter-spacing:.3px}
+.contact{display:flex;flex-wrap:wrap;gap:7px 13px;margin-top:10px}.contact a{display:inline-flex;align-items:center;gap:5px;color:#e8f5fb;text-decoration:none;font-size:8px;font-weight:600}.contact a:hover{text-decoration:underline;color:#8ee8dc}.contact svg{width:12px;height:12px;fill:currentColor}
 .photo{width:82px;height:82px;object-fit:cover;border:4px solid #fff;border-radius:50%;flex:none;box-shadow:0 0 0 4px #ffffff38}
 .layout{display:block;height:auto}.sidebar{display:none}.main{padding:6mm 13mm 10mm;min-width:0}
-.section{margin:0 0 9px}.section h2{font-size:10.3px;letter-spacing:1px;text-transform:uppercase;color:var(--blue);border-bottom:1px solid var(--line);padding-bottom:4px;margin:0 0 6px}
-.summary{font-size:9.3px;line-height:1.45;margin:0}
+.section{margin:0 0 9px}.section h2{font-size:9.5px;letter-spacing:1px;text-transform:uppercase;color:var(--blue);border-bottom:1px solid var(--line);padding-bottom:4px;margin:0 0 6px}
+.summary{font-size:8.6px;line-height:1.42;margin:0}
 .techbar{padding:5mm 13mm 3mm;background:#f7f9fc;border-bottom:1px solid var(--line)}
-.techbar-title{.techbar-title{font-size:8.5px;font-weight:800;color:#52657a;text-transform:uppercase;letter-spacing:1px;margin-bottom:7px}
+.techbar-title{font-size:8px;font-weight:800;color:#52657a;text-transform:uppercase;letter-spacing:1px;margin-bottom:7px}
 .toolrow{display:flex;flex-wrap:wrap;align-items:center;gap:7px 8px}
-.tool{display:inline-flex;align-items:center;justify-content:flex-start;gap:6px;min-height:29px;padding:5px 9px;border:1px solid #dbe5ef;border-radius:8px;background:#fff;color:#26384b;.tool{font-size:8.4px;line-height:1.1;font-weight:800;white-space:nowrap;box-shadow:0 2px 5px rgba(22,45,68,.04)}
+.tool{display:inline-flex;align-items:center;justify-content:flex-start;gap:6px;min-height:29px;padding:5px 9px;border:1px solid #dbe5ef;border-radius:8px;background:#fff;color:#26384b;font-size:7.8px;line-height:1;font-weight:800;white-space:nowrap;box-shadow:0 2px 5px rgba(22,45,68,.04)}
 .tool img{display:block;flex:0 0 17px;width:17px;height:17px;object-fit:contain}
 .tool:nth-child(1){background:#fbf4fc;border-color:#e8d2ed;color:#742774}
 .tool:nth-child(2){background:#eef6ff;border-color:#cfe3fb;color:#075da8}
@@ -33,12 +33,12 @@ h1{font-size:25px;line-height:1.1;letter-spacing:.5px;margin:0 0 5px;color:#fff}
 .tool:nth-child(8){background:#eff4ff;border-color:#d2defb;color:#3156ad}
 .tool:nth-child(9){background:#f1f4f8;border-color:#d8e0e9;color:#34465e}
 .tool:nth-child(10){background:#f3f4f6;border-color:#d9dde2;color:#24292f}
-.companyblock{margin:0 0 8px;break-inside:avoid}.jobhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-left:3px solid var(--teal);padding-left:7px}.company{font-size:10.5px;color:#172f49;font-weight:800;letter-spacing:.2px}.date{font-size:8.6px;color:#527082;font-weight:700;white-space:nowrap}.role{font-size:9px;color:var(--blue);font-weight:700;margin:2px 0 4px 10px}
-.project{margin:4px 0 5px 9px;padding:0 0 0 8px;border-left:2px solid #dce8f2}.project h3{font-size:9.3px;color:#203b54;margin:0 0 2px}.project ul{margin:2px 0 0;padding-left:13px;font-size:8.7px;line-height:1.38}.project li{margin:1px 0}.tech{font-size:7.5px;color:#526d7c;margin-top:2px;font-weight:600}
-.jobpoints{margin:3px 0 0;padding-left:14px;font-size:8.9px;line-height:1.45}.jobpoints li{margin:2px 0}
-.content{padding:10mm 14mm 15mm}.pagehead{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid var(--teal);padding-bottom:7px;margin-bottom:10px}.pagehead strong{.pagehead strong{font-size:14px;color:var(--navy);letter-spacing:.3px}.pagehead span{font-size:8px;color:var(--muted)}
-.two-col{display:block}.two-col>div{display:block}.edu{margin:0 0 7px;.edu{margin:0 0 7px;font-size:9px}.note{font-size:8.5px;color:var(--muted)}
-.footer{position:absolute;bottom:7mm;left:14mm;right:14mm;border-top:1px solid var(--line);padding-top:4px;color:#7b8996;font-size:8px;display:flex;justify-content:space-between}
+.companyblock{margin:0 0 8px;break-inside:avoid}.jobhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-left:3px solid var(--teal);padding-left:7px}.company{font-size:10px;color:#172f49;font-weight:800;letter-spacing:.2px}.date{font-size:8px;color:#527082;font-weight:700;white-space:nowrap}.role{font-size:8.4px;color:var(--blue);font-weight:700;margin:2px 0 4px 10px}
+.project{margin:4px 0 5px 9px;padding:0 0 0 8px;border-left:2px solid #dce8f2}.project h3{font-size:8.8px;color:#203b54;margin:0 0 2px}.project ul{margin:2px 0 0;padding-left:13px;font-size:8.05px;line-height:1.32}.project li{margin:1px 0}.tech{font-size:7.5px;color:#526d7c;margin-top:2px;font-weight:600}
+.jobpoints{margin:3px 0 0;padding-left:14px;font-size:8.35px;line-height:1.42}.jobpoints li{margin:2px 0}
+.content{padding:10mm 14mm 15mm}.pagehead{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid var(--teal);padding-bottom:7px;margin-bottom:10px}.pagehead strong{font-size:13px;color:var(--navy);letter-spacing:.3px}.pagehead span{font-size:8px;color:var(--muted)}
+.two-col{display:block}.two-col>div{display:block}.edu{margin:0 0 7px;font-size:8.5px}.note{font-size:8px;color:var(--muted)}
+.footer{position:absolute;bottom:7mm;left:14mm;right:14mm;border-top:1px solid var(--line);padding-top:4px;color:#7b8996;font-size:7.5px;display:flex;justify-content:space-between}
 @media print{html,body{background:#fff}.toolbar{display:none}.page{margin:0;box-shadow:none;break-after:page}.page:last-of-type{break-after:auto}}
 @media screen and (max-width:760px){.page{width:100%;height:auto;min-height:0}.hero{padding:24px 20px;align-items:flex-start}.main,.content,.techbar{padding:20px}.photo{width:70px;height:70px}.footer{position:static;margin:20px}}
 
@@ -47,7 +47,7 @@ h1{font-size:25px;line-height:1.1;letter-spacing:.5px;margin:0 0 5px;color:#fff}
 #page2 .pagehead,#page3 .pagehead{grid-column:1/-1;margin-bottom:2px}
 #page2 .companyblock,#page3 .companyblock{min-width:0;margin:0;padding:10px 11px;border:1px solid #e4ebf2;border-radius:8px;background:linear-gradient(145deg,#fff,#f9fbfd)}
 #page2 .project,#page3 .project{margin-left:2px}
-#page2 .company,#page3 .company{font-size:9.8px}
+#page2 .company,#page3 .company{font-size:9.3px}
 #page4 .two-col{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:start;gap:18px}
 #page4 .two-col>div{min-width:0}
 #page4 .two-col .section{padding:9px 10px;border:1px solid #e4ebf2;border-radius:8px;background:#fbfcfe}
