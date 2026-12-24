@@ -20,9 +20,19 @@ h1{font-size:23px;line-height:1.1;letter-spacing:.5px;margin:0 0 5px;color:#fff}
 .summary{font-size:8.6px;line-height:1.42;margin:0}
 .techbar{padding:5mm 13mm 3mm;background:#f7f9fc;border-bottom:1px solid var(--line)}
 .techbar-title{font-size:8px;font-weight:800;color:#52657a;text-transform:uppercase;letter-spacing:1px;margin-bottom:7px}
-.toolrow{display:flex;flex-wrap:wrap;gap:6px 7px}
-.tool{display:inline-flex;align-items:center;gap:5px;padding:4px 7px;border:1px solid #e1e8f0;border-radius:7px;background:#fff;color:#33465a;font-size:7.6px;font-weight:700}
-.tool img{width:15px;height:15px;object-fit:contain}
+.toolrow{display:flex;flex-wrap:wrap;align-items:center;gap:7px 8px}
+.tool{display:inline-flex;align-items:center;justify-content:flex-start;gap:6px;min-height:29px;padding:5px 9px;border:1px solid #dbe5ef;border-radius:8px;background:#fff;color:#26384b;font-size:7.8px;line-height:1;font-weight:800;white-space:nowrap;box-shadow:0 2px 5px rgba(22,45,68,.04)}
+.tool img{display:block;flex:0 0 17px;width:17px;height:17px;object-fit:contain}
+.tool:nth-child(1){background:#fbf4fc;border-color:#e8d2ed;color:#742774}
+.tool:nth-child(2){background:#eef6ff;border-color:#cfe3fb;color:#075da8}
+.tool:nth-child(3){background:#effafa;border-color:#c9e9e7;color:#087b7e}
+.tool:nth-child(4){background:#fff9e4;border-color:#f3e6ad;color:#755c00}
+.tool:nth-child(5){background:#f3f2ff;border-color:#dcd9fa;color:#514bb0}
+.tool:nth-child(6){background:#eefbff;border-color:#c8eaf5;color:#08799a}
+.tool:nth-child(7){background:#fff1f3;border-color:#f4d1d8;color:#b51e42}
+.tool:nth-child(8){background:#eff4ff;border-color:#d2defb;color:#3156ad}
+.tool:nth-child(9){background:#f1f4f8;border-color:#d8e0e9;color:#34465e}
+.tool:nth-child(10){background:#f3f4f6;border-color:#d9dde2;color:#24292f}
 .companyblock{margin:0 0 8px;break-inside:avoid}.jobhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-left:3px solid var(--teal);padding-left:7px}.company{font-size:10px;color:#172f49;font-weight:800;letter-spacing:.2px}.date{font-size:8px;color:#527082;font-weight:700;white-space:nowrap}.role{font-size:8.4px;color:var(--blue);font-weight:700;margin:2px 0 4px 10px}
 .project{margin:4px 0 5px 9px;padding:0 0 0 8px;border-left:2px solid #dce8f2}.project h3{font-size:8.8px;color:#203b54;margin:0 0 2px}.project ul{margin:2px 0 0;padding-left:13px;font-size:8.05px;line-height:1.32}.project li{margin:1px 0}.tech{font-size:7.5px;color:#526d7c;margin-top:2px;font-weight:600}
 .jobpoints{margin:3px 0 0;padding-left:14px;font-size:8.35px;line-height:1.42}.jobpoints li{margin:2px 0}
@@ -31,6 +41,30 @@ h1{font-size:23px;line-height:1.1;letter-spacing:.5px;margin:0 0 5px;color:#fff}
 .footer{position:absolute;bottom:7mm;left:14mm;right:14mm;border-top:1px solid var(--line);padding-top:4px;color:#7b8996;font-size:7.5px;display:flex;justify-content:space-between}
 @media print{html,body{background:#fff}.toolbar{display:none}.page{margin:0;box-shadow:none;break-after:page}.page:last-of-type{break-after:auto}}
 @media screen and (max-width:760px){.page{width:100%;height:auto;min-height:0}.hero{padding:24px 20px;align-items:flex-start}.main,.content,.techbar{padding:20px}.photo{width:70px;height:70px}.footer{position:static;margin:20px}}
+
+/* Resume page balance and print-safe alignment */
+#page2 .content,#page3 .content{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-content:start;column-gap:16px;row-gap:12px}
+#page2 .pagehead,#page3 .pagehead{grid-column:1/-1;margin-bottom:2px}
+#page2 .companyblock,#page3 .companyblock{min-width:0;margin:0;padding:10px 11px;border:1px solid #e4ebf2;border-radius:8px;background:linear-gradient(145deg,#fff,#f9fbfd)}
+#page2 .project,#page3 .project{margin-left:2px}
+#page2 .company,#page3 .company{font-size:9.3px}
+#page4 .two-col{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:start;gap:18px}
+#page4 .two-col>div{min-width:0}
+#page4 .two-col .section{padding:9px 10px;border:1px solid #e4ebf2;border-radius:8px;background:#fbfcfe}
+#page4 .two-col .companyblock{padding-bottom:5px;border-bottom:1px solid #edf1f5}
+#page4 .pagehead{margin-bottom:14px}
+.contact{align-items:center;row-gap:8px}
+.contact a,.contact>span{min-height:17px;line-height:1.2}
+.contact svg{display:block;flex:0 0 12px}
+@media screen and (max-width:760px){
+ #page2 .content,#page3 .content,#page4 .two-col{display:block}
+ #page2 .companyblock,#page3 .companyblock{margin-bottom:12px}
+}
+@media print{
+ #page2 .content,#page3 .content{break-inside:avoid}
+ #page2 .companyblock,#page3 .companyblock{break-inside:avoid}
+}
+
 </style>
 </head>
 <body>
@@ -39,16 +73,16 @@ h1{font-size:23px;line-height:1.1;letter-spacing:.5px;margin:0 0 5px;color:#fff}
 <section class="page" id="page1">
 <header class="hero"><div><div class="kicker">Professional Resume</div><h1>NANDAKISHORE BADUGU</h1><div class="headline">POWER PLATFORM DEVELOPER | BUSINESS APPLICATIONS &amp; AUTOMATION</div><div class="contact"><a href="mailto:nandapowerappsdeveloper@outlook.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5L4 8V6l8 5 8-5Z"/></svg>Email</a><a href="https://www.linkedin.com/in/nanda-k-546966361/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.3 18H5.7V9.5h2.6ZM7 8.3a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3ZM18.3 18h-2.6v-4.1c0-1 0-2.2-1.4-2.2s-1.6 1.1-1.6 2.1V18h-2.6V9.5h2.5v1.2h.1a2.8 2.8 0 0 1 2.5-1.4c2.7 0 3.2 1.8 3.2 4.1Z"/></svg>LinkedIn</a><a href="https://www.nexvayu.com/" target="_blank" rel="noopener" aria-label="Website"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 9h-3.1a15.7 15.7 0 0 0-1.3-5A8 8 0 0 1 18.9 11ZM12 4.1c.9 1.3 1.6 3.8 1.8 6.9h-3.6c.2-3.1.9-5.6 1.8-6.9ZM4.1 13h3.1a15.7 15.7 0 0 0 1.3 5A8 8 0 0 1 4.1 13Zm3.1-2H4.1a8 8 0 0 1 4.4-5 15.7 15.7 0 0 0-1.3 5Zm4.8 8.9c-.9-1.3-1.6-3.8-1.8-6.9h3.6c-.2 3.1-.9 5.6-1.8 6.9Zm2.5-1.9a15.7 15.7 0 0 0 1.3-5h3.1a8 8 0 0 1-4.4 5Z"/></svg>Website</a><span style="color:#d3e0e9;font-size:8px">Hyderabad, Telangana · +91 9398841289</span></div></div><img class="photo" src="/My%20Profile%20Pic.png" alt="Nandakishore Badugu"></header>
 <div class="techbar"><div class="techbar-title">Technology toolkit</div><div class="toolrow">
-<span class="tool"><img src="https://cdn.simpleicons.org/microsoftpowerapps/742774" alt="">Power Apps</span>
-<span class="tool"><img src="https://cdn.simpleicons.org/microsoftpowerautomate/0066FF" alt="">Power Automate</span>
-<span class="tool"><img src="https://cdn.simpleicons.org/microsoftsharepoint/038387" alt="">SharePoint</span>
-<span class="tool"><img src="https://cdn.simpleicons.org/microsoftpowerbi/F2C811" alt="">Power BI</span>
-<span class="tool"><img src="https://cdn.simpleicons.org/microsoftcopilot/5B5FC7" alt="">Copilot</span>
-<span class="tool"><img src="https://cdn.simpleicons.org/react/149ECA" alt="">React</span>
-<span class="tool"><img src="https://cdn.simpleicons.org/nestjs/E0234E" alt="">NestJS</span>
-<span class="tool"><img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="">PostgreSQL</span>
-<span class="tool"><img src="https://cdn.simpleicons.org/prisma/2D3748" alt="">Prisma</span>
-<span class="tool"><img src="https://cdn.simpleicons.org/github/181717" alt="">GitHub</span>
+<span class="tool"><img src="/assets/skills/power-apps.svg" alt="">Power Apps</span>
+<span class="tool"><img src="/assets/skills/power-automate.svg" alt="">Power Automate</span>
+<span class="tool"><img src="/assets/skills/sharepoint.svg" alt="">SharePoint</span>
+<span class="tool"><img src="/assets/skills/power-bi.svg" alt="">Power BI</span>
+<span class="tool"><img src="/assets/skills/copilot.svg" alt="">Copilot</span>
+<span class="tool"><img src="/assets/skills/react.svg" alt="">React</span>
+<span class="tool"><img src="/assets/skills/nestjs.svg" alt="">NestJS</span>
+<span class="tool"><img src="/assets/skills/postgresql.svg" alt="">PostgreSQL</span>
+<span class="tool"><img src="/assets/skills/prisma.svg" alt="">Prisma</span>
+<span class="tool"><img src="/assets/skills/github.svg" alt="">GitHub</span>
 </div></div>
 <div class="layout">
 <aside class="sidebar">
