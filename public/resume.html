@@ -1,42 +1,160 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nandakishore Badugu | Power Platform Developer Resume</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nandakishore Badugu | Power Platform Developer</title>
 <style>
-@page{size:A4;margin:13mm}*{box-sizing:border-box}body{margin:0;background:#eef2f7;color:#202b36;font:10px/1.42 Arial,Helvetica,sans-serif}.toolbar{max-width:900px;margin:18px auto 10px;display:flex;justify-content:flex-end;gap:10px}.toolbar button{border:0;border-radius:6px;padding:10px 16px;background:#12345a;color:#fff;font-weight:700;cursor:pointer}.sheet{width:210mm;min-height:297mm;margin:0 auto 24px;padding:13mm 15mm;background:#fff;box-shadow:0 8px 32px #1b365020}.head{display:flex;align-items:center;gap:18px;border-bottom:2px solid #1f5a94;padding-bottom:12px}.head img{width:82px;height:92px;object-fit:cover;border-radius:8px}.head h1{margin:0;color:#12345a;font-size:25px;letter-spacing:.4px}.role{margin:4px 0 6px;color:#1f5a94;font-weight:bold;font-size:11px}.contact{color:#536273;font-size:9px}.section{margin-top:13px}.section h2{font-size:12px;color:#12345a;border-bottom:1px solid #cbd7e4;padding-bottom:4px;margin:0 0 6px;letter-spacing:.5px}.summary{font-size:10px}.skills{display:grid;grid-template-columns:1fr 2.7fr;border:1px solid #d4dee8}.skills div{padding:5px 7px;border-bottom:1px solid #e1e8ef}.skills div:nth-child(odd){background:#eaf1f8;font-weight:bold;color:#12345a}.skills div:nth-last-child(-n+2){border-bottom:0}.job{margin:8px 0 0;break-inside:avoid}.jobtop{display:flex;justify-content:space-between;gap:10px}.job strong{font-size:10.5px}.meta{color:#536273;font-size:9px;margin:1px 0 3px}.job ul,.projects{margin:3px 0 0;padding-left:15px}.job li,.projects li{margin:1px 0}.project{margin:3px 0}.education p{margin:3px 0}@media print{body{background:#fff;font-size:9.5px}.toolbar{display:none}.sheet{width:auto;min-height:0;margin:0;padding:0;box-shadow:none}.section{margin-top:10px}.job{margin-top:6px}a{color:inherit;text-decoration:none}}@media(max-width:760px){.sheet{width:100%;min-height:0;padding:22px}.toolbar{padding:0 12px}.head img{width:70px;height:78px}.head h1{font-size:21px}}
+:root{--navy:#10243b;--blue:#1c5278;--teal:#20a89a;--ink:#243447;--muted:#627184;--line:#dce5ec;--pale:#edf4f7}
+*{box-sizing:border-box}
+@page{size:A4;margin:0}
+html{background:#e8edf2}
+body{margin:0;color:var(--ink);font:9.4px/1.48 "Aptos","Segoe UI",Arial,sans-serif}
+.toolbar{max-width:210mm;margin:16px auto 12px;display:flex;justify-content:flex-end}
+.toolbar button{background:var(--navy);color:#fff;border:0;border-radius:5px;padding:10px 17px;font-weight:700;cursor:pointer}
+.page{width:210mm;min-height:297mm;margin:0 auto 18px;background:#fff;box-shadow:0 8px 30px #172b3b20;position:relative;overflow:hidden}
+.hero{background:var(--navy);color:#fff;padding:15mm 16mm 12mm;display:flex;align-items:center;justify-content:space-between;gap:18px;position:relative}
+.hero:after{content:"";position:absolute;left:0;bottom:0;width:100%;height:4px;background:var(--teal)}
+.kicker{font-size:8px;letter-spacing:2px;text-transform:uppercase;color:#8ed9d1;font-weight:700;margin-bottom:5px}
+h1{font-size:25px;line-height:1.1;letter-spacing:.5px;margin:0 0 6px;color:#fff}
+.headline{font-size:10.5px;letter-spacing:.55px;color:#d7e6ef;font-weight:600}
+.contact{margin-top:10px;color:#d3e0e9;font-size:8.6px;line-height:1.7}
+.photo{width:76px;height:88px;object-fit:cover;border:3px solid #fff;border-radius:7px;flex:none}
+.layout{display:grid;grid-template-columns:61mm 1fr;min-height:calc(297mm - 50mm)}
+.sidebar{background:#f1f5f7;padding:11mm 8mm 12mm 13mm;border-right:1px solid var(--line)}
+.main{padding:11mm 14mm 12mm 10mm}
+.section{margin:0 0 13px}
+.section h2{font-size:10px;letter-spacing:1.15px;text-transform:uppercase;color:var(--blue);margin:0 0 7px;padding-bottom:5px;border-bottom:1px solid var(--line)}
+.summary{font-size:9.5px;line-height:1.58}
+.skillgroup{margin:0 0 9px}
+.skillgroup b{display:block;color:var(--navy);font-size:8.8px;margin-bottom:2px}
+.skillgroup p{margin:0;color:#4b5b6c;font-size:8.6px;line-height:1.48}
+.pillset{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.pill{background:#e1ecef;color:#214d62;padding:3px 6px;border-radius:3px;font-size:7.8px;font-weight:600}
+.job{margin:0 0 10px;break-inside:avoid}
+.jobhead{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.jobhead strong{font-size:9.6px;color:#1c2e41}
+.date{white-space:nowrap;color:#527082;font-size:8px;font-weight:700}
+.role{color:var(--blue);font-size:8.4px;font-weight:600;margin:1px 0 3px}
+.job ul{margin:3px 0 0;padding-left:13px}
+.job li{margin:1px 0}
+.project{margin:0 0 6px;font-size:8.8px}
+.project b{color:#203b54}
+.eduitem{margin:0 0 7px;font-size:8.6px}
+.smallnote{font-size:8px;color:var(--muted)}
+.page2{padding:13mm 16mm 12mm}
+.page2head{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid var(--teal);padding-bottom:9px;margin-bottom:12px}
+.page2head strong{font-size:15px;color:var(--navy);letter-spacing:.3px}
+.page2head span{font-size:8px;color:var(--muted)}
+.columns{display:grid;grid-template-columns:1.12fr .88fr;gap:13mm}
+.page2 .section{margin-bottom:14px}
+.footer{position:absolute;bottom:7mm;left:16mm;right:16mm;border-top:1px solid var(--line);padding-top:4px;color:#7b8996;font-size:7.5px;display:flex;justify-content:space-between}
+@media print{html,body{background:#fff}.toolbar{display:none}.page{margin:0;box-shadow:none;break-after:page}.page:last-of-type{break-after:auto}.page2{min-height:297mm}}
+@media screen and (max-width:760px){.page{width:100%;min-height:0}.hero{padding:28px 22px}.layout{grid-template-columns:1fr}.sidebar,.main{padding:22px}.page2{padding:26px 22px}.columns{grid-template-columns:1fr;gap:0}.footer{position:static;margin:25px 0 0}}
 </style>
 </head>
 <body>
 <div class="toolbar"><button onclick="window.print()">Download / Save as PDF</button></div>
-<main class="sheet">
-<header class="head"><div><h1>NANDAKISHORE BADUGU</h1><div class="role">POWER PLATFORM DEVELOPER | BUSINESS APPLICATIONS &amp; AUTOMATION</div><div class="contact">Hyderabad, Telangana, India · 9398841289 · nandapowerappsdeveloper@outlook.com<br>LinkedIn: linkedin.com/in/nanda-k-546966361 · www.nexvayu.com</div></div><img src="/My%20Profile%20Pic.png" alt="Nandakishore Badugu profile photo"></header>
-<section class="section"><h2>PROFESSIONAL SUMMARY</h2><div class="summary">Power Platform Developer with <b>9+ years of overall professional experience</b>, including <b>5+ years focused on Microsoft Power Platform</b>. Experienced in building enterprise business applications, workflow automation and process digitization using Power Apps, Power Automate, SharePoint, Dataverse and Power BI. Complementary experience in RPA, frontend development, data integration, access control and cross-functional delivery, with a focus on practical, secure and maintainable solutions.</div></section>
-<section class="section"><h2>CORE TECHNICAL SKILLS</h2><div class="skills">
-<div>Microsoft Power Platform</div><div>Power Apps (Canvas), Power Automate (Cloud Flows), Power Automate Desktop (PAD), Dataverse, Power Platform ALM, AI Builder concepts, Microsoft Copilot</div>
-<div>Microsoft &amp; Analytics</div><div>SharePoint Online, Power BI, Dynamics 365, business process digitization, reporting and dashboards</div>
-<div>Development &amp; Data</div><div>JavaScript, React JS, HTML5, CSS3, REST APIs, JSON, Firebase, basic SQL, data modelling</div>
-<div>Architecture &amp; Delivery</div><div>Dataverse security, RBAC, access control, governance and DLP concepts, solution design, CI/CD, version control, debugging, Agile/Scrum</div>
-</div></section>
-<section class="section"><h2>PROFESSIONAL EXPERIENCE</h2>
-<div class="job"><div class="jobtop"><strong>Haleon | Senior Power Platform Developer</strong><strong>Sep 2025 – Present</strong></div><div class="meta">Bengaluru, India</div><ul><li>Developed and enhanced FINOVA, an enterprise finance solution for purchase-order approvals, invoice processing, budget tracking, reporting and executive dashboards.</li><li>Delivered Workplace Risk Assessment and Engineering Drawing Request applications to digitize business workflows.</li><li>Automated US Mega Channel Sales dashboard downloads and stakeholder email distribution using Power Automate Desktop.</li><li>Built Car Tracker and SharePoint automation using list events and column-change triggers.</li></ul></div>
-<div class="job"><div class="jobtop"><strong>Kyndryl | Senior Power Platform Developer</strong><strong>Jun 2025 – Sep 2025</strong></div><div class="meta">Bengaluru, India</div><ul><li>Contributed to a global Spend Management application with multi-country approval routing, regional reviews and role-based access control.</li></ul></div>
-<div class="job"><div class="jobtop"><strong>Medtronic | Senior Power Platform Developer</strong><strong>Mar 2024 – Apr 2025</strong></div><div class="meta">Hyderabad, India</div><ul><li>Worked on Portfolio Management, Robotics Procurement &amp; Inventory Management, and Lab Access Request automation solutions.</li><li>Supported process digitization, workflow automation and business-user requirements across enterprise teams.</li></ul></div>
-<div class="job"><div class="jobtop"><strong>Wipro | Software Engineer</strong><strong>Nov 2022 – Oct 2023</strong></div><div class="meta">Hyderabad, India</div><ul><li>Contributed to National Gas Transmission and Fatigue Management solutions, alongside Power BI KPI dashboards.</li><li>Worked with stakeholders and delivery teams in an Agile environment to support application enhancements and reporting.</li></ul></div>
-<div class="job"><div class="jobtop"><strong>Megsan | Executive</strong><strong>Jul 2021 – Oct 2022</strong></div><div class="meta">Hyderabad, India</div><ul><li>Supported the IT Dose Finance application for branch-wise collections, dues tracking, payment modes and automated reporting.</li></ul></div>
-<div class="job"><div class="jobtop"><strong>Royal Oak | Operations &amp; Reporting</strong><strong>Sep 2020 – Jun 2021</strong></div><div class="meta">Hyderabad, India</div><ul><li>Coordinated product-team activities, maintained customer information systems and prepared operational reports.</li></ul></div>
-<div class="job"><div class="jobtop"><strong>NSpira | Academic Operations</strong><strong>Jul 2019 – Nov 2019</strong></div><div class="meta">Hyderabad, India</div><ul><li>Supported student-record digitization, attendance tracking, lecturer coordination and academic reporting.</li></ul></div>
-<div class="job"><div class="jobtop"><strong>VARSITY | Academic / ERP Operations</strong><strong>Jun 2017 – Mar 2019</strong></div><div class="meta">Hyderabad, India</div><ul><li>Handled teacher-class mapping, workload allocation, ERP data entry, OMR examination processes and performance reports.</li></ul></div>
-<div class="job"><div class="jobtop"><strong>New Generation Computer Labs | IT Trainer</strong><strong>May 2016 – Jun 2017</strong></div><div class="meta">Hyderabad, India</div><ul><li>Delivered training in MS Office, HTML/CSS, computer fundamentals and introductory programming.</li></ul></div>
+
+<section class="page">
+<header class="hero">
+  <div>
+    <div class="kicker">Professional Resume</div>
+    <h1>NANDAKISHORE BADUGU</h1>
+    <div class="headline">POWER PLATFORM DEVELOPER · BUSINESS APPLICATIONS · AUTOMATION</div>
+    <div class="contact">Hyderabad, Telangana, India<br>+91 9398841289 &nbsp;|&nbsp; nandapowerappsdeveloper@outlook.com<br>linkedin.com/in/nanda-k-546966361 &nbsp;|&nbsp; www.nexvayu.com</div>
+  </div>
+  <img class="photo" src="/My%20Profile%20Pic.png" alt="Nandakishore Badugu">
+</header>
+<div class="layout">
+<aside class="sidebar">
+  <section class="section">
+    <h2>Career Snapshot</h2>
+    <div class="pillset"><span class="pill">9+ Years Overall</span><span class="pill">5+ Years Power Platform</span></div>
+    <p class="smallnote">Enterprise application development · Workflow automation · Business process digitization</p>
+  </section>
+  <section class="section">
+    <h2>Technical Skills</h2>
+    <div class="skillgroup"><b>Microsoft Power Platform</b><p>Power Apps (Canvas), Power Automate, Power Automate Desktop (PAD), Dataverse, Power Platform ALM, AI Builder concepts, Copilot</p></div>
+    <div class="skillgroup"><b>Microsoft Business Tools</b><p>SharePoint Online, Power BI, Dynamics 365, Microsoft 365</p></div>
+    <div class="skillgroup"><b>Development</b><p>JavaScript, React JS, HTML5, CSS3, REST APIs, JSON</p></div>
+    <div class="skillgroup"><b>Data &amp; Platforms</b><p>Dataverse, Firebase, PostgreSQL, Prisma, basic SQL</p></div>
+    <div class="skillgroup"><b>Solution Delivery</b><p>RBAC, Dataverse security, governance and DLP concepts, CI/CD, Agile/Scrum, requirements analysis, debugging</p></div>
+  </section>
+  <section class="section">
+    <h2>Certifications</h2>
+    <div class="eduitem"><b>Microsoft Certified: Power Platform App Maker Associate</b><br><span class="smallnote">PL-100</span></div>
+    <div class="eduitem"><b>Python Certificate</b><br><span class="smallnote">Coursera · Verification: ZP43RY6ZL9J8</span></div>
+  </section>
+  <section class="section">
+    <h2>Education</h2>
+    <div class="eduitem"><b>Master’s Degree</b><br>Osmania University<br><span class="smallnote">2014–2016</span></div>
+  </section>
+</aside>
+<main class="main">
+  <section class="section">
+    <h2>Professional Profile</h2>
+    <p class="summary">Power Platform Developer with <b>9+ years of overall professional experience</b>, including <b>5+ years focused on Microsoft Power Platform</b>. Builds enterprise business applications and workflow automation using Power Apps, Power Automate, SharePoint, Dataverse and Power BI. Brings additional hands-on experience in RPA, frontend development, data integration and access control, with an emphasis on reliable, maintainable solutions that improve business processes.</p>
+  </section>
+  <section class="section">
+    <h2>Recent Experience</h2>
+    <div class="job">
+      <div class="jobhead"><strong>Haleon</strong><span class="date">Sep 2025 – Present</span></div>
+      <div class="role">Senior Power Platform Developer</div>
+      <ul><li>Developed and enhanced FINOVA, an enterprise finance solution covering purchase-order approvals, invoice processing, budget tracking, reporting and executive dashboards.</li><li>Delivered Workplace Risk Assessment and Engineering Drawing Request applications to digitize business workflows.</li><li>Automated US Mega Channel Sales dashboard downloads and stakeholder email distribution using Power Automate Desktop.</li><li>Built Car Tracker and SharePoint automation triggered by list-column changes.</li></ul>
+    </div>
+    <div class="job">
+      <div class="jobhead"><strong>Kyndryl</strong><span class="date">Jun 2025 – Sep 2025</span></div>
+      <div class="role">Senior Power Platform Developer</div>
+      <ul><li>Contributed to a global Spend Management application with multi-country approval routing, regional reviews and role-based access control.</li></ul>
+    </div>
+    <div class="job">
+      <div class="jobhead"><strong>Medtronic</strong><span class="date">Mar 2024 – Apr 2025</span></div>
+      <div class="role">Senior Power Platform Developer</div>
+      <ul><li>Worked on Portfolio Management, Robotics Procurement &amp; Inventory Management, and Lab Access Request automation solutions.</li><li>Supported process digitization, workflow automation and business-user requirements across enterprise teams.</li></ul>
+    </div>
+    <div class="job">
+      <div class="jobhead"><strong>Wipro</strong><span class="date">Nov 2022 – Oct 2023</span></div>
+      <div class="role">Software Engineer</div>
+      <ul><li>Contributed to National Gas Transmission and Fatigue Management solutions, alongside Power BI KPI dashboards.</li></ul>
+    </div>
+  </section>
+</main>
+</div>
+<div class="footer"><span>NANDAKISHORE BADUGU · POWER PLATFORM DEVELOPER</span><span>01 / 02</span></div>
 </section>
-<section class="section"><h2>SELECTED PROJECTS</h2><ul class="projects">
-<li><b>FINOVA – Enterprise Finance:</b> Purchase-order approvals, invoice processing, budget tracking, reporting and executive dashboards.</li>
-<li><b>Workplace Risk Assessment &amp; Engineering Drawing Request:</b> Digitized assessment, request, review and tracking workflows.</li>
-<li><b>US Mega Channel Sales Dashboard Automation:</b> PAD-based daily dashboard download and stakeholder distribution.</li>
-<li><b>Global Spend Management:</b> Multi-country approval routing, regional reviews and RBAC.</li>
-<li><b>Portfolio, Procurement &amp; Lab Access:</b> Enterprise portfolio management, robotics inventory/procurement and lab-access request automation.</li>
-<li><b>HR Employee Tracker (Freelance):</b> Employee information and HR process tracking application.</li>
-<li><b>NexVayu Education Cloud (in progress):</b> Multi-tenant education SaaS initiative using React, NestJS, PostgreSQL and Prisma.</li>
-</ul></section>
-<section class="section education"><h2>EDUCATION &amp; CERTIFICATIONS</h2><p><b>Master’s Degree</b> – Osmania University | 2014–2016</p><p><b>Microsoft Certified: Power Platform App Maker Associate</b> – PL-100</p><p><b>Python Certificate</b> – Coursera | Verification: ZP43RY6ZL9J8</p></section>
-</main></body></html>
+
+<section class="page page2">
+  <div class="page2head"><strong>EXPERIENCE &amp; PROJECT HIGHLIGHTS</strong><span>NANDAKISHORE BADUGU · RESUME</span></div>
+  <div class="columns">
+    <div>
+      <section class="section">
+        <h2>Earlier Experience</h2>
+        <div class="job"><div class="jobhead"><strong>Megsan</strong><span class="date">Jul 2021 – Oct 2022</span></div><div class="role">Executive</div><ul><li>Supported the IT Dose Finance application for branch-wise collections, dues tracking, payment modes and automated reporting.</li></ul></div>
+        <div class="job"><div class="jobhead"><strong>Royal Oak</strong><span class="date">Sep 2020 – Jun 2021</span></div><div class="role">Operations &amp; Reporting</div><ul><li>Coordinated product-team activities, maintained customer information systems and prepared operational reports.</li></ul></div>
+        <div class="job"><div class="jobhead"><strong>NSpira</strong><span class="date">Jul 2019 – Nov 2019</span></div><div class="role">Academic Operations</div><ul><li>Supported student-record digitization, attendance tracking, lecturer coordination and academic reporting.</li></ul></div>
+        <div class="job"><div class="jobhead"><strong>VARSITY</strong><span class="date">Jun 2017 – Mar 2019</span></div><div class="role">Academic / ERP Operations</div><ul><li>Handled teacher-class mapping, workload allocation, ERP data entry, OMR examination processes and performance reports.</li></ul></div>
+        <div class="job"><div class="jobhead"><strong>New Generation Computer Labs</strong><span class="date">May 2016 – Jun 2017</span></div><div class="role">IT Trainer</div><ul><li>Delivered training in MS Office, HTML/CSS, computer fundamentals and introductory programming.</li></ul></div>
+      </section>
+    </div>
+    <div>
+      <section class="section">
+        <h2>Selected Projects</h2>
+        <p class="project"><b>FINOVA – Enterprise Finance</b><br>Purchase-order approvals, invoice processing, budget tracking, reporting and executive dashboards.</p>
+        <p class="project"><b>Workplace Risk Assessment &amp; Engineering Drawing Request</b><br>Digitized assessment, request, review and tracking workflows.</p>
+        <p class="project"><b>US Mega Channel Sales Dashboard Automation</b><br>PAD-based daily dashboard download and stakeholder distribution.</p>
+        <p class="project"><b>Global Spend Management</b><br>Multi-country approval routing, regional reviews and RBAC.</p>
+        <p class="project"><b>Portfolio, Procurement &amp; Lab Access</b><br>Enterprise portfolio management, robotics inventory/procurement and lab-access request automation.</p>
+        <p class="project"><b>HR Employee Tracker – Freelance</b><br>Employee information and HR process tracking application.</p>
+        <p class="project"><b>NexVayu Education Cloud – In Progress</b><br>Multi-tenant education SaaS initiative using React, NestJS, PostgreSQL and Prisma.</p>
+      </section>
+      <section class="section">
+        <h2>Professional Strengths</h2>
+        <div class="pillset"><span class="pill">End-to-end delivery</span><span class="pill">Process analysis</span><span class="pill">Stakeholder collaboration</span><span class="pill">Workflow design</span><span class="pill">Troubleshooting</span><span class="pill">Continuous improvement</span></div>
+      </section>
+    </div>
+  </div>
+  <div class="footer"><span>NANDAKISHORE BADUGU · POWER PLATFORM DEVELOPER</span><span>02 / 02</span></div>
+</section>
+</body>
+</html>
