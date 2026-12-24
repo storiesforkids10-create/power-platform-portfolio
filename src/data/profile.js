@@ -5,14 +5,14 @@ export const profile = {
   role: 'Power Platform Developer',
   location: 'Hyderabad, Telangana, India',
   phone: '9398841289',
-  email: 'nandapowerappsdeveloper@outlook.com ',
+  email: 'nandapowerappsdeveloper@outlook.com',
   website: 'www.nexvayu.com',
   linkedin: 'https://www.linkedin.com/in/nanda-k-546966361/',
   github: '',
-  resumePath: '/NANDAKISHORE%20BADUGU.docx',
+  resumePath: '/resume.html',
   headline: 'Designing enterprise business applications and automating processes with Microsoft Power Platform.',
   summary:
-    'Technology professional with 9+ years of overall professional experience, including 5+ years focused on Microsoft Power Platform development and 5+ years in IT development and automation. Experienced in designing and delivering business applications, workflow automation and enterprise solutions using Power Apps, Power Automate, SharePoint, Dataverse and Power BI, complemented by frontend, data and RPA technologies. Also brings experience in business operations, cross-functional coordination and corporate IT training.',
+    'Power Platform Developer with 9+ years of overall professional experience, including 5+ years focused on Microsoft Power Platform. Experienced in building enterprise business applications, workflow automation and process digitization using Power Apps, Power Automate, SharePoint, Dataverse and Power BI, complemented by RPA, frontend development, data integration and access-control experience. Focused on delivering practical, secure and maintainable solutions that improve business operations.',
   experience: '9+',
   powerPlatformExperience: '5+',
 }
