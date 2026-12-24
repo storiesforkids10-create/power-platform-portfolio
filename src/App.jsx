@@ -221,7 +221,7 @@ function App() {
               <p className="hero-description">{profile.headline} I specialize in Microsoft Power Platform, business process automation and connected business applications.</p>
               <div className="hero-actions">
                 <a className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={17} /></a>
-                <a className="button button-secondary" href={profile.resumePath} download="Nandakishore-Badugu-Resume.docx"><Download size={17} /> Download resume</a>
+                <a className="button button-secondary" href={profile.resumePath} target="_blank" rel="noreferrer"><Download size={17} /> View / Download resume</a>
               </div>
               <div className="hero-socials">
                 <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={18} /></a>
